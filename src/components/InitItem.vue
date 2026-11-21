@@ -75,11 +75,11 @@
 
 <script setup lang="ts">
 import { itemRarityLabelMap, itemTypeLabelMap, useItemStore } from '@/stores/item.ts'
-import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
 import EqualLayout from '@/components/EqualLayout.vue'
 import ThreePointLayout from '@/components/ThreePointLayout.vue'
 import AffixList from '@/components/AffixList.vue'
+import InitItemAffixes from '@/components/InitItemAffixes.vue'
 
 const itemStore = useItemStore()
 

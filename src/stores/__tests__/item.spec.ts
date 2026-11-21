@@ -171,6 +171,6 @@ describe('useItemStore', () => {
     expect(store.item.type).toBe('wand')
     expect(store.item.affixesMap.size).toBe(0)
     expect(store.item.lockedID).toBe('')
-    expect(store.itemAffixesPool).toHaveLength(0)
+    expect(store.itemAffixesPools).toHaveLength(0)
   })
 })

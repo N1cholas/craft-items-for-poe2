@@ -61,7 +61,7 @@ export const useItemStore = defineStore('item', () => {
 
   const item = ref<Item>(createInitItem())
 
-  const itemAffixesPool = computed(() => {
+  const itemAffixesPools = computed(() => {
     const pools =
       dataStore.dataPool[item.value.type] ??
       ({
@@ -69,10 +69,12 @@ export const useItemStore = defineStore('item', () => {
         desecrated: [],
       } as DataFile)
 
-    return {
+    const filtered = {
       normal: pools.normal.filter((normal) => normal.level <= item.value.level),
       desecrated: pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level),
     }
+
+    return { ...filtered, all: [...filtered.normal, ...filtered.desecrated] }
   })
 
   watch(
@@ -105,10 +107,12 @@ export const useItemStore = defineStore('item', () => {
     const _itemAffixes = []
 
     for (const [id, status] of item.value.affixesMap.entries()) {
-      const target = itemAffixesPool.value.normal.find(
+      const target = itemAffixesPools.value.all.find(
         (affixInPool) => affixInPool.id === id && affixInPool.level === status.level,
       )
-      target && _itemAffixes.push(target)
+      if (target) {
+        _itemAffixes.push(target)
+      }
     }
     return _itemAffixes
   })
@@ -174,17 +178,23 @@ export const useItemStore = defineStore('item', () => {
     return true
   }
 
+  const isLocked = (affix: Affix): boolean => !!item.value.affixesMap.get(affix.id)?.locked
+
+  const isDesecrated = (affix: Affix): boolean => !!item.value.affixesMap.get(affix.id)?.desecrated
+
   return {
     item,
     affixCounts,
     itemTypeOptions,
     itemRarityOptions,
-    itemAffixesPool,
+    itemAffixesPools,
     itemAffixes,
     addAffix,
     updateAffix,
     resetItem,
     removeAffix,
     toggleAffixStatus,
+    isLocked,
+    isDesecrated,
   }
 })
