@@ -11,7 +11,7 @@
           <template #icon>
             <t-icon v-show="itemStore.item.lockedID === affix.id" name="lock-on" />
           </template>
-          {{ itemStore.item.desecrated === affix.id ? '深渊' : '' }}
+          {{ itemStore.item.desecratedID === affix.id ? '深渊' : '' }}
           {{ affix.isPrefix ? '前缀' : '后缀' }}
         </t-tag>
       </div>
@@ -35,7 +35,7 @@ interface Props {
 const { affixes, handleClick = () => void 0, cursor } = defineProps<Props>()
 const itemStore = useItemStore()
 const getTier = (affix: Affix): number =>
-  itemStore.itemAffixesPool
+  itemStore.itemAffixesPool.normal
     .filter((affixInPool) => affixInPool.id === affix.id)
     .sort((a, b) => b.level - a.level)
     .findIndex((affixInFamily) => affixInFamily.level === affix.level) + 1

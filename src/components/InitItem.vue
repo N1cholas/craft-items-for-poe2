@@ -86,7 +86,7 @@ const itemStore = useItemStore()
 const disabled = computed(() => itemStore.item.step !== 0)
 
 const initAffixes = computed(() => {
-  return itemStore.itemAffixesPool
+  return itemStore.itemAffixesPool.normal
     .filter(
       (affixInPool) =>
         itemStore.item.affixesMap.has(affixInPool.id) &&

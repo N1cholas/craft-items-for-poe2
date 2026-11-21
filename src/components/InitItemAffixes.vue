@@ -1,45 +1,60 @@
 <template>
-  <div class="collapse-wrapper">
-    <t-collapse expand-mutex @change="handlePanelChange">
-      <t-collapse-panel
-        v-for="affixFamily in affixFamilies"
-        :value="affixFamily.id"
-        :key="affixFamily.id"
-        :header="affixFamily.name"
-      >
-        <template #headerRightContent v-if="itemStore.item.affixesMap.has(affixFamily.id)">
-          <t-space size="small">
-            <t-button
-              :theme="itemStore.item.lockedID === affixFamily.id ? 'primary' : 'default'"
-              variant="outline"
-              @click="() => handleLock(affixFamily)"
-              size="small"
-            >
-              <t-icon v-if="itemStore.item.lockedID === affixFamily.id" name="lock-on" />
-              <t-icon v-else name="lock-off" />
-            </t-button>
-            <t-button
-              :theme="itemStore.item.desecrated === affixFamily.id ? 'primary' : 'default'"
-              variant="outline"
-              @click="() => handleDesecrate(affixFamily)"
-              size="small"
-            >
-              亵渎
-            </t-button>
-            <t-button
-              theme="danger"
-              variant="outline"
-              @click="() => handleRemove(affixFamily)"
-              size="small"
-            >
-              删除
-            </t-button>
-          </t-space>
-        </template>
-        <AffixList :affixes="selectedAffixFamily" cursor :handleClick="handleSelectAffixWithTier" />
-      </t-collapse-panel>
-    </t-collapse>
-  </div>
+  <t-tabs v-model="curTap">
+    <t-tab-panel class="collapse-wrapper" :value="0" label="装备词条" :destroy-on-hide="false">
+      <template #panel>
+        <t-collapse expand-mutex @change="handlePanelChange">
+          <t-collapse-panel
+            v-for="affixFamily in affixFamilies"
+            :value="affixFamily.id"
+            :key="affixFamily.id"
+            :header="affixFamily.name"
+          >
+            <template #headerRightContent v-if="itemStore.item.affixesMap.has(affixFamily.id)">
+              <t-space size="small">
+                <t-button
+                  :theme="itemStore.item.lockedID === affixFamily.id ? 'primary' : 'default'"
+                  variant="outline"
+                  @click="() => handleLock(affixFamily)"
+                  size="small"
+                  :disabled="itemStore.item.desecratedID === affixFamily.id"
+                >
+                  <t-icon v-if="itemStore.item.lockedID === affixFamily.id" name="lock-on" />
+                  <t-icon v-else name="lock-off" />
+                </t-button>
+                <t-button
+                  :theme="itemStore.item.desecratedID === affixFamily.id ? 'primary' : 'default'"
+                  variant="outline"
+                  @click="() => handleDesecrate(affixFamily)"
+                  size="small"
+                  :disabled="itemStore.item.lockedID === affixFamily.id"
+                >
+                  亵渎
+                </t-button>
+                <t-button
+                  theme="danger"
+                  variant="outline"
+                  @click="() => handleRemove(affixFamily)"
+                  size="small"
+                >
+                  删除
+                </t-button>
+              </t-space>
+            </template>
+            <AffixList
+              :affixes="selectedAffixFamily"
+              cursor
+              :handleClick="handleSelectAffixWithTier"
+            />
+          </t-collapse-panel>
+        </t-collapse>
+      </template>
+    </t-tab-panel>
+    <t-tab-panel class="collapse-wrapper" :value="1" label="深渊特定词条" :destroy-on-hide="false">
+      <template #panel>
+        <p style="padding: 25px">选项卡2的内容，使用 t-tab-panel 渲染</p>
+      </template>
+    </t-tab-panel>
+  </t-tabs>
 </template>
 <script setup lang="ts">
 import { computed, ref } from 'vue'
@@ -51,8 +66,10 @@ import AffixList from '@/components/AffixList.vue'
 
 const itemStore = useItemStore()
 
+const curTap = ref(0)
+
 const generateAffixesPool = computed(() => {
-  return itemStore.itemAffixesPool.filter((affix) => affix.level <= itemStore.item.level)
+  return itemStore.itemAffixesPool.normal.filter((affix) => affix.level <= itemStore.item.level)
 })
 
 const affixFamilies = computed(() => {
@@ -85,7 +102,7 @@ const handleDesecrate = (affix: Affix) => {
 </script>
 <style scoped>
 .collapse-wrapper {
-  max-height: calc(100vh - 300px);
+  height: calc(100vh - 350px);
   overflow: scroll;
 }
 </style>

@@ -15,7 +15,7 @@ export type Item = {
   maxSuffix: number
   lockedID: string
   step: number
-  desecrated: string
+  desecratedID: string
 }
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
@@ -27,7 +27,7 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   maxSuffix: 3,
   lockedID: '',
   step: 0,
-  desecrated: '',
+  desecratedID: '',
 })
 
 export const itemTypeLabelMap: Record<ItemType, string> = {
@@ -71,7 +71,7 @@ export const useItemStore = defineStore('item', () => {
   )
 
   const isPrefix = (id: string) =>
-    itemAffixesPool.value.find((affixInPool) => affixInPool.id === id)?.isPrefix
+    itemAffixesPool.value.normal.find((affixInPool) => affixInPool.id === id)?.isPrefix
 
   const affixCounts = computed(() => {
     let prefix = 0
@@ -116,6 +116,9 @@ export const useItemStore = defineStore('item', () => {
     if (!target || id === item.value.lockedID) {
       return false
     }
+
+    if (item.value.desecratedID === id) item.value.desecratedID = ''
+
     return item.value.affixesMap.delete(id)
   }
 
@@ -142,10 +145,10 @@ export const useItemStore = defineStore('item', () => {
       return false
     }
 
-    if (item.value.desecrated !== id) {
-      item.value.desecrated = id
+    if (item.value.desecratedID !== id) {
+      item.value.desecratedID = id
     } else {
-      item.value.desecrated = ''
+      item.value.desecratedID = ''
     }
 
     return true

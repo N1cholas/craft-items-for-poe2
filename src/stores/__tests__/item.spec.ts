@@ -36,19 +36,31 @@ describe('useItemStore', () => {
     const dataStore = useDataStore()
 
     dataStore.dataPool = {
-      bow: [
-        mockPrefixAffix,
-        mockPrefixAffix2,
-        mockPrefixAffix3,
-        mockPrefixAffix4,
-        mockSuffixAffix,
-        mockSuffixAffix2,
-        mockSuffixAffix3,
-        mockSuffixAffix4,
-      ],
-      wand: [],
-      daggers: [],
-      quarterstaves: [],
+      bow: {
+        normal: [
+          mockPrefixAffix,
+          mockPrefixAffix2,
+          mockPrefixAffix3,
+          mockPrefixAffix4,
+          mockSuffixAffix,
+          mockSuffixAffix2,
+          mockSuffixAffix3,
+          mockSuffixAffix4,
+        ],
+        desecrated: [],
+      },
+      wand: {
+        normal: [],
+        desecrated: [],
+      },
+      daggers: {
+        normal: [],
+        desecrated: [],
+      },
+      quarterstaves: {
+        normal: [],
+        desecrated: [],
+      },
     }
   })
 
