@@ -9,9 +9,9 @@
       <div>
         <t-tag class="prefix-text" shape="round" theme="primary" variant="outline">
           <template #icon>
-            <t-icon v-show="itemStore.item.lockedID === affix.id" name="lock-on" />
+            <t-icon v-show="itemStore.item.affixesMap.get(affix.id)?.locked" name="lock-on" />
           </template>
-          {{ itemStore.item.desecratedID === affix.id ? '深渊' : '' }}
+          {{ itemStore.item.affixesMap.get(affix.id)?.desecrated ? '深渊' : '' }}
           {{ affix.isPrefix ? '前缀' : '后缀' }}
         </t-tag>
       </div>

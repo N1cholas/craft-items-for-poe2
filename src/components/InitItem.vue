@@ -86,13 +86,7 @@ const itemStore = useItemStore()
 const disabled = computed(() => itemStore.item.step !== 0)
 
 const initAffixes = computed(() => {
-  return itemStore.itemAffixesPool.normal
-    .filter(
-      (affixInPool) =>
-        itemStore.item.affixesMap.has(affixInPool.id) &&
-        affixInPool.level === itemStore.item.affixesMap.get(affixInPool.id),
-    )
-    .sort((a) => (a.isPrefix ? -1 : 1))
+  return itemStore.itemAffixes.sort((a) => (a.isPrefix ? -1 : 1))
 })
 </script>
 

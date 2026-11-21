@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import type { Affix } from '@/data'
+import type { Affix, DataFile } from '@/data'
 
 export type ItemType = 'bow' | 'daggers' | 'quarterstaves' | 'wand'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
@@ -10,25 +10,27 @@ export type Item = {
   type: ItemType
   level: number
   rarity: ItemRarity
-  affixesMap: Map<string, number>
+  affixesMap: Map<string, AffixStatus>
   maxPrefix: number
   maxSuffix: number
-  lockedID: string
   step: number
-  desecratedID: string
 }
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
   type,
   level: 82,
   rarity: 'rare',
-  affixesMap: new Map<string, number>(),
+  affixesMap: new Map<string, AffixStatus>(),
   maxPrefix: 3,
   maxSuffix: 3,
-  lockedID: '',
   step: 0,
-  desecratedID: '',
 })
+
+export type AffixStatus = {
+  desecrated?: boolean
+  locked?: boolean
+  level: number
+}
 
 export const itemTypeLabelMap: Record<ItemType, string> = {
   bow: '弓',
@@ -60,7 +62,17 @@ export const useItemStore = defineStore('item', () => {
   const item = ref<Item>(createInitItem())
 
   const itemAffixesPool = computed(() => {
-    return dataStore.dataPool[item.value.type] ?? []
+    const pools =
+      dataStore.dataPool[item.value.type] ??
+      ({
+        normal: [],
+        desecrated: [],
+      } as DataFile)
+
+    return {
+      normal: pools.normal.filter((normal) => normal.level <= item.value.level),
+      desecrated: pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level),
+    }
   })
 
   watch(
@@ -70,39 +82,62 @@ export const useItemStore = defineStore('item', () => {
     },
   )
 
-  const isPrefix = (id: string) =>
-    itemAffixesPool.value.normal.find((affixInPool) => affixInPool.id === id)?.isPrefix
+  watch(
+    () => item.value.level,
+    (newLevel) => {
+      for (const [id, status] of item.value.affixesMap.entries()) {
+        if (status.level > newLevel) {
+          item.value.affixesMap.delete(id)
+        }
+      }
+    },
+  )
 
   const affixCounts = computed(() => {
-    let prefix = 0
-    let suffix = 0
-    for (const id of item.value.affixesMap.keys()) {
-      if (item.value.affixesMap.has(id)) {
-        isPrefix(id) ? prefix++ : suffix++
-      }
-    }
-    return { prefix, suffix }
+    const prefix = itemAffixes.value.filter((itemAffix) => itemAffix?.isPrefix).length
+    const suffix = itemAffixes.value.length - prefix
+    const canAddPrefix = prefix < item.value.maxPrefix
+    const canAddSuffix = suffix < item.value.maxSuffix
+    return { prefix, suffix, canAddPrefix, canAddSuffix }
   })
 
-  const addAffix = (affix: Affix): boolean => {
+  const itemAffixes = computed(() => {
+    const _itemAffixes = []
+
+    for (const [id, status] of item.value.affixesMap.entries()) {
+      const target = itemAffixesPool.value.normal.find(
+        (affixInPool) => affixInPool.id === id && affixInPool.level === status.level,
+      )
+      target && _itemAffixes.push(target)
+    }
+    return _itemAffixes
+  })
+
+  const addAffix = (affix: Affix, status: AffixStatus): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
 
-    if (map.has(id)) {
-      map.set(id, affix.level)
-      return true
-    }
+    // update
+    if (map.has(id)) return updateAffix(affix, status)
 
-    const { prefix, suffix } = affixCounts.value
-    const canAdd = isPrefix(affix.id)
-      ? prefix < item.value.maxPrefix
-      : suffix < item.value.maxSuffix
+    const canAdd = affix.isPrefix ? affixCounts.value.canAddPrefix : affixCounts.value.canAddSuffix
 
     if (!canAdd) {
       return false
     }
 
-    map.set(id, affix.level)
+    map.set(id, status)
+    return true
+  }
+
+  const updateAffix = (affix: Affix, status: Partial<AffixStatus>): boolean => {
+    const map = item.value.affixesMap
+    const id = affix.id
+    const existing = map.get(id)
+
+    if (!existing) return false
+
+    map.set(id, { ...existing, ...status })
     return true
   }
 
@@ -112,44 +147,29 @@ export const useItemStore = defineStore('item', () => {
 
   const removeAffix = (affix: Affix): boolean => {
     const id = affix.id
-    const target = item.value.affixesMap.has(id)
-    if (!target || id === item.value.lockedID) {
+    const target = item.value.affixesMap.get(id)
+    if (!target || target.locked) {
       return false
     }
-
-    if (item.value.desecratedID === id) item.value.desecratedID = ''
 
     return item.value.affixesMap.delete(id)
   }
 
-  const toggleLockAffix = (affix: Affix): boolean => {
+  const toggleAffixStatus = (affix: Affix, boolStatus: keyof Omit<AffixStatus, 'level'>) => {
     const id = affix.id
-    const target = item.value.affixesMap.has(id)
+    const target = item.value.affixesMap.get(id)
     if (!target) {
       return false
     }
 
-    if (item.value.lockedID !== id) {
-      item.value.lockedID = id
-    } else {
-      item.value.lockedID = ''
+    const isCurActive = target[boolStatus]
+
+    const map = item.value.affixesMap
+    for (const [id, affixStatus] of item.value.affixesMap.entries()) {
+      map.set(id, { ...affixStatus, [boolStatus]: false })
     }
 
-    return true
-  }
-
-  const toggleDesecrateAffix = (affix: Affix): boolean => {
-    const id = affix.id
-    const target = item.value.affixesMap.has(id)
-    if (!target) {
-      return false
-    }
-
-    if (item.value.desecratedID !== id) {
-      item.value.desecratedID = id
-    } else {
-      item.value.desecratedID = ''
-    }
+    if (!isCurActive) map.set(id, { ...target, [boolStatus]: true })
 
     return true
   }
@@ -160,11 +180,11 @@ export const useItemStore = defineStore('item', () => {
     itemTypeOptions,
     itemRarityOptions,
     itemAffixesPool,
+    itemAffixes,
     addAffix,
+    updateAffix,
     resetItem,
-    isPrefix,
     removeAffix,
-    toggleLockAffix,
-    toggleDesecrateAffix,
+    toggleAffixStatus,
   }
 })
