@@ -15,7 +15,7 @@
 </template>
 <script setup lang="ts">
 import InitItem from '@/components/InitItem.vue'
-import { useItemStore } from '@/stores/item.ts'
+import useItemStore from '@/stores/item.ts'
 import { computed } from 'vue'
 
 const itemStore = useItemStore()

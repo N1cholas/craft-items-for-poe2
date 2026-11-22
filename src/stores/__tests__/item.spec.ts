@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
-import { useItemStore } from '@/stores/item'
+import useItemStore from '@/stores/item'
 import type { Affix } from '@/data'
 import { useDataStore } from '@/stores/data.ts'
 

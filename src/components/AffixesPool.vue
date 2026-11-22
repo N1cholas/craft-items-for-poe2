@@ -44,7 +44,7 @@
 </template>
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { useItemStore } from '@/stores/item.ts'
+import useItemStore from '@/stores/item.ts'
 import { deduplicateByMax } from '@/utils/deduplicateByMax.ts'
 import type { CollapseProps } from 'tdesign-vue-next'
 import type { Affix, DataFile } from '@/data'

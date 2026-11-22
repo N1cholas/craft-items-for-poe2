@@ -64,7 +64,7 @@ const itemRarityOptions = Object.entries(itemRarityLabelMap).map(([value, label]
 }))
 
 // 只放数据逻辑，不放视图逻辑
-export const useItemStore = defineStore('item', () => {
+const useItemStore = defineStore('item', () => {
   const dataStore = useDataStore()
 
   const item = ref<Item>(createInitItem())
@@ -218,3 +218,4 @@ export const useItemStore = defineStore('item', () => {
     removeAffix,
   }
 })
+export default useItemStore

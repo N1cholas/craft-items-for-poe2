@@ -74,7 +74,7 @@
 </template>
 
 <script setup lang="ts">
-import { itemRarityLabelMap, itemTypeLabelMap, useItemStore } from '@/stores/item.ts'
+import useItemStore, { itemRarityLabelMap, itemTypeLabelMap } from '@/stores/item.ts'
 import { computed } from 'vue'
 import EqualLayout from '@/components/EqualLayout.vue'
 import ThreePointLayout from '@/components/ThreePointLayout.vue'

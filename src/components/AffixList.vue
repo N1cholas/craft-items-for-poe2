@@ -23,7 +23,7 @@
 </template>
 <script setup lang="ts">
 import type { Affix } from '@/data'
-import { useItemStore } from '@/stores/item.ts'
+import useItemStore from '@/stores/item.ts'
 
 interface Props {
   affixes: Affix[]
