@@ -28,9 +28,20 @@ type RawDesecratedAffix = RawNormalAffix & {
   type: string
 }
 
+type RawEssenceAffix = Omit<RawNormalAffix, 'mod_fossil_item' | 'hover'> & {
+  type: string
+  Code: string // affix id
+  reqlvl: number // 精华使用的最低装备等级
+  IsAlloy: boolean // 是否是合金
+  Removes: boolean // 使用时是否移除词条，搭配IsPerfect判断是否是深渊精华
+  IsPerfect: string // '1' 完美精华 '0' 非完美精华
+}
+
 type RawDataFile = {
   normal: RawNormalAffix[]
   desecrated: RawDesecratedAffix[]
+  essence: RawEssenceAffix[]
+  perfect_essence: RawEssenceAffix[]
 }
 
 export type Affix = {
@@ -40,11 +51,14 @@ export type Affix = {
   tags: string[]
   dropChance: number
   level: number
+  isAlloy?: boolean
+  removes?: boolean
 }
 
 export type DataFile = {
   normal: Affix[]
   desecrated: Affix[]
+  essence: Affix[]
 }
 
 async function transformAllRawDataFiles() {
@@ -61,8 +75,11 @@ async function transformAllRawDataFiles() {
       const rawDataFile = (await jsonfile.readFile(inputPath)) as RawDataFile
 
       const fileContent: DataFile = {
-        normal: rawDataFile.normal.map(createNormalAffix),
-        desecrated: rawDataFile.desecrated.map(createNormalAffix),
+        normal: rawDataFile.normal.map(createAffix),
+        desecrated: rawDataFile.desecrated.map(createAffix),
+        essence: rawDataFile.essence
+          .map(createCraftedAffix)
+          .concat(rawDataFile.perfect_essence.map(createCraftedAffix)),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })
@@ -76,7 +93,7 @@ async function transformAllRawDataFiles() {
 }
 
 // todo: 对原始数据进行筛查affix family id是否唯一
-function createNormalAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
+function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
   const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const category = 'type' in rawAffix && rawAffix.type ? rawAffix.type : 'normal'
@@ -92,6 +109,25 @@ function createNormalAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix
     tags,
     dropChance: Number(rawAffix.DropChance),
     level: Number(rawAffix.Level),
+  }
+}
+
+function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
+  const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
+
+  const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
+
+  const id = `${rawAffix.type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
+
+  return {
+    name: stripHtmlTags(rawAffix.str),
+    id,
+    isPrefix: rawAffix.ModGenerationTypeID === '1',
+    tags,
+    dropChance: Number(rawAffix.DropChance),
+    level: Number(rawAffix.reqlvl),
+    isAlloy: rawAffix.IsAlloy,
+    removes: rawAffix.Removes,
   }
 }
 

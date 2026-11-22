@@ -2254,5 +2254,372 @@
       "dropChance": 1,
       "level": 65
     }
+  ],
+  "essence": [
+    {
+      "name": "法术伤害提高 (35—44)%",
+      "id": "essence-WeaponCasterDamagePrefix-伤害-施法-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "施法"
+      ],
+      "dropChance": 0,
+      "level": 6,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Strength-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Dexterity-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Intelligence-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "法术伤害提高 (55—64)%",
+      "id": "essence-WeaponCasterDamagePrefix-伤害-施法-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "施法"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Strength-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Dexterity-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Intelligence-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "法术伤害提高 (75—89)%",
+      "id": "essence-WeaponCasterDamagePrefix-伤害-施法-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "施法"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Strength-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Dexterity-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Intelligence-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "法术暴击率提高 (34—39)%",
+      "id": "essence-SpellCriticalStrikeChanceIncrease-施法-暴击-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "暴击"
+      ],
+      "dropChance": 0,
+      "level": 16,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "法术暴击率提高 (40—46)%",
+      "id": "essence-SpellCriticalStrikeChanceIncrease-施法-暴击-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "暴击"
+      ],
+      "dropChance": 0,
+      "level": 22,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "法术暴击率提高 (47—53)%",
+      "id": "essence-SpellCriticalStrikeChanceIncrease-施法-暴击-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "暴击"
+      ],
+      "dropChance": 0,
+      "level": 32,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "施法速度提高 (13—16)%",
+      "id": "essence-IncreasedCastSpeed-施法-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "施法速度提高 (17—20)%",
+      "id": "essence-IncreasedCastSpeed-施法-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 24,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "施法速度提高 (25—28)%",
+      "id": "essence-IncreasedCastSpeed-施法-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "所有法术技能等级 +3",
+      "id": "essence-IncreaseSocketedGemLevel-施法-宝石-2",
+      "isPrefix": false,
+      "tags": [
+        "施法",
+        "宝石"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "深渊领主的印记",
+      "id": "essence-EssenceAbyss--1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "深渊领主的印记",
+      "id": "essence-EssenceAbyss--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "魔力消耗效能提高 (18—20)%",
+      "id": "essence-ManaCostEfficiency-魔力-2",
+      "isPrefix": false,
+      "tags": [
+        "魔力"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "损失符文结界时，获得等同于伤害 (21—26)% 的额外火焰伤害",
+      "id": "essence-FireDamage-伤害-元素-火焰-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "火焰"
+      ],
+      "dropChance": 0,
+      "level": 20,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "+(51—74) 符文结界上限",
+      "id": "essence-BaseRunicWard--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 20,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "曝露效果提高 (40—50)%",
+      "id": "essence-ExposureEffect-元素-火焰-冰霜-闪电-2",
+      "isPrefix": false,
+      "tags": [
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "元素灌注数量上限 +1",
+      "id": "essence-ElementalInfusion-元素-2",
+      "isPrefix": false,
+      "tags": [
+        "元素"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "镶嵌的增幅器物品效果提高 (20—30)%",
+      "id": "essence-SoulCore--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "+(142—188) 魔力上限所有法术技能等级 +1",
+      "id": "essence-IncreasedMana-魔力-1",
+      "isPrefix": true,
+      "tags": [
+        "魔力"
+      ],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "施法速度提高 (26—31)%获得相当于元素伤害 (7—11)% 的额外冰霜伤害",
+      "id": "essence-IncreasedCastSpeed--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "元素技能上限 +1",
+      "id": "essence-ElementalSkillLimit-元素-2",
+      "isPrefix": false,
+      "tags": [
+        "元素"
+      ],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    }
   ]
 }

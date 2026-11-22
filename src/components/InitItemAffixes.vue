@@ -5,9 +5,14 @@
         <AffixesPool type="normal" />
       </template>
     </t-tab-panel>
-    <t-tab-panel class="collapse-wrapper" :value="1" label="深渊特定词条" :destroy-on-hide="false">
+    <t-tab-panel class="collapse-wrapper" :value="1" label="深渊词条" :destroy-on-hide="false">
       <template #panel>
         <AffixesPool type="desecrated" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel class="collapse-wrapper" :value="2" label="精华词条" :destroy-on-hide="false">
+      <template #panel>
+        <AffixesPool type="essence" />
       </template>
     </t-tab-panel>
   </t-tabs>

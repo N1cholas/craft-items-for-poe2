@@ -14,6 +14,7 @@ export type Item = {
   maxPrefix: number
   maxSuffix: number
   step: number
+  maxCrafted: number
 }
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
@@ -24,6 +25,7 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   maxPrefix: 3,
   maxSuffix: 3,
   step: 0,
+  maxCrafted: 1,
 })
 
 export type AffixStatus = {
@@ -67,14 +69,14 @@ export const useItemStore = defineStore('item', () => {
       ({
         normal: [],
         desecrated: [],
+        essence: [],
       } as DataFile)
 
-    const filtered = {
-      normal: pools.normal.filter((normal) => normal.level <= item.value.level),
-      desecrated: pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level),
-    }
+    const normal = pools.normal.filter((normal) => normal.level <= item.value.level)
+    const desecrated = pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level)
+    const essence = pools.essence.filter((essence) => essence.level <= item.value.level)
 
-    return { ...filtered, all: [...filtered.normal, ...filtered.desecrated] }
+    return { normal, desecrated, essence, all: [...normal, ...desecrated, ...essence] }
   })
 
   watch(

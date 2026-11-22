@@ -1776,5 +1776,583 @@
       "dropChance": 1,
       "level": 65
     }
+  ],
+  "essence": [
+    {
+      "name": "附加 (4—6) - (7—11) 物理伤害",
+      "id": "essence-PhysicalDamage-伤害-物理-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "物理",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 6,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (4—6) - (7—10) 火焰伤害",
+      "id": "essence-FireDamage-伤害-元素-火焰-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 6,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (3—5) - (6—9) 冰霜伤害",
+      "id": "essence-ColdDamage-伤害-元素-冰霜-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 6,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 1 - (13—19) 闪电伤害",
+      "id": "essence-LightningDamage-伤害-元素-闪电-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 6,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "+(61—84) 命中值",
+      "id": "essence-IncreasedAccuracy-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 14,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "攻击速度提高 (8—10)%",
+      "id": "essence-IncreasedAttackSpeed-攻击-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Strength-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Dexterity-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Intelligence-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (10—15) - (18—26) 物理伤害",
+      "id": "essence-PhysicalDamage-伤害-物理-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "物理",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (20—24) - (32—37) 火焰伤害",
+      "id": "essence-FireDamage-伤害-元素-火焰-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (17—20) - (26—32) 冰霜伤害",
+      "id": "essence-ColdDamage-伤害-元素-冰霜-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (1—3) - (55—60) 闪电伤害",
+      "id": "essence-LightningDamage-伤害-元素-闪电-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "+(124—167) 命中值",
+      "id": "essence-IncreasedAccuracy-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 28,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "攻击速度提高 (11—13)%",
+      "id": "essence-IncreasedAttackSpeed-攻击-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 17,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Strength-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Dexterity-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Intelligence-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (16—24) - (28—42) 物理伤害",
+      "id": "essence-PhysicalDamage-伤害-物理-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "物理",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (35—44) - (56—71) 火焰伤害",
+      "id": "essence-FireDamage-伤害-元素-火焰-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (31—38) - (47—59) 冰霜伤害",
+      "id": "essence-ColdDamage-伤害-元素-冰霜-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "附加 (1—6) - (85—107) 闪电伤害",
+      "id": "essence-LightningDamage-伤害-元素-闪电-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "+(237—346) 命中值",
+      "id": "essence-IncreasedAccuracy-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 46,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "+(237—346) 命中值",
+      "id": "essence-IncreasedAccuracy-攻击-1",
+      "isPrefix": true,
+      "tags": [
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 46,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "攻击速度提高 (14—16)%",
+      "id": "essence-IncreasedAttackSpeed-攻击-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 24,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Strength-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Dexterity-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Intelligence-属性-2",
+      "isPrefix": false,
+      "tags": [
+        "属性"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "暴击几率 +(1.51—2.1)%",
+      "id": "essence-CriticalStrikeChanceIncrease-攻击-暴击-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击",
+        "暴击"
+      ],
+      "dropChance": 0,
+      "level": 16,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "暴击几率 +(2.11—2.7)%",
+      "id": "essence-CriticalStrikeChanceIncrease-攻击-暴击-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击",
+        "暴击"
+      ],
+      "dropChance": 0,
+      "level": 24,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "暴击几率 +(3.11—3.8)%",
+      "id": "essence-CriticalStrikeChanceIncrease-攻击-暴击-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击",
+        "暴击"
+      ],
+      "dropChance": 0,
+      "level": 35,
+      "isAlloy": false,
+      "removes": false
+    },
+    {
+      "name": "获得相当于伤害 (15—20)% 的额外物理伤害",
+      "id": "essence-MartialWeaponGainedDamage-伤害-物理-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "物理"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "获得相当于伤害 (15—20)% 的额外火焰伤害",
+      "id": "essence-MartialWeaponGainedDamage-伤害-元素-火焰-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "火焰"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "获得相当于伤害 (15—20)% 的额外冰霜伤害",
+      "id": "essence-MartialWeaponGainedDamage-伤害-元素-冰霜-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "冰霜"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "获得相当于伤害 (15—20)% 的额外闪电伤害",
+      "id": "essence-MartialWeaponGainedDamage-伤害-元素-闪电-1",
+      "isPrefix": true,
+      "tags": [
+        "伤害",
+        "元素",
+        "闪电"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "所有攻击技能等级 +2",
+      "id": "essence-IncreaseSocketedGemLevel-攻击-2",
+      "isPrefix": false,
+      "tags": [
+        "攻击"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "此武器进行造成最后一击时有 (20—25)% 的几率获得猛攻",
+      "id": "essence-Onslaught-速度-2",
+      "isPrefix": false,
+      "tags": [
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 57,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "深渊领主的印记",
+      "id": "essence-EssenceAbyss--1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "深渊领主的印记",
+      "id": "essence-EssenceAbyss--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true
+    },
+    {
+      "name": "+(51—74) 符文结界上限",
+      "id": "essence-BaseRunicWard--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 20,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "你造成的异常状态强度提高 (20—30)%",
+      "id": "essence-AilmentEffect-伤害-异常状态-2",
+      "isPrefix": false,
+      "tags": [
+        "伤害",
+        "异常状态"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "镶嵌的增幅器物品效果提高 (20—30)%",
+      "id": "essence-SoulCore--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "+(327—427) 命中值攻击速度提高 (5—8)%",
+      "id": "essence-IncreasedAccuracy-攻击-速度-1",
+      "isPrefix": true,
+      "tags": [
+        "攻击",
+        "速度"
+      ],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "物理伤害提高 (15—20)%全属性 +(7—10)",
+      "id": "essence-Strength--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    },
+    {
+      "name": "你的印记技能效果提高 (40—50)%",
+      "id": "essence-CurseEffectiveness--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": true,
+      "removes": true
+    }
   ]
 }
