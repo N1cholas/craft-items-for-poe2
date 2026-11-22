@@ -1,7 +1,7 @@
 <template>
   <EqualLayout>
     <template #left>
-      <ThreePointLayout>
+      <EqualLayout>
         <template #left>
           <t-typography-title level="h5">
             物品类型：{{ itemTypeLabelMap[itemStore.item.type] }}
@@ -14,28 +14,6 @@
               :label="option.label"
             />
           </t-select>
-        </template>
-        <template #middle>
-          <t-typography-title level="h5">
-            词条数量上限：前{{ itemStore.item.maxPrefix }} 后{{ itemStore.item.maxSuffix }}
-          </t-typography-title>
-          <t-input-number
-            :disabled="disabled"
-            v-model="itemStore.item.maxPrefix"
-            :style="{ marginRight: '5px' }"
-            :min="0"
-            :max="10"
-            align="center"
-            theme="column"
-          />
-          <t-input-number
-            :disabled="disabled"
-            v-model="itemStore.item.maxSuffix"
-            :min="0"
-            :max="10"
-            align="center"
-            theme="column"
-          />
         </template>
         <template #right>
           <t-typography-title level="h5">
@@ -55,15 +33,51 @@
             </t-radio-button>
           </t-radio-group>
         </template>
-      </ThreePointLayout>
-      <t-typography-title level="h5">物品等级：{{ itemStore.item.level }}</t-typography-title>
+      </EqualLayout>
+      <t-typography-title level="h5"> 物品等级：{{ itemStore.item.level }} </t-typography-title>
       <t-slider
         :disabled="disabled"
         v-model="itemStore.item.level"
         :show-tooltip="true"
         :marks="[0, 20, 40, 60, 80, 100]"
       />
-      <t-typography-title :style="{ marginTop: '40px' }" level="h5">物品词缀</t-typography-title>
+      <t-typography-title level="h5" :style="{ marginTop: '40px' }">
+        词缀上限：前缀{{ itemStore.item.maxPrefix }} 后缀{{ itemStore.item.maxSuffix }} 工艺
+        {{ itemStore.item.maxCrafted }}
+      </t-typography-title>
+      <t-space whitespace-nowrap="nowrap">
+        <t-input-adornment prepend="前缀上限：">
+          <t-input-number
+            :disabled="disabled"
+            v-model="itemStore.item.maxPrefix"
+            :min="0"
+            :max="10"
+            align="center"
+            theme="column"
+          />
+        </t-input-adornment>
+        <t-input-adornment prepend="后缀上限：">
+          <t-input-number
+            :disabled="disabled"
+            v-model="itemStore.item.maxSuffix"
+            :min="0"
+            :max="10"
+            align="center"
+            theme="column"
+          />
+        </t-input-adornment>
+        <t-input-adornment prepend="工艺上限：">
+          <t-input-number
+            :disabled="disabled"
+            v-model="itemStore.item.maxCrafted"
+            :min="1"
+            :max="2"
+            align="center"
+            theme="column"
+          />
+        </t-input-adornment>
+      </t-space>
+      <t-typography-title level="h5">物品词缀</t-typography-title>
       <AffixList :affixes="initAffixes" />
     </template>
     <template #right>
@@ -74,12 +88,11 @@
 </template>
 
 <script setup lang="ts">
-import useItemStore, { itemRarityLabelMap, itemTypeLabelMap } from '@/stores/item.ts'
-import { computed } from 'vue'
+import { itemRarityLabelMap, itemTypeLabelMap, useItemStore } from '@/stores/item.ts'
 import EqualLayout from '@/components/EqualLayout.vue'
-import ThreePointLayout from '@/components/ThreePointLayout.vue'
 import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
+import { computed } from 'vue'
 
 const itemStore = useItemStore()
 
@@ -87,6 +100,14 @@ const disabled = computed(() => itemStore.item.step !== 0)
 
 const initAffixes = computed(() => {
   return itemStore.itemAffixes.sort((a) => (a.isPrefix ? -1 : 1))
+})
+
+const minLevel = computed(() => {
+  let max = 0
+  for (const status of itemStore.item.affixesMap.values()) {
+    if (status.level > max) max = status.level
+  }
+  return max
 })
 </script>
 

@@ -1,29 +1,24 @@
 <template>
-  <t-list :class="{ cursor }" size="small">
+  <t-list :class="{ cursor }" split>
     <t-list-item
       class="list-item-hove"
       v-for="affix in affixes"
       :key="affix.id + affix.level"
       @click="() => handleClick(affix)"
     >
-      <div>
-        <t-tag class="prefix-text" shape="round" theme="primary" variant="outline">
-          <template #icon>
-            <t-icon v-show="itemStore.item.affixesMap.get(affix.id)?.locked" name="lock-on" />
-          </template>
-          {{ `T${getTier(affix)}` }}
-          {{ itemStore.item.affixesMap.get(affix.id)?.desecrated ? '深渊' : '' }}
-          {{ affix.isPrefix ? '前缀' : '后缀' }}
-        </t-tag>
-      </div>
+      <t-tag class="prefix-text" shape="round" theme="primary" variant="outline">
+        {{ affix.isPrefix ? '前缀' : '后缀' }}
+      </t-tag>
       {{ affix.name }}
-      <div></div>
+      <t-tag class="prefix-text" shape="round" theme="primary" variant="outline">
+        {{ `T${getTier(affix)}` }}
+      </t-tag>
     </t-list-item>
   </t-list>
 </template>
 <script setup lang="ts">
 import type { Affix } from '@/data'
-import useItemStore from '@/stores/item.ts'
+import { useItemStore } from '@/stores/item.ts'
 
 interface Props {
   affixes: Affix[]

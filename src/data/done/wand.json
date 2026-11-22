@@ -8,7 +8,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "+(9—12) 智慧",
@@ -18,7 +19,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 11
+      "level": 11,
+      "currency": ""
     },
     {
       "name": "+(13—16) 智慧",
@@ -28,7 +30,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 22
+      "level": 22,
+      "currency": ""
     },
     {
       "name": "+(17—20) 智慧",
@@ -38,7 +41,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "+(21—24) 智慧",
@@ -48,7 +52,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 44
+      "level": 44,
+      "currency": ""
     },
     {
       "name": "+(25—27) 智慧",
@@ -58,7 +63,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "+(28—30) 智慧",
@@ -68,7 +74,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 66
+      "level": 66,
+      "currency": ""
     },
     {
       "name": "+(31—33) 智慧",
@@ -78,7 +85,8 @@
         "属性"
       ],
       "dropChance": 1000,
-      "level": 74
+      "level": 74,
+      "currency": ""
     },
     {
       "name": "+(10—14) 魔力上限",
@@ -88,7 +96,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "+(15—24) 魔力上限",
@@ -98,7 +107,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 6
+      "level": 6,
+      "currency": ""
     },
     {
       "name": "+(25—34) 魔力上限",
@@ -108,7 +118,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "+(35—54) 魔力上限",
@@ -118,7 +129,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 25
+      "level": 25,
+      "currency": ""
     },
     {
       "name": "+(55—64) 魔力上限",
@@ -128,7 +140,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "+(65—79) 魔力上限",
@@ -138,7 +151,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 38
+      "level": 38,
+      "currency": ""
     },
     {
       "name": "+(80—89) 魔力上限",
@@ -148,7 +162,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "+(90—104) 魔力上限",
@@ -158,7 +173,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 54
+      "level": 54,
+      "currency": ""
     },
     {
       "name": "+(105—124) 魔力上限",
@@ -168,7 +184,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "+(125—149) 魔力上限",
@@ -178,7 +195,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 65
+      "level": 65,
+      "currency": ""
     },
     {
       "name": "+(150—164) 魔力上限",
@@ -188,7 +206,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "属性需求降低 15%",
@@ -196,7 +215,8 @@
       "isPrefix": false,
       "tags": [],
       "dropChance": 1000,
-      "level": 24
+      "level": 24,
+      "currency": ""
     },
     {
       "name": "属性需求降低 20%",
@@ -204,7 +224,8 @@
       "isPrefix": false,
       "tags": [],
       "dropChance": 1000,
-      "level": 32
+      "level": 32,
+      "currency": ""
     },
     {
       "name": "属性需求降低 25%",
@@ -212,7 +233,8 @@
       "isPrefix": false,
       "tags": [],
       "dropChance": 1000,
-      "level": 40
+      "level": 40,
+      "currency": ""
     },
     {
       "name": "属性需求降低 30%",
@@ -220,7 +242,8 @@
       "isPrefix": false,
       "tags": [],
       "dropChance": 1000,
-      "level": 52
+      "level": 52,
+      "currency": ""
     },
     {
       "name": "属性需求降低 35%",
@@ -228,7 +251,8 @@
       "isPrefix": false,
       "tags": [],
       "dropChance": 1000,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (25—34)%",
@@ -239,7 +263,8 @@
         "施法"
       ],
       "dropChance": 1000,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (35—44)%",
@@ -250,7 +275,8 @@
         "施法"
       ],
       "dropChance": 1000,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (45—54)%",
@@ -261,7 +287,8 @@
         "施法"
       ],
       "dropChance": 1000,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (55—64)%",
@@ -272,7 +299,8 @@
         "施法"
       ],
       "dropChance": 600,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (65—74)%",
@@ -283,7 +311,8 @@
         "施法"
       ],
       "dropChance": 400,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (75—89)%",
@@ -294,7 +323,8 @@
         "施法"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (90—104)%",
@@ -305,7 +335,8 @@
         "施法"
       ],
       "dropChance": 100,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (105—119)%",
@@ -316,7 +347,8 @@
         "施法"
       ],
       "dropChance": 50,
-      "level": 80
+      "level": 80,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (15—19)%+(17—20) 魔力上限",
@@ -328,7 +360,8 @@
         "施法"
       ],
       "dropChance": 1000,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (20—24)%+(21—24) 魔力上限",
@@ -340,7 +373,8 @@
         "施法"
       ],
       "dropChance": 1000,
-      "level": 11
+      "level": 11,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (25—29)%+(25—28) 魔力上限",
@@ -352,7 +386,8 @@
         "施法"
       ],
       "dropChance": 1000,
-      "level": 23
+      "level": 23,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (30—34)%+(29—33) 魔力上限",
@@ -364,7 +399,8 @@
         "施法"
       ],
       "dropChance": 600,
-      "level": 38
+      "level": 38,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (35—39)%+(34—37) 魔力上限",
@@ -376,7 +412,8 @@
         "施法"
       ],
       "dropChance": 400,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (40—44)%+(38—41) 魔力上限",
@@ -388,7 +425,8 @@
         "施法"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "法术伤害提高 (45—49)%+(42—45) 魔力上限",
@@ -400,7 +438,8 @@
         "施法"
       ],
       "dropChance": 100,
-      "level": 80
+      "level": 80,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (25—34)%",
@@ -412,7 +451,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (35—44)%",
@@ -424,7 +464,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (45—54)%",
@@ -436,7 +477,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (55—64)%",
@@ -448,7 +490,8 @@
         "火焰"
       ],
       "dropChance": 400,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (65—74)%",
@@ -460,7 +503,8 @@
         "火焰"
       ],
       "dropChance": 300,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (75—89)%",
@@ -472,7 +516,8 @@
         "火焰"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (90—104)%",
@@ -484,7 +529,8 @@
         "火焰"
       ],
       "dropChance": 100,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "火焰伤害提高 (105—119)%",
@@ -496,7 +542,8 @@
         "火焰"
       ],
       "dropChance": 50,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (25—34)%",
@@ -508,7 +555,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (35—44)%",
@@ -520,7 +568,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (45—54)%",
@@ -532,7 +581,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (55—64)%",
@@ -544,7 +594,8 @@
         "冰霜"
       ],
       "dropChance": 400,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (65—74)%",
@@ -556,7 +607,8 @@
         "冰霜"
       ],
       "dropChance": 300,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (75—89)%",
@@ -568,7 +620,8 @@
         "冰霜"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (90—104)%",
@@ -580,7 +633,8 @@
         "冰霜"
       ],
       "dropChance": 100,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "冰霜伤害提高 (105—119)%",
@@ -592,7 +646,8 @@
         "冰霜"
       ],
       "dropChance": 50,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (25—34)%",
@@ -604,7 +659,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (35—44)%",
@@ -616,7 +672,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (45—54)%",
@@ -628,7 +685,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (55—64)%",
@@ -640,7 +698,8 @@
         "闪电"
       ],
       "dropChance": 400,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (65—74)%",
@@ -652,7 +711,8 @@
         "闪电"
       ],
       "dropChance": 300,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (75—89)%",
@@ -664,7 +724,8 @@
         "闪电"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (90—104)%",
@@ -676,7 +737,8 @@
         "闪电"
       ],
       "dropChance": 100,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "闪电伤害提高 (105—119)%",
@@ -688,7 +750,8 @@
         "闪电"
       ],
       "dropChance": 50,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (25—34)%",
@@ -699,7 +762,8 @@
         "混沌"
       ],
       "dropChance": 500,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (35—44)%",
@@ -710,7 +774,8 @@
         "混沌"
       ],
       "dropChance": 500,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (45—54)%",
@@ -721,7 +786,8 @@
         "混沌"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (55—64)%",
@@ -732,7 +798,8 @@
         "混沌"
       ],
       "dropChance": 400,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (65—74)%",
@@ -743,7 +810,8 @@
         "混沌"
       ],
       "dropChance": 300,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (75—89)%",
@@ -754,7 +822,8 @@
         "混沌"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (90—104)%",
@@ -765,7 +834,8 @@
         "混沌"
       ],
       "dropChance": 100,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "混沌伤害提高 (105—119)%",
@@ -776,7 +846,8 @@
         "混沌"
       ],
       "dropChance": 50,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "(25—34)% 法术物理伤害提高",
@@ -787,7 +858,8 @@
         "物理"
       ],
       "dropChance": 500,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "(35—44)% 法术物理伤害提高",
@@ -798,7 +870,8 @@
         "物理"
       ],
       "dropChance": 500,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "(45—54)% 法术物理伤害提高",
@@ -809,7 +882,8 @@
         "物理"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "(55—64)% 法术物理伤害提高",
@@ -820,7 +894,8 @@
         "物理"
       ],
       "dropChance": 400,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "(65—74)% 法术物理伤害提高",
@@ -831,7 +906,8 @@
         "物理"
       ],
       "dropChance": 300,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "(75—89)% 法术物理伤害提高",
@@ -842,7 +918,8 @@
         "物理"
       ],
       "dropChance": 200,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "(90—104)% 法术物理伤害提高",
@@ -853,7 +930,8 @@
         "物理"
       ],
       "dropChance": 100,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "(105—119)% 法术物理伤害提高",
@@ -864,7 +942,8 @@
         "物理"
       ],
       "dropChance": 50,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "所有法术技能等级 +1",
@@ -875,7 +954,8 @@
         "宝石"
       ],
       "dropChance": 200,
-      "level": 5
+      "level": 5,
+      "currency": ""
     },
     {
       "name": "所有法术技能等级 +2",
@@ -886,7 +966,8 @@
         "宝石"
       ],
       "dropChance": 150,
-      "level": 25
+      "level": 25,
+      "currency": ""
     },
     {
       "name": "所有法术技能等级 +3",
@@ -897,7 +978,8 @@
         "宝石"
       ],
       "dropChance": 100,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "所有法术技能等级 +4",
@@ -908,7 +990,8 @@
         "宝石"
       ],
       "dropChance": 50,
-      "level": 78
+      "level": 78,
+      "currency": ""
     },
     {
       "name": "所有火焰法术技能等级 +1",
@@ -921,7 +1004,8 @@
         "宝石"
       ],
       "dropChance": 1000,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "所有火焰法术技能等级 +2",
@@ -934,7 +1018,8 @@
         "宝石"
       ],
       "dropChance": 750,
-      "level": 18
+      "level": 18,
+      "currency": ""
     },
     {
       "name": "所有火焰法术技能等级 +3",
@@ -947,7 +1032,8 @@
         "宝石"
       ],
       "dropChance": 500,
-      "level": 36
+      "level": 36,
+      "currency": ""
     },
     {
       "name": "所有火焰法术技能等级 +4",
@@ -960,7 +1046,8 @@
         "宝石"
       ],
       "dropChance": 250,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "所有火焰法术技能等级 +5",
@@ -973,7 +1060,8 @@
         "宝石"
       ],
       "dropChance": 100,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "所有冰霜法术技能等级 +1",
@@ -986,7 +1074,8 @@
         "宝石"
       ],
       "dropChance": 1000,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "所有冰霜法术技能等级 +2",
@@ -999,7 +1088,8 @@
         "宝石"
       ],
       "dropChance": 750,
-      "level": 18
+      "level": 18,
+      "currency": ""
     },
     {
       "name": "所有冰霜法术技能等级 +3",
@@ -1012,7 +1102,8 @@
         "宝石"
       ],
       "dropChance": 500,
-      "level": 36
+      "level": 36,
+      "currency": ""
     },
     {
       "name": "所有冰霜法术技能等级 +4",
@@ -1025,7 +1116,8 @@
         "宝石"
       ],
       "dropChance": 250,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "所有冰霜法术技能等级 +5",
@@ -1038,7 +1130,8 @@
         "宝石"
       ],
       "dropChance": 100,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "所有闪电法术技能等级 +1",
@@ -1051,7 +1144,8 @@
         "宝石"
       ],
       "dropChance": 1000,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "所有闪电法术技能等级 +2",
@@ -1064,7 +1158,8 @@
         "宝石"
       ],
       "dropChance": 750,
-      "level": 18
+      "level": 18,
+      "currency": ""
     },
     {
       "name": "所有闪电法术技能等级 +3",
@@ -1077,7 +1172,8 @@
         "宝石"
       ],
       "dropChance": 500,
-      "level": 36
+      "level": 36,
+      "currency": ""
     },
     {
       "name": "所有闪电法术技能等级 +4",
@@ -1090,7 +1186,8 @@
         "宝石"
       ],
       "dropChance": 250,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "所有闪电法术技能等级 +5",
@@ -1103,7 +1200,8 @@
         "宝石"
       ],
       "dropChance": 100,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "所有混沌法术技能等级 +1",
@@ -1115,7 +1213,8 @@
         "宝石"
       ],
       "dropChance": 1000,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "所有混沌法术技能等级 +2",
@@ -1127,7 +1226,8 @@
         "宝石"
       ],
       "dropChance": 750,
-      "level": 18
+      "level": 18,
+      "currency": ""
     },
     {
       "name": "所有混沌法术技能等级 +3",
@@ -1139,7 +1239,8 @@
         "宝石"
       ],
       "dropChance": 500,
-      "level": 36
+      "level": 36,
+      "currency": ""
     },
     {
       "name": "所有混沌法术技能等级 +4",
@@ -1151,7 +1252,8 @@
         "宝石"
       ],
       "dropChance": 250,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "所有混沌法术技能等级 +5",
@@ -1163,7 +1265,8 @@
         "宝石"
       ],
       "dropChance": 100,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "所有物理法术技能等级 +1",
@@ -1175,7 +1278,8 @@
         "宝石"
       ],
       "dropChance": 1000,
-      "level": 2
+      "level": 2,
+      "currency": ""
     },
     {
       "name": "所有物理法术技能等级 +2",
@@ -1187,7 +1291,8 @@
         "宝石"
       ],
       "dropChance": 750,
-      "level": 18
+      "level": 18,
+      "currency": ""
     },
     {
       "name": "所有物理法术技能等级 +3",
@@ -1199,7 +1304,8 @@
         "宝石"
       ],
       "dropChance": 500,
-      "level": 36
+      "level": 36,
+      "currency": ""
     },
     {
       "name": "所有物理法术技能等级 +4",
@@ -1211,7 +1317,8 @@
         "宝石"
       ],
       "dropChance": 250,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "所有物理法术技能等级 +5",
@@ -1223,7 +1330,8 @@
         "宝石"
       ],
       "dropChance": 100,
-      "level": 81
+      "level": 81,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (10—19)%",
@@ -1233,7 +1341,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (20—29)%",
@@ -1243,7 +1352,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 18
+      "level": 18,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (30—39)%",
@@ -1253,7 +1363,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 29
+      "level": 29,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (40—49)%",
@@ -1263,7 +1374,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 42
+      "level": 42,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (50—59)%",
@@ -1273,7 +1385,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (60—69)%",
@@ -1283,7 +1396,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 79
+      "level": 79,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (4—6) 点生命",
@@ -1293,7 +1407,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (7—9) 点生命",
@@ -1303,7 +1418,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 11
+      "level": 11,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (10—18) 点生命",
@@ -1313,7 +1429,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 22
+      "level": 22,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (19—28) 点生命",
@@ -1323,7 +1440,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (29—40) 点生命",
@@ -1333,7 +1451,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 44
+      "level": 44,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (41—53) 点生命",
@@ -1343,7 +1462,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 55
+      "level": 55,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (54—68) 点生命",
@@ -1353,7 +1473,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 66
+      "level": 66,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (69—84) 点生命",
@@ -1363,7 +1484,8 @@
         "生命"
       ],
       "dropChance": 750,
-      "level": 77
+      "level": 77,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (2—3) 点魔力",
@@ -1373,7 +1495,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (4—5) 点魔力",
@@ -1383,7 +1506,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 12
+      "level": 12,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (6—9) 点魔力",
@@ -1393,7 +1517,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 23
+      "level": 23,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (10—14) 点魔力",
@@ -1403,7 +1528,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 34
+      "level": 34,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (15—20) 点魔力",
@@ -1413,7 +1539,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 45
+      "level": 45,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (21—27) 点魔力",
@@ -1423,7 +1550,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 56
+      "level": 56,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (28—35) 点魔力",
@@ -1433,7 +1561,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 67
+      "level": 67,
+      "currency": ""
     },
     {
       "name": "每击败一名敌人获得 (36—45) 点魔力",
@@ -1443,7 +1572,8 @@
         "魔力"
       ],
       "dropChance": 750,
-      "level": 78
+      "level": 78,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (9—12)%",
@@ -1454,7 +1584,8 @@
         "速度"
       ],
       "dropChance": 1000,
-      "level": 1
+      "level": 1,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (13—16)%",
@@ -1465,7 +1596,8 @@
         "速度"
       ],
       "dropChance": 1000,
-      "level": 15
+      "level": 15,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (17—20)%",
@@ -1476,7 +1608,8 @@
         "速度"
       ],
       "dropChance": 1000,
-      "level": 30
+      "level": 30,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (21—24)%",
@@ -1487,7 +1620,8 @@
         "速度"
       ],
       "dropChance": 1000,
-      "level": 45
+      "level": 45,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (25—28)%",
@@ -1498,7 +1632,8 @@
         "速度"
       ],
       "dropChance": 1000,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (29—32)%",
@@ -1509,7 +1644,8 @@
         "速度"
       ],
       "dropChance": 500,
-      "level": 70
+      "level": 70,
+      "currency": ""
     },
     {
       "name": "施法速度提高 (33—35)%",
@@ -1520,7 +1656,8 @@
         "速度"
       ],
       "dropChance": 250,
-      "level": 80
+      "level": 80,
+      "currency": ""
     },
     {
       "name": "法术暴击率提高 (27—33)%",
@@ -1531,7 +1668,8 @@
         "暴击"
       ],
       "dropChance": 1000,
-      "level": 11
+      "level": 11,
+      "currency": ""
     },
     {
       "name": "法术暴击率提高 (34—39)%",
@@ -1542,7 +1680,8 @@
         "暴击"
       ],
       "dropChance": 1000,
-      "level": 21
+      "level": 21,
+      "currency": ""
     },
     {
       "name": "法术暴击率提高 (40—46)%",
@@ -1553,7 +1692,8 @@
         "暴击"
       ],
       "dropChance": 1000,
-      "level": 28
+      "level": 28,
+      "currency": ""
     },
     {
       "name": "法术暴击率提高 (47—53)%",
@@ -1564,7 +1704,8 @@
         "暴击"
       ],
       "dropChance": 500,
-      "level": 41
+      "level": 41,
+      "currency": ""
     },
     {
       "name": "法术暴击率提高 (54—59)%",
@@ -1575,7 +1716,8 @@
         "暴击"
       ],
       "dropChance": 250,
-      "level": 59
+      "level": 59,
+      "currency": ""
     },
     {
       "name": "法术暴击率提高 (60—73)%",
@@ -1586,7 +1728,8 @@
         "暴击"
       ],
       "dropChance": 125,
-      "level": 76
+      "level": 76,
+      "currency": ""
     },
     {
       "name": "法术暴击伤害加成提高 (10—14)%",
@@ -1597,7 +1740,8 @@
         "暴击"
       ],
       "dropChance": 1000,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "法术暴击伤害加成提高 (15—19)%",
@@ -1608,7 +1752,8 @@
         "暴击"
       ],
       "dropChance": 1000,
-      "level": 21
+      "level": 21,
+      "currency": ""
     },
     {
       "name": "法术暴击伤害加成提高 (20—24)%",
@@ -1619,7 +1764,8 @@
         "暴击"
       ],
       "dropChance": 1000,
-      "level": 30
+      "level": 30,
+      "currency": ""
     },
     {
       "name": "法术暴击伤害加成提高 (25—29)%",
@@ -1630,7 +1776,8 @@
         "暴击"
       ],
       "dropChance": 500,
-      "level": 44
+      "level": 44,
+      "currency": ""
     },
     {
       "name": "法术暴击伤害加成提高 (30—34)%",
@@ -1641,7 +1788,8 @@
         "暴击"
       ],
       "dropChance": 250,
-      "level": 59
+      "level": 59,
+      "currency": ""
     },
     {
       "name": "法术暴击伤害加成提高 (35—39)%",
@@ -1652,7 +1800,8 @@
         "暴击"
       ],
       "dropChance": 125,
-      "level": 73
+      "level": 73,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (8—12)%照亮范围提高 5%",
@@ -1662,7 +1811,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 8
+      "level": 8,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (13—17)%照亮范围提高 10%",
@@ -1672,7 +1822,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 15
+      "level": 15,
+      "currency": ""
     },
     {
       "name": "魔力再生率提高 (18—22)%照亮范围提高 15%",
@@ -1682,7 +1833,8 @@
         "魔力"
       ],
       "dropChance": 1000,
-      "level": 30
+      "level": 30,
+      "currency": ""
     },
     {
       "name": "易燃强度提高 (51—60)%",
@@ -1694,7 +1846,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 15
+      "level": 15,
+      "currency": ""
     },
     {
       "name": "易燃强度提高 (61—70)%",
@@ -1706,7 +1859,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 30
+      "level": 30,
+      "currency": ""
     },
     {
       "name": "易燃强度提高 (71—80)%",
@@ -1718,7 +1872,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 45
+      "level": 45,
+      "currency": ""
     },
     {
       "name": "易燃强度提高 (81—90)%",
@@ -1730,7 +1885,8 @@
         "异常状态"
       ],
       "dropChance": 500,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "易燃强度提高 (91—100)%",
@@ -1742,7 +1898,8 @@
         "异常状态"
       ],
       "dropChance": 500,
-      "level": 75
+      "level": 75,
+      "currency": ""
     },
     {
       "name": "冻结积蓄值提高 (31—40)%",
@@ -1754,7 +1911,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 15
+      "level": 15,
+      "currency": ""
     },
     {
       "name": "冻结积蓄值提高 (41—50)%",
@@ -1766,7 +1924,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 30
+      "level": 30,
+      "currency": ""
     },
     {
       "name": "冻结积蓄值提高 (51—60)%",
@@ -1778,7 +1937,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 45
+      "level": 45,
+      "currency": ""
     },
     {
       "name": "冻结积蓄值提高 (61—70)%",
@@ -1790,7 +1950,8 @@
         "异常状态"
       ],
       "dropChance": 500,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "冻结积蓄值提高 (71—80)%",
@@ -1802,7 +1963,8 @@
         "异常状态"
       ],
       "dropChance": 500,
-      "level": 75
+      "level": 75,
+      "currency": ""
     },
     {
       "name": "感电几率提高 (51—60)%",
@@ -1814,7 +1976,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 15
+      "level": 15,
+      "currency": ""
     },
     {
       "name": "感电几率提高 (61—70)%",
@@ -1826,7 +1989,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 30
+      "level": 30,
+      "currency": ""
     },
     {
       "name": "感电几率提高 (71—80)%",
@@ -1838,7 +2002,8 @@
         "异常状态"
       ],
       "dropChance": 1000,
-      "level": 45
+      "level": 45,
+      "currency": ""
     },
     {
       "name": "感电几率提高 (81—90)%",
@@ -1850,7 +2015,8 @@
         "异常状态"
       ],
       "dropChance": 500,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "感电几率提高 (91—100)%",
@@ -1862,7 +2028,8 @@
         "异常状态"
       ],
       "dropChance": 500,
-      "level": 75
+      "level": 75,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (13—15)% 的额外火焰伤害",
@@ -1874,7 +2041,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 5
+      "level": 5,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (16—18)% 的额外火焰伤害",
@@ -1886,7 +2054,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (19—21)% 的额外火焰伤害",
@@ -1898,7 +2067,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (22—24)% 的额外火焰伤害",
@@ -1910,7 +2080,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (25—27)% 的额外火焰伤害",
@@ -1922,7 +2093,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (28—30)% 的额外火焰伤害",
@@ -1934,7 +2106,8 @@
         "火焰"
       ],
       "dropChance": 500,
-      "level": 80
+      "level": 80,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (13—15)% 的额外冰霜伤害",
@@ -1946,7 +2119,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 5
+      "level": 5,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (16—18)% 的额外冰霜伤害",
@@ -1958,7 +2132,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (19—21)% 的额外冰霜伤害",
@@ -1970,7 +2145,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (22—24)% 的额外冰霜伤害",
@@ -1982,7 +2158,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (25—27)% 的额外冰霜伤害",
@@ -1994,7 +2171,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (28—30)% 的额外冰霜伤害",
@@ -2006,7 +2184,8 @@
         "冰霜"
       ],
       "dropChance": 500,
-      "level": 80
+      "level": 80,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (13—15)% 的额外闪电伤害",
@@ -2018,7 +2197,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 5
+      "level": 5,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (16—18)% 的额外闪电伤害",
@@ -2030,7 +2210,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 16
+      "level": 16,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (19—21)% 的额外闪电伤害",
@@ -2042,7 +2223,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 33
+      "level": 33,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (22—24)% 的额外闪电伤害",
@@ -2054,7 +2236,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 46
+      "level": 46,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (25—27)% 的额外闪电伤害",
@@ -2066,7 +2249,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 60
+      "level": 60,
+      "currency": ""
     },
     {
       "name": "获得相当于伤害 (28—30)% 的额外闪电伤害",
@@ -2078,7 +2262,8 @@
         "闪电"
       ],
       "dropChance": 500,
-      "level": 80
+      "level": 80,
+      "currency": ""
     }
   ],
   "desecrated": [
@@ -2092,7 +2277,8 @@
         "召唤生物"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "阿曼娜姆的"
     },
     {
       "name": "元素伤害提高 (74—89)%",
@@ -2107,7 +2293,8 @@
         "闪电"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "阿曼娜姆的"
     },
     {
       "name": "消耗生命的法术造成的法术伤害提高 (74—89)%",
@@ -2117,7 +2304,8 @@
         "amanamu"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "阿曼娜姆的"
     },
     {
       "name": "祈唤法术伤害提高 (75—89)%",
@@ -2128,7 +2316,8 @@
         "施法"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "古加尔的"
     },
     {
       "name": "消耗效能提高 (5—10)%法术魔力消耗的 (15—25)% 转化为生命消耗",
@@ -2140,7 +2329,8 @@
         "施法"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "阿曼娜姆之"
     },
     {
       "name": "被你缓速的敌人受到的元素伤害提高 (4—7)%",
@@ -2150,7 +2340,8 @@
         "amanamu"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "阿曼娜姆之"
     },
     {
       "name": "法术技能的效果区域提高 (8—16)%",
@@ -2161,7 +2352,8 @@
         "施法"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "阿曼娜姆之"
     },
     {
       "name": "近期每施放一个不同的非瞬发法术，施法速度提高 (3—5)%",
@@ -2171,7 +2363,8 @@
         "kurgal"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "古加尔之"
     },
     {
       "name": "满魔时施法速度提高 (26—36)%",
@@ -2184,7 +2377,8 @@
         "速度"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "古加尔之"
     },
     {
       "name": "被你缓速的敌人受到的混沌伤害提高 (4—7)%",
@@ -2194,7 +2388,8 @@
         "kurgal"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "古加尔之"
     },
     {
       "name": "被你缓速的敌人受到的物理伤害提高 (4—7)%",
@@ -2204,7 +2399,8 @@
         "ulaman"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "乌拉曼之"
     },
     {
       "name": "法术暴击会粉碎护甲，相当于造成物理伤害的 (11—18)%",
@@ -2216,7 +2412,8 @@
         "暴击"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "乌拉曼之"
     },
     {
       "name": "粉碎的护甲提高 (31—39)%",
@@ -2226,7 +2423,8 @@
         "ulaman"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "乌拉曼之"
     },
     {
       "name": "你造成的流血强度提高 (27—38)%",
@@ -2240,7 +2438,8 @@
         "异常状态"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "乌拉曼的"
     },
     {
       "name": "获得相当于伤害 (21—25)% 的额外物理伤害",
@@ -2252,7 +2451,8 @@
         "物理"
       ],
       "dropChance": 1,
-      "level": 65
+      "level": 65,
+      "currency": "乌拉曼的"
     }
   ],
   "essence": [
@@ -2267,7 +2467,8 @@
       "dropChance": 0,
       "level": 6,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "次级魔法精华"
     },
     {
       "name": "力量、敏捷或智慧 +(9—12)",
@@ -2279,7 +2480,8 @@
       "dropChance": 0,
       "level": 8,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "次级永恒精华"
     },
     {
       "name": "力量、敏捷或智慧 +(9—12)",
@@ -2291,7 +2493,8 @@
       "dropChance": 0,
       "level": 8,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "次级永恒精华"
     },
     {
       "name": "力量、敏捷或智慧 +(9—12)",
@@ -2303,7 +2506,8 @@
       "dropChance": 0,
       "level": 8,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "次级永恒精华"
     },
     {
       "name": "法术伤害提高 (55—64)%",
@@ -2316,7 +2520,8 @@
       "dropChance": 0,
       "level": 26,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "魔法精华"
     },
     {
       "name": "力量、敏捷或智慧 +(17—20)",
@@ -2328,7 +2533,8 @@
       "dropChance": 0,
       "level": 26,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "永恒精华"
     },
     {
       "name": "力量、敏捷或智慧 +(17—20)",
@@ -2340,7 +2546,8 @@
       "dropChance": 0,
       "level": 26,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "永恒精华"
     },
     {
       "name": "力量、敏捷或智慧 +(17—20)",
@@ -2352,7 +2559,8 @@
       "dropChance": 0,
       "level": 26,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "永恒精华"
     },
     {
       "name": "法术伤害提高 (75—89)%",
@@ -2365,7 +2573,8 @@
       "dropChance": 0,
       "level": 48,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "强效魔法精华"
     },
     {
       "name": "力量、敏捷或智慧 +(25—27)",
@@ -2377,7 +2586,8 @@
       "dropChance": 0,
       "level": 44,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "强效永恒精华"
     },
     {
       "name": "力量、敏捷或智慧 +(25—27)",
@@ -2389,7 +2599,8 @@
       "dropChance": 0,
       "level": 44,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "强效永恒精华"
     },
     {
       "name": "力量、敏捷或智慧 +(25—27)",
@@ -2401,7 +2612,8 @@
       "dropChance": 0,
       "level": 44,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "强效永恒精华"
     },
     {
       "name": "法术暴击率提高 (34—39)%",
@@ -2414,7 +2626,8 @@
       "dropChance": 0,
       "level": 16,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "次级寻觅精华"
     },
     {
       "name": "法术暴击率提高 (40—46)%",
@@ -2427,7 +2640,8 @@
       "dropChance": 0,
       "level": 22,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "寻觅精华"
     },
     {
       "name": "法术暴击率提高 (47—53)%",
@@ -2440,7 +2654,8 @@
       "dropChance": 0,
       "level": 32,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "强效寻觅精华"
     },
     {
       "name": "施法速度提高 (13—16)%",
@@ -2453,7 +2668,8 @@
       "dropChance": 0,
       "level": 12,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "次级迅捷精华"
     },
     {
       "name": "施法速度提高 (17—20)%",
@@ -2466,7 +2682,8 @@
       "dropChance": 0,
       "level": 24,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "迅捷精华"
     },
     {
       "name": "施法速度提高 (25—28)%",
@@ -2479,7 +2696,8 @@
       "dropChance": 0,
       "level": 48,
       "isAlloy": false,
-      "removes": false
+      "removes": false,
+      "currency": "强效迅捷精华"
     },
     {
       "name": "所有法术技能等级 +3",
@@ -2492,7 +2710,8 @@
       "dropChance": 0,
       "level": 57,
       "isAlloy": false,
-      "removes": true
+      "removes": true,
+      "currency": "完美魔法精华"
     },
     {
       "name": "深渊领主的印记",
@@ -2502,7 +2721,8 @@
       "dropChance": 0,
       "level": 0,
       "isAlloy": false,
-      "removes": true
+      "removes": true,
+      "currency": "深渊精华"
     },
     {
       "name": "深渊领主的印记",
@@ -2512,7 +2732,8 @@
       "dropChance": 0,
       "level": 0,
       "isAlloy": false,
-      "removes": true
+      "removes": true,
+      "currency": "深渊精华"
     },
     {
       "name": "魔力消耗效能提高 (18—20)%",
@@ -2524,7 +2745,8 @@
       "dropChance": 0,
       "level": 57,
       "isAlloy": false,
-      "removes": true
+      "removes": true,
+      "currency": "完美迅捷精华"
     },
     {
       "name": "损失符文结界时，获得等同于伤害 (21—26)% 的额外火焰伤害",
@@ -2538,7 +2760,8 @@
       "dropChance": 0,
       "level": 20,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "适性合金"
     },
     {
       "name": "+(51—74) 符文结界上限",
@@ -2548,7 +2771,8 @@
       "dropChance": 0,
       "level": 20,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "防护合金"
     },
     {
       "name": "曝露效果提高 (40—50)%",
@@ -2563,7 +2787,8 @@
       "dropChance": 0,
       "level": 36,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "棱镜合金"
     },
     {
       "name": "元素灌注数量上限 +1",
@@ -2575,7 +2800,8 @@
       "dropChance": 0,
       "level": 36,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "神秘合金"
     },
     {
       "name": "镶嵌的增幅器物品效果提高 (20—30)%",
@@ -2585,7 +2811,8 @@
       "dropChance": 0,
       "level": 52,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "君王合金"
     },
     {
       "name": "+(142—188) 魔力上限所有法术技能等级 +1",
@@ -2597,7 +2824,8 @@
       "dropChance": 0,
       "level": 52,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "天界合金"
     },
     {
       "name": "施法速度提高 (26—31)%获得相当于元素伤害 (7—11)% 的额外冰霜伤害",
@@ -2607,7 +2835,8 @@
       "dropChance": 0,
       "level": 52,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "超凡合金"
     },
     {
       "name": "元素技能上限 +1",
@@ -2619,7 +2848,8 @@
       "dropChance": 0,
       "level": 52,
       "isAlloy": true,
-      "removes": true
+      "removes": true,
+      "currency": "符文缚者的合金"
     }
   ]
 }

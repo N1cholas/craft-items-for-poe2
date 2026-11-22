@@ -46,6 +46,7 @@ type RawDataFile = {
 
 export type Affix = {
   name: string
+  currency: string
   isPrefix: boolean
   id: string
   tags: string[]
@@ -96,7 +97,9 @@ async function transformAllRawDataFiles() {
 function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
   const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
 
-  const category = 'type' in rawAffix && rawAffix.type ? rawAffix.type : 'normal'
+  const hasType = 'type' in rawAffix && rawAffix.type
+
+  const category = hasType ? rawAffix.type : 'normal'
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -109,6 +112,7 @@ function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
     tags,
     dropChance: Number(rawAffix.DropChance),
     level: Number(rawAffix.Level),
+    currency: hasType ? stripHtmlTags(rawAffix.Name) : '',
   }
 }
 
@@ -128,6 +132,7 @@ function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
     level: Number(rawAffix.reqlvl),
     isAlloy: rawAffix.IsAlloy,
     removes: rawAffix.Removes,
+    currency: stripHtmlTags(rawAffix.Name),
   }
 }
 

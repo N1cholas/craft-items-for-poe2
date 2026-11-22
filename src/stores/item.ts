@@ -64,7 +64,7 @@ const itemRarityOptions = Object.entries(itemRarityLabelMap).map(([value, label]
 }))
 
 // 只放数据逻辑，不放视图逻辑
-const useItemStore = defineStore('item', () => {
+export const useItemStore = defineStore('item', () => {
   const dataStore = useDataStore()
 
   const item = ref<Item>(createInitItem())
@@ -73,17 +73,6 @@ const useItemStore = defineStore('item', () => {
     () => item.value.type,
     () => {
       item.value = createInitItem(item.value.type)
-    },
-  )
-
-  watch(
-    () => item.value.level,
-    (newLevel) => {
-      for (const [id, status] of item.value.affixesMap.entries()) {
-        if (status.level > newLevel) {
-          item.value.affixesMap.delete(id)
-        }
-      }
     },
   )
 
@@ -124,7 +113,7 @@ const useItemStore = defineStore('item', () => {
     return { prefix, suffix, locked, desecrated, crafted }
   })
 
-  // 各类别是否还有剩余名额（用于驱动 UI）
+  // 各类别是否还有剩余名额
   const countsChecked = computed(() => {
     const { prefix, suffix, locked, desecrated, crafted } = affixCounts.value
     const allowPrefix = prefix < item.value.maxPrefix
@@ -159,16 +148,18 @@ const useItemStore = defineStore('item', () => {
   const addAffix = (affix: Affix, status: AffixStatus): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
+    const { allowPrefix, allowSuffix } = countsChecked.value
 
     if (map.has(id)) return false
 
-    const { allowPrefix, allowSuffix } = countsChecked.value
+    if (affix.level > item.value.level) return false
 
     if (affix.isPrefix ? !allowPrefix : !allowSuffix) return false
 
     if (!canOccupy(status)) return false
 
-    map.set(id, { ...status, isPrefix: affix.isPrefix })
+    map.set(id, { ...status, isPrefix: affix.isPrefix, level: affix.level })
+
     return true
   }
 
@@ -176,7 +167,7 @@ const useItemStore = defineStore('item', () => {
   // 更新自己 locked -> locked => success
   // 更新自己 locked -> 非locked => success
   // 更新自己 非locked -> locked，已有别的 locked => fail
-  const updateAffix = (affix: Affix, status: Partial<AffixStatus>): boolean => {
+  const updateAffix = (affix: Affix, status: Partial<Omit<AffixStatus, 'isPrefix'>>): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
     const existing = map.get(id)
@@ -205,6 +196,41 @@ const useItemStore = defineStore('item', () => {
     return item.value.affixesMap.delete(id)
   }
 
+  const unlocked = (): number => {
+    const map = item.value.affixesMap
+    let count = 0
+    for (const [id, status] of map.entries()) {
+      if (status.locked) {
+        map.set(id, { ...status, locked: false })
+        count++
+      }
+    }
+    return count
+  }
+
+  const undesecrated = (): number => {
+    const map = item.value.affixesMap
+    let count = 0
+    for (const [id, status] of map.entries()) {
+      if (status.desecrated) {
+        map.set(id, { ...status, desecrated: false })
+        count++
+      }
+    }
+    return count
+  }
+
+  const itemAffixes = computed(() => {
+    const result: Affix[] = []
+
+    for (const [id, status] of item.value.affixesMap.entries()) {
+      const target = itemAffixesPools.value.all.find((a) => a.id === id && a.level === status.level)
+      if (target) result.push(target)
+    }
+
+    return result
+  })
+
   return {
     item,
     itemTypeOptions,
@@ -216,6 +242,8 @@ const useItemStore = defineStore('item', () => {
     updateAffix,
     resetItem,
     removeAffix,
+    unlocked,
+    undesecrated,
+    itemAffixes,
   }
 })
-export default useItemStore

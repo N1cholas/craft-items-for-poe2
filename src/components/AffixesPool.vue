@@ -1,52 +1,23 @@
 <template>
-  <t-collapse expand-mutex @change="handlePanelChange">
+  <t-collapse expand-mutex>
     <t-collapse-panel
       v-for="affixFamily in affixFamilies"
       :value="affixFamily.id"
       :key="affixFamily.id"
-      :header="cleanTitle(affixFamily.name)"
+      :header="cleanTitle(affixFamily)"
     >
-      <template #headerRightContent v-if="itemStore.item.affixesMap.has(affixFamily.id)">
-        <t-space size="small">
-          <t-button
-            :theme="itemStore.isLocked(affixFamily) ? 'primary' : 'default'"
-            variant="outline"
-            @click="() => handleLock(affixFamily)"
-            size="small"
-            :disabled="itemStore.isDesecrated(affixFamily)"
-          >
-            <t-icon v-if="itemStore.isLocked(affixFamily)" name="lock-on" />
-            <t-icon v-else name="lock-off" />
-          </t-button>
-          <t-button
-            :theme="itemStore.isDesecrated(affixFamily) ? 'primary' : 'default'"
-            variant="outline"
-            @click="() => handleDesecrate(affixFamily)"
-            size="small"
-            :disabled="itemStore.isLocked(affixFamily)"
-          >
-            亵渎
-          </t-button>
-          <t-button
-            theme="danger"
-            variant="outline"
-            @click="() => handleRemove(affixFamily)"
-            size="small"
-            :disabled="itemStore.isLocked(affixFamily)"
-          >
-            删除
-          </t-button>
-        </t-space>
-      </template>
-      <AffixList :affixes="selectedAffixFamily" cursor :handleClick="handleAdd" />
+      <AffixList
+        :affixes="generateAffixesPool.filter((a) => a.id === affixFamily.id)"
+        cursor
+        :handleClick="handleSelect"
+      />
     </t-collapse-panel>
   </t-collapse>
 </template>
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import useItemStore from '@/stores/item.ts'
+import { computed } from 'vue'
+import { useItemStore } from '@/stores/item.ts'
 import { deduplicateByMax } from '@/utils/deduplicateByMax.ts'
-import type { CollapseProps } from 'tdesign-vue-next'
 import type { Affix, DataFile } from '@/data'
 import AffixList from '@/components/AffixList.vue'
 
@@ -63,44 +34,31 @@ const generateAffixesPool = computed(() => {
 })
 
 const affixFamilies = computed(() => {
-  return deduplicateByMax(generateAffixesPool.value, 'id', 'level')
-})
-
-const curAffixIDs = ref<string[]>([])
-const handlePanelChange: CollapseProps['onChange'] = (val) => {
-  curAffixIDs.value = val.map(String)
-}
-const selectedAffixFamily = computed(() => {
-  return generateAffixesPool.value.filter((affix) => curAffixIDs.value[0] === affix.id)
-})
-
-// 这里包含添加词条和更新词条，更新的时候保留其余状态
-const handleAdd = (affix: Affix) => {
-  const target = itemStore.item.affixesMap.get(affix.id)
-  itemStore.addAffix(affix, {
-    level: affix.level,
-    locked: target?.locked,
-    desecrated: target?.desecrated,
+  return deduplicateByMax(generateAffixesPool.value, 'id', 'level').sort((a, b) => {
+    if (a.isPrefix !== b.isPrefix) return a.isPrefix ? -1 : 1
+    return a.name.localeCompare(b.name)
   })
+})
+
+const handleSelect = (affix: Affix) => {
+  const target = itemStore.item.affixesMap.get(affix.id)
+
+  target
+    ? itemStore.updateAffix(affix, { level: affix.level })
+    : itemStore.addAffix(affix, {
+        level: affix.level,
+        isPrefix: affix.isPrefix,
+        locked: false,
+        desecrated: false,
+        crafted: false,
+      })
 }
 
-const handleRemove = (affix: Affix) => {
-  itemStore.removeAffix(affix)
-}
-
-const handleLock = (affix: Affix) => {
-  itemStore.toggleAffixStatus(affix, 'locked')
-}
-
-const handleDesecrate = (affix: Affix) => {
-  itemStore.toggleAffixStatus(affix, 'desecrated')
-}
-
-const cleanTitle = (str: string): string => {
-  return str
+const cleanTitle = (affix: Affix): string => {
+  return `${affix.isPrefix ? '前缀' : '后缀'} ${affix.name
     .replace(/[()0-9.%+—–-]/g, '')
     .replace(/\s+/g, ' ')
-    .trim()
+    .trim()}`
 }
 </script>
 <style scoped></style>
