@@ -11,10 +11,12 @@ export type Item = {
   level: number
   rarity: ItemRarity
   affixesMap: Map<string, AffixStatus>
+  step: number
   maxPrefix: number
   maxSuffix: number
-  step: number
+  maxLocked: number
   maxCrafted: number
+  maxDesecrated: number
 }
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
@@ -22,16 +24,20 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   level: 82,
   rarity: 'rare',
   affixesMap: new Map<string, AffixStatus>(),
+  step: 0,
   maxPrefix: 3,
   maxSuffix: 3,
-  step: 0,
+  maxLocked: 1,
+  maxDesecrated: 1,
   maxCrafted: 1,
 })
 
 export type AffixStatus = {
-  desecrated?: boolean
-  locked?: boolean
   level: number
+  isPrefix: boolean
+  locked: boolean
+  desecrated: boolean
+  crafted: boolean
 }
 
 export const itemTypeLabelMap: Record<ItemType, string> = {
@@ -63,22 +69,6 @@ export const useItemStore = defineStore('item', () => {
 
   const item = ref<Item>(createInitItem())
 
-  const itemAffixesPools = computed(() => {
-    const pools =
-      dataStore.dataPool[item.value.type] ??
-      ({
-        normal: [],
-        desecrated: [],
-        essence: [],
-      } as DataFile)
-
-    const normal = pools.normal.filter((normal) => normal.level <= item.value.level)
-    const desecrated = pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level)
-    const essence = pools.essence.filter((essence) => essence.level <= item.value.level)
-
-    return { normal, desecrated, essence, all: [...normal, ...desecrated, ...essence] }
-  })
-
   watch(
     () => item.value.type,
     () => {
@@ -97,53 +87,107 @@ export const useItemStore = defineStore('item', () => {
     },
   )
 
+  // 物品词缀池
+  const itemAffixesPools = computed(() => {
+    const pools =
+      dataStore.dataPool[item.value.type] ??
+      ({
+        normal: [],
+        desecrated: [],
+        essence: [],
+      } as DataFile)
+
+    const normal = pools.normal.filter((normal) => normal.level <= item.value.level)
+    const desecrated = pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level)
+    const essence = pools.essence.filter((essence) => essence.level <= item.value.level)
+
+    return { normal, desecrated, essence, all: [...normal, ...desecrated, ...essence] }
+  })
+
+  // 按 affixesMap 统计各类词缀数量
   const affixCounts = computed(() => {
-    const prefix = itemAffixes.value.filter((itemAffix) => itemAffix?.isPrefix).length
-    const suffix = itemAffixes.value.length - prefix
-    const canAddPrefix = prefix < item.value.maxPrefix
-    const canAddSuffix = suffix < item.value.maxSuffix
-    return { prefix, suffix, canAddPrefix, canAddSuffix }
-  })
+    let prefix = 0
+    let suffix = 0
+    let locked = 0
+    let desecrated = 0
+    let crafted = 0
 
-  const itemAffixes = computed(() => {
-    const _itemAffixes = []
+    for (const status of item.value.affixesMap.values()) {
+      if (status.isPrefix) prefix++
+      else suffix++
 
-    for (const [id, status] of item.value.affixesMap.entries()) {
-      const target = itemAffixesPools.value.all.find(
-        (affixInPool) => affixInPool.id === id && affixInPool.level === status.level,
-      )
-      if (target) {
-        _itemAffixes.push(target)
-      }
+      if (status.locked) locked++
+      if (status.desecrated) desecrated++
+      if (status.crafted) crafted++
     }
-    return _itemAffixes
+
+    return { prefix, suffix, locked, desecrated, crafted }
   })
 
+  // 各类别是否还有剩余名额（用于驱动 UI）
+  const countsChecked = computed(() => {
+    const { prefix, suffix, locked, desecrated, crafted } = affixCounts.value
+    const allowPrefix = prefix < item.value.maxPrefix
+    const allowSuffix = suffix < item.value.maxSuffix
+    const allowLocked = locked < item.value.maxLocked
+    const allowDesecrated = desecrated < item.value.maxDesecrated
+    const allowCrafted = crafted < item.value.maxCrafted
+    return { allowPrefix, allowSuffix, allowLocked, allowDesecrated, allowCrafted }
+  })
+
+  // 校验 next 状态是否会溢出；prev 存在时先扣掉该词缀原本占用
+  const canOccupy = (
+    next: Pick<AffixStatus, 'locked' | 'desecrated' | 'crafted'>,
+    prev?: Pick<AffixStatus, 'locked' | 'desecrated' | 'crafted'>,
+  ): boolean => {
+    const { locked, desecrated, crafted } = affixCounts.value
+    const baseLocked = locked - (prev?.locked ? 1 : 0)
+    const baseDesecrated = desecrated - (prev?.desecrated ? 1 : 0)
+    const baseCrafted = crafted - (prev?.crafted ? 1 : 0)
+
+    if (next.locked && baseLocked >= item.value.maxLocked) return false
+    if (next.desecrated && baseDesecrated >= item.value.maxDesecrated) return false
+    if (next.crafted && baseCrafted >= item.value.maxCrafted) return false
+
+    return true
+  }
+
+  // test cases:
+  // 新增 locked，无其他 locked => success
+  // 新增 locked，已有 1 个 locked => fail
+  // 新增非 locked => success
   const addAffix = (affix: Affix, status: AffixStatus): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
 
-    // update
-    if (map.has(id)) return updateAffix(affix, status)
+    if (map.has(id)) return false
 
-    const canAdd = affix.isPrefix ? affixCounts.value.canAddPrefix : affixCounts.value.canAddSuffix
+    const { allowPrefix, allowSuffix } = countsChecked.value
 
-    if (!canAdd) {
-      return false
-    }
+    if (affix.isPrefix ? !allowPrefix : !allowSuffix) return false
 
-    map.set(id, status)
+    if (!canOccupy(status)) return false
+
+    map.set(id, { ...status, isPrefix: affix.isPrefix })
     return true
   }
 
+  // test cases
+  // 更新自己 locked -> locked => success
+  // 更新自己 locked -> 非locked => success
+  // 更新自己 非locked -> locked，已有别的 locked => fail
   const updateAffix = (affix: Affix, status: Partial<AffixStatus>): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
     const existing = map.get(id)
-
     if (!existing) return false
 
-    map.set(id, { ...existing, ...status })
+    const next: AffixStatus = { ...existing, ...status, isPrefix: affix.isPrefix }
+
+    // 合并后校验，扣掉该词缀原本占用
+    if (!canOccupy(next, existing)) return false
+
+    map.set(id, next)
     return true
   }
 
@@ -161,42 +205,16 @@ export const useItemStore = defineStore('item', () => {
     return item.value.affixesMap.delete(id)
   }
 
-  const toggleAffixStatus = (affix: Affix, boolStatus: keyof Omit<AffixStatus, 'level'>) => {
-    const id = affix.id
-    const target = item.value.affixesMap.get(id)
-    if (!target) {
-      return false
-    }
-
-    const isCurActive = target[boolStatus]
-
-    const map = item.value.affixesMap
-    for (const [id, affixStatus] of item.value.affixesMap.entries()) {
-      map.set(id, { ...affixStatus, [boolStatus]: false })
-    }
-
-    if (!isCurActive) map.set(id, { ...target, [boolStatus]: true })
-
-    return true
-  }
-
-  const isLocked = (affix: Affix): boolean => !!item.value.affixesMap.get(affix.id)?.locked
-
-  const isDesecrated = (affix: Affix): boolean => !!item.value.affixesMap.get(affix.id)?.desecrated
-
   return {
     item,
-    affixCounts,
     itemTypeOptions,
     itemRarityOptions,
     itemAffixesPools,
-    itemAffixes,
+    affixCounts,
+    countsChecked,
     addAffix,
     updateAffix,
     resetItem,
     removeAffix,
-    toggleAffixStatus,
-    isLocked,
-    isDesecrated,
   }
 })

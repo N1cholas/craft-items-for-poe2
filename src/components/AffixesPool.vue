@@ -38,7 +38,7 @@
           </t-button>
         </t-space>
       </template>
-      <AffixList :affixes="selectedAffixFamily" cursor :handleClick="handleSelectAffixWithTier" />
+      <AffixList :affixes="selectedAffixFamily" cursor :handleClick="handleAdd" />
     </t-collapse-panel>
   </t-collapse>
 </template>
@@ -75,7 +75,7 @@ const selectedAffixFamily = computed(() => {
 })
 
 // 这里包含添加词条和更新词条，更新的时候保留其余状态
-const handleSelectAffixWithTier = (affix: Affix) => {
+const handleAdd = (affix: Affix) => {
   const target = itemStore.item.affixesMap.get(affix.id)
   itemStore.addAffix(affix, {
     level: affix.level,
