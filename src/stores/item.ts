@@ -232,6 +232,23 @@ export const useItemStore = defineStore('item', () => {
     return result
   })
 
+  const affixTierMap = computed(() => {
+    const pools = dataStore.dataPool[item.value.type]
+    const map = new Map<string, number>()
+    if (!pools) return map
+    const all = [...pools.normal, ...pools.desecrated, ...pools.essence]
+    const byId = new Map<string, Affix[]>()
+    for (const a of all) {
+      if (!byId.has(a.id)) byId.set(a.id, [])
+      byId.get(a.id)!.push(a)
+    }
+    for (const [id, list] of byId) {
+      list.sort((a, b) => b.level - a.level)
+      list.forEach((a, i) => map.set(`${a.id}-${a.level}`, i + 1))
+    }
+    return map
+  })
+
   return {
     item,
     itemTypeOptions,
@@ -246,5 +263,6 @@ export const useItemStore = defineStore('item', () => {
     unlocked,
     undesecrated,
     itemAffixes,
+    affixTierMap,
   }
 })

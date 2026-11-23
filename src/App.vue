@@ -1,7 +1,7 @@
 <template>
-  <t-layout>
+  <t-layout id="app">
     <t-header>
-      <t-head-menu theme="light" :value="activeMenu" height="120px" @change="handleActiveMenu">
+      <t-head-menu theme="light" :value="activeMenu" height="64px" @change="handleActiveMenu">
         <template #logo>
           <img
             height="28"
@@ -10,15 +10,15 @@
             alt="logo"
           />
         </template>
-        <t-menu-item @click="() => goToPage(ROUTE_PATH.HOME)" value="home">Home</t-menu-item>
-        <t-menu-item @click="() => goToPage(ROUTE_PATH.WORKBENCH)" value="workbench"
-          >Workbench
-        </t-menu-item>
+        <t-menu-item value="home">Home</t-menu-item>
+        <t-menu-item value="workbench">Workbench</t-menu-item>
         <template #operations>
-          <a href="javascript:"
-            ><t-icon class="t-menu__operations-icon" name="notification-filled"
-          /></a>
-          <a href="javascript:"><t-icon class="t-menu__operations-icon" name="home" /></a>
+          <t-button variant="text" shape="square">
+            <t-icon name="notification-filled" />
+          </t-button>
+          <t-button variant="text" shape="square">
+            <t-icon name="home" />
+          </t-button>
         </template>
       </t-head-menu>
     </t-header>
@@ -28,22 +28,33 @@
     <t-footer> Copyright </t-footer>
   </t-layout>
 </template>
+
 <script setup lang="ts">
-import { ref, watch } from 'vue'
-import { useRoute } from 'vue-router'
-import router, { ROUTE_PATH } from '@/router'
+import { computed } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import { ROUTE_PATH } from '@/router'
 
 const route = useRoute()
-watch(
-  () => route.path,
-  (newPath) => {
-    activeMenu.value = newPath.replace('/', '')
-  },
-)
-const activeMenu = ref('home')
+const router = useRouter()
+
+const activeMenu = computed(() => route.path.split('/')[1] || 'home')
+
 const handleActiveMenu = (val: string) => {
-  activeMenu.value = val
+  const pathMap: Record<string, ROUTE_PATH> = {
+    home: ROUTE_PATH.HOME,
+    workbench: ROUTE_PATH.WORKBENCH,
+  }
+  const path = pathMap[val]
+  if (path) router.push(path)
 }
-const goToPage = (path: ROUTE_PATH) => router.push(path)
 </script>
-<style scoped></style>
+
+<style scoped>
+#app {
+  min-height: 100vh;
+}
+
+.logo {
+  display: block;
+}
+</style>

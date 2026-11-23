@@ -3,7 +3,7 @@
     <t-list-item
       class="list-item-hove"
       v-for="affix in affixes"
-      :key="affix.id + affix.level"
+      :key="`${affix.id}-${affix.level}`"
       @click="() => handleClick(affix)"
     >
       <t-tag class="prefix-text" shape="round" theme="primary" variant="outline">
@@ -29,10 +29,7 @@ interface Props {
 const { affixes, handleClick = () => void 0, cursor } = defineProps<Props>()
 const itemStore = useItemStore()
 const getTier = (affix: Affix): number =>
-  itemStore.itemAffixesPools.all
-    .filter((affixInPool) => affixInPool.id === affix.id)
-    .sort((a, b) => b.level - a.level)
-    .findIndex((affixInFamily) => affixInFamily.level === affix.level) + 1
+  itemStore.affixTierMap.get(`${affix.id}-${affix.level}`) ?? 0
 </script>
 <style scoped>
 .cursor {

@@ -20,7 +20,12 @@ import { computed } from 'vue'
 
 const itemStore = useItemStore()
 
-const curStep = computed(() => itemStore.item.step)
+const curStep = computed({
+  get: () => itemStore.item.step,
+  set: (val: number) => {
+    itemStore.item.step = val
+  },
+})
 
 const handleNext = () => {
   itemStore.item.step++
