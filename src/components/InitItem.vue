@@ -39,9 +39,10 @@
         :disabled="disabled"
         v-model="itemStore.item.level"
         :show-tooltip="true"
-        :marks="[0, 20, 40, 60, 80, 100]"
+        :min="minLevel"
+        max="82"
       />
-      <t-typography-title level="h5" :style="{ marginTop: '40px' }">
+      <t-typography-title level="h5">
         词缀上限：前缀{{ itemStore.item.maxPrefix }} 后缀{{ itemStore.item.maxSuffix }} 工艺
         {{ itemStore.item.maxCrafted }}
       </t-typography-title>

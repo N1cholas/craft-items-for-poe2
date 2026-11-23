@@ -136,9 +136,10 @@ export const useItemStore = defineStore('item', () => {
 
     if (next.locked && baseLocked >= item.value.maxLocked) return false
     if (next.desecrated && baseDesecrated >= item.value.maxDesecrated) return false
-    if (next.crafted && baseCrafted >= item.value.maxCrafted) return false
-
-    return true
+    // if (next.crafted && baseCrafted >= item.value.maxCrafted) return false
+    //
+    // return true
+    return !(next.crafted && baseCrafted >= item.value.maxCrafted)
   }
 
   // test cases:
