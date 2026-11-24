@@ -1,6 +1,7 @@
 {
   "normal": [
     {
+      "type": "normal",
       "name": "+(5—8) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -12,6 +13,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(9—12) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -23,6 +25,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(13—16) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -34,6 +37,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(17—20) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -45,6 +49,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(21—24) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -56,6 +61,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(25—27) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -67,6 +73,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(28—30) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -78,6 +85,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(31—33) 智慧",
       "id": "normal-Intelligence-属性",
       "isPrefix": false,
@@ -89,6 +97,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(10—14) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -100,6 +109,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(15—24) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -111,6 +121,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(25—34) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -122,6 +133,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(35—54) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -133,6 +145,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(55—64) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -144,6 +157,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(65—79) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -155,6 +169,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(80—89) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -166,6 +181,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(90—104) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -177,6 +193,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(105—124) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -188,6 +205,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(125—149) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -199,6 +217,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "+(150—164) 魔力上限",
       "id": "normal-IncreasedMana-魔力",
       "isPrefix": true,
@@ -210,6 +229,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "属性需求降低 15%",
       "id": "normal-LocalAttributeRequirements-",
       "isPrefix": false,
@@ -219,6 +239,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "属性需求降低 20%",
       "id": "normal-LocalAttributeRequirements-",
       "isPrefix": false,
@@ -228,6 +249,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "属性需求降低 25%",
       "id": "normal-LocalAttributeRequirements-",
       "isPrefix": false,
@@ -237,6 +259,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "属性需求降低 30%",
       "id": "normal-LocalAttributeRequirements-",
       "isPrefix": false,
@@ -246,6 +269,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "属性需求降低 35%",
       "id": "normal-LocalAttributeRequirements-",
       "isPrefix": false,
@@ -255,6 +279,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (25—34)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -267,6 +292,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (35—44)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -279,6 +305,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (45—54)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -291,6 +318,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (55—64)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -303,6 +331,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (65—74)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -315,6 +344,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (75—89)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -327,6 +357,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (90—104)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -339,6 +370,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (105—119)%",
       "id": "normal-WeaponCasterDamagePrefix-伤害-施法",
       "isPrefix": true,
@@ -351,6 +383,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (15—19)%+(17—20) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -364,6 +397,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (20—24)%+(21—24) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -377,6 +411,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (25—29)%+(25—28) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -390,6 +425,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (30—34)%+(29—33) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -403,6 +439,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (35—39)%+(34—37) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -416,6 +453,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (40—44)%+(38—41) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -429,6 +467,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术伤害提高 (45—49)%+(42—45) 魔力上限",
       "id": "normal-SpellDamageAndMana-魔力-伤害-施法",
       "isPrefix": true,
@@ -442,6 +481,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (25—34)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -455,6 +495,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (35—44)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -468,6 +509,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (45—54)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -481,6 +523,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (55—64)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -494,6 +537,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (65—74)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -507,6 +551,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (75—89)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -520,6 +565,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (90—104)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -533,6 +579,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "火焰伤害提高 (105—119)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-火焰",
       "isPrefix": true,
@@ -546,6 +593,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (25—34)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -559,6 +607,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (35—44)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -572,6 +621,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (45—54)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -585,6 +635,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (55—64)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -598,6 +649,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (65—74)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -611,6 +663,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (75—89)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -624,6 +677,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (90—104)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -637,6 +691,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冰霜伤害提高 (105—119)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-冰霜",
       "isPrefix": true,
@@ -650,6 +705,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (25—34)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -663,6 +719,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (35—44)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -676,6 +733,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (45—54)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -689,6 +747,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (55—64)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -702,6 +761,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (65—74)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -715,6 +775,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (75—89)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -728,6 +789,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (90—104)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -741,6 +803,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "闪电伤害提高 (105—119)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-元素-闪电",
       "isPrefix": true,
@@ -754,6 +817,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (25—34)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -766,6 +830,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (35—44)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -778,6 +843,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (45—54)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -790,6 +856,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (55—64)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -802,6 +869,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (65—74)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -814,6 +882,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (75—89)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -826,6 +895,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (90—104)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -838,6 +908,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "混沌伤害提高 (105—119)%",
       "id": "normal-WeaponDamageTypePrefix-伤害-混沌",
       "isPrefix": true,
@@ -850,6 +921,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(25—34)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -862,6 +934,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(35—44)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -874,6 +947,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(45—54)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -886,6 +960,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(55—64)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -898,6 +973,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(65—74)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -910,6 +986,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(75—89)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -922,6 +999,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(90—104)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -934,6 +1012,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "(105—119)% 法术物理伤害提高",
       "id": "normal-WeaponDamageTypePrefix-伤害-物理",
       "isPrefix": true,
@@ -946,6 +1025,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有法术技能等级 +1",
       "id": "normal-IncreaseSocketedGemLevel-施法-宝石",
       "isPrefix": false,
@@ -958,6 +1038,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有法术技能等级 +2",
       "id": "normal-IncreaseSocketedGemLevel-施法-宝石",
       "isPrefix": false,
@@ -970,6 +1051,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有法术技能等级 +3",
       "id": "normal-IncreaseSocketedGemLevel-施法-宝石",
       "isPrefix": false,
@@ -982,6 +1064,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有法术技能等级 +4",
       "id": "normal-IncreaseSocketedGemLevel-施法-宝石",
       "isPrefix": false,
@@ -994,6 +1077,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有火焰法术技能等级 +1",
       "id": "normal-IncreaseSocketedGemLevel-元素-火焰-施法-宝石",
       "isPrefix": false,
@@ -1008,6 +1092,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有火焰法术技能等级 +2",
       "id": "normal-IncreaseSocketedGemLevel-元素-火焰-施法-宝石",
       "isPrefix": false,
@@ -1022,6 +1107,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有火焰法术技能等级 +3",
       "id": "normal-IncreaseSocketedGemLevel-元素-火焰-施法-宝石",
       "isPrefix": false,
@@ -1036,6 +1122,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有火焰法术技能等级 +4",
       "id": "normal-IncreaseSocketedGemLevel-元素-火焰-施法-宝石",
       "isPrefix": false,
@@ -1050,6 +1137,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有火焰法术技能等级 +5",
       "id": "normal-IncreaseSocketedGemLevel-元素-火焰-施法-宝石",
       "isPrefix": false,
@@ -1064,6 +1152,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有冰霜法术技能等级 +1",
       "id": "normal-IncreaseSocketedGemLevel-元素-冰霜-施法-宝石",
       "isPrefix": false,
@@ -1078,6 +1167,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有冰霜法术技能等级 +2",
       "id": "normal-IncreaseSocketedGemLevel-元素-冰霜-施法-宝石",
       "isPrefix": false,
@@ -1092,6 +1182,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有冰霜法术技能等级 +3",
       "id": "normal-IncreaseSocketedGemLevel-元素-冰霜-施法-宝石",
       "isPrefix": false,
@@ -1106,6 +1197,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有冰霜法术技能等级 +4",
       "id": "normal-IncreaseSocketedGemLevel-元素-冰霜-施法-宝石",
       "isPrefix": false,
@@ -1120,6 +1212,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有冰霜法术技能等级 +5",
       "id": "normal-IncreaseSocketedGemLevel-元素-冰霜-施法-宝石",
       "isPrefix": false,
@@ -1134,6 +1227,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有闪电法术技能等级 +1",
       "id": "normal-IncreaseSocketedGemLevel-元素-闪电-施法-宝石",
       "isPrefix": false,
@@ -1148,6 +1242,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有闪电法术技能等级 +2",
       "id": "normal-IncreaseSocketedGemLevel-元素-闪电-施法-宝石",
       "isPrefix": false,
@@ -1162,6 +1257,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有闪电法术技能等级 +3",
       "id": "normal-IncreaseSocketedGemLevel-元素-闪电-施法-宝石",
       "isPrefix": false,
@@ -1176,6 +1272,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有闪电法术技能等级 +4",
       "id": "normal-IncreaseSocketedGemLevel-元素-闪电-施法-宝石",
       "isPrefix": false,
@@ -1190,6 +1287,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有闪电法术技能等级 +5",
       "id": "normal-IncreaseSocketedGemLevel-元素-闪电-施法-宝石",
       "isPrefix": false,
@@ -1204,6 +1302,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有混沌法术技能等级 +1",
       "id": "normal-IncreaseSocketedGemLevel-混沌-施法-宝石",
       "isPrefix": false,
@@ -1217,6 +1316,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有混沌法术技能等级 +2",
       "id": "normal-IncreaseSocketedGemLevel-混沌-施法-宝石",
       "isPrefix": false,
@@ -1230,6 +1330,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有混沌法术技能等级 +3",
       "id": "normal-IncreaseSocketedGemLevel-混沌-施法-宝石",
       "isPrefix": false,
@@ -1243,6 +1344,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有混沌法术技能等级 +4",
       "id": "normal-IncreaseSocketedGemLevel-混沌-施法-宝石",
       "isPrefix": false,
@@ -1256,6 +1358,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有混沌法术技能等级 +5",
       "id": "normal-IncreaseSocketedGemLevel-混沌-施法-宝石",
       "isPrefix": false,
@@ -1269,6 +1372,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有物理法术技能等级 +1",
       "id": "normal-IncreaseSocketedGemLevel-物理-施法-宝石",
       "isPrefix": false,
@@ -1282,6 +1386,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有物理法术技能等级 +2",
       "id": "normal-IncreaseSocketedGemLevel-物理-施法-宝石",
       "isPrefix": false,
@@ -1295,6 +1400,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有物理法术技能等级 +3",
       "id": "normal-IncreaseSocketedGemLevel-物理-施法-宝石",
       "isPrefix": false,
@@ -1308,6 +1414,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有物理法术技能等级 +4",
       "id": "normal-IncreaseSocketedGemLevel-物理-施法-宝石",
       "isPrefix": false,
@@ -1321,6 +1428,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "所有物理法术技能等级 +5",
       "id": "normal-IncreaseSocketedGemLevel-物理-施法-宝石",
       "isPrefix": false,
@@ -1334,6 +1442,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (10—19)%",
       "id": "normal-ManaRegeneration-魔力",
       "isPrefix": false,
@@ -1345,6 +1454,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (20—29)%",
       "id": "normal-ManaRegeneration-魔力",
       "isPrefix": false,
@@ -1356,6 +1466,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (30—39)%",
       "id": "normal-ManaRegeneration-魔力",
       "isPrefix": false,
@@ -1367,6 +1478,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (40—49)%",
       "id": "normal-ManaRegeneration-魔力",
       "isPrefix": false,
@@ -1378,6 +1490,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (50—59)%",
       "id": "normal-ManaRegeneration-魔力",
       "isPrefix": false,
@@ -1389,6 +1502,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (60—69)%",
       "id": "normal-ManaRegeneration-魔力",
       "isPrefix": false,
@@ -1400,6 +1514,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (4—6) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1411,6 +1526,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (7—9) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1422,6 +1538,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (10—18) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1433,6 +1550,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (19—28) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1444,6 +1562,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (29—40) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1455,6 +1574,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (41—53) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1466,6 +1586,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (54—68) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1477,6 +1598,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (69—84) 点生命",
       "id": "normal-LifeGainedFromEnemyDeath-生命",
       "isPrefix": false,
@@ -1488,6 +1610,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (2—3) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1499,6 +1622,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (4—5) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1510,6 +1634,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (6—9) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1521,6 +1646,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (10—14) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1532,6 +1658,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (15—20) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1543,6 +1670,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (21—27) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1554,6 +1682,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (28—35) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1565,6 +1694,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "每击败一名敌人获得 (36—45) 点魔力",
       "id": "normal-ManaGainedFromEnemyDeath-魔力",
       "isPrefix": false,
@@ -1576,6 +1706,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (9—12)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1588,6 +1719,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (13—16)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1600,6 +1732,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (17—20)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1612,6 +1745,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (21—24)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1624,6 +1758,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (25—28)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1636,6 +1771,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (29—32)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1648,6 +1784,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "施法速度提高 (33—35)%",
       "id": "normal-IncreasedCastSpeed-施法-速度",
       "isPrefix": false,
@@ -1660,6 +1797,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击率提高 (27—33)%",
       "id": "normal-SpellCriticalStrikeChanceIncrease-施法-暴击",
       "isPrefix": false,
@@ -1672,6 +1810,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击率提高 (34—39)%",
       "id": "normal-SpellCriticalStrikeChanceIncrease-施法-暴击",
       "isPrefix": false,
@@ -1684,6 +1823,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击率提高 (40—46)%",
       "id": "normal-SpellCriticalStrikeChanceIncrease-施法-暴击",
       "isPrefix": false,
@@ -1696,6 +1836,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击率提高 (47—53)%",
       "id": "normal-SpellCriticalStrikeChanceIncrease-施法-暴击",
       "isPrefix": false,
@@ -1708,6 +1849,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击率提高 (54—59)%",
       "id": "normal-SpellCriticalStrikeChanceIncrease-施法-暴击",
       "isPrefix": false,
@@ -1720,6 +1862,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击率提高 (60—73)%",
       "id": "normal-SpellCriticalStrikeChanceIncrease-施法-暴击",
       "isPrefix": false,
@@ -1732,6 +1875,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击伤害加成提高 (10—14)%",
       "id": "normal-CriticalStrikeMultiplier-施法-暴击",
       "isPrefix": false,
@@ -1744,6 +1888,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击伤害加成提高 (15—19)%",
       "id": "normal-CriticalStrikeMultiplier-施法-暴击",
       "isPrefix": false,
@@ -1756,6 +1901,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击伤害加成提高 (20—24)%",
       "id": "normal-CriticalStrikeMultiplier-施法-暴击",
       "isPrefix": false,
@@ -1768,6 +1914,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击伤害加成提高 (25—29)%",
       "id": "normal-CriticalStrikeMultiplier-施法-暴击",
       "isPrefix": false,
@@ -1780,6 +1927,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击伤害加成提高 (30—34)%",
       "id": "normal-CriticalStrikeMultiplier-施法-暴击",
       "isPrefix": false,
@@ -1792,6 +1940,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "法术暴击伤害加成提高 (35—39)%",
       "id": "normal-CriticalStrikeMultiplier-施法-暴击",
       "isPrefix": false,
@@ -1804,6 +1953,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (8—12)%照亮范围提高 5%",
       "id": "normal-LightRadiusAndManaRegeneration-魔力",
       "isPrefix": false,
@@ -1815,6 +1965,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (13—17)%照亮范围提高 10%",
       "id": "normal-LightRadiusAndManaRegeneration-魔力",
       "isPrefix": false,
@@ -1826,6 +1977,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "魔力再生率提高 (18—22)%照亮范围提高 15%",
       "id": "normal-LightRadiusAndManaRegeneration-魔力",
       "isPrefix": false,
@@ -1837,6 +1989,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "易燃强度提高 (51—60)%",
       "id": "normal-IgniteChanceIncrease-元素-火焰-异常状态",
       "isPrefix": false,
@@ -1850,6 +2003,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "易燃强度提高 (61—70)%",
       "id": "normal-IgniteChanceIncrease-元素-火焰-异常状态",
       "isPrefix": false,
@@ -1863,6 +2017,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "易燃强度提高 (71—80)%",
       "id": "normal-IgniteChanceIncrease-元素-火焰-异常状态",
       "isPrefix": false,
@@ -1876,6 +2031,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "易燃强度提高 (81—90)%",
       "id": "normal-IgniteChanceIncrease-元素-火焰-异常状态",
       "isPrefix": false,
@@ -1889,6 +2045,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "易燃强度提高 (91—100)%",
       "id": "normal-IgniteChanceIncrease-元素-火焰-异常状态",
       "isPrefix": false,
@@ -1902,6 +2059,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冻结积蓄值提高 (31—40)%",
       "id": "normal-FreezeDamageIncrease-元素-冰霜-异常状态",
       "isPrefix": false,
@@ -1915,6 +2073,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冻结积蓄值提高 (41—50)%",
       "id": "normal-FreezeDamageIncrease-元素-冰霜-异常状态",
       "isPrefix": false,
@@ -1928,6 +2087,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冻结积蓄值提高 (51—60)%",
       "id": "normal-FreezeDamageIncrease-元素-冰霜-异常状态",
       "isPrefix": false,
@@ -1941,6 +2101,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冻结积蓄值提高 (61—70)%",
       "id": "normal-FreezeDamageIncrease-元素-冰霜-异常状态",
       "isPrefix": false,
@@ -1954,6 +2115,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "冻结积蓄值提高 (71—80)%",
       "id": "normal-FreezeDamageIncrease-元素-冰霜-异常状态",
       "isPrefix": false,
@@ -1967,6 +2129,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "感电几率提高 (51—60)%",
       "id": "normal-ShockChanceIncrease-元素-闪电-异常状态",
       "isPrefix": false,
@@ -1980,6 +2143,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "感电几率提高 (61—70)%",
       "id": "normal-ShockChanceIncrease-元素-闪电-异常状态",
       "isPrefix": false,
@@ -1993,6 +2157,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "感电几率提高 (71—80)%",
       "id": "normal-ShockChanceIncrease-元素-闪电-异常状态",
       "isPrefix": false,
@@ -2006,6 +2171,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "感电几率提高 (81—90)%",
       "id": "normal-ShockChanceIncrease-元素-闪电-异常状态",
       "isPrefix": false,
@@ -2019,6 +2185,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "感电几率提高 (91—100)%",
       "id": "normal-ShockChanceIncrease-元素-闪电-异常状态",
       "isPrefix": false,
@@ -2032,6 +2199,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (13—15)% 的额外火焰伤害",
       "id": "normal-FireDamage-伤害-元素-火焰",
       "isPrefix": true,
@@ -2045,6 +2213,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (16—18)% 的额外火焰伤害",
       "id": "normal-FireDamage-伤害-元素-火焰",
       "isPrefix": true,
@@ -2058,6 +2227,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (19—21)% 的额外火焰伤害",
       "id": "normal-FireDamage-伤害-元素-火焰",
       "isPrefix": true,
@@ -2071,6 +2241,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (22—24)% 的额外火焰伤害",
       "id": "normal-FireDamage-伤害-元素-火焰",
       "isPrefix": true,
@@ -2084,6 +2255,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (25—27)% 的额外火焰伤害",
       "id": "normal-FireDamage-伤害-元素-火焰",
       "isPrefix": true,
@@ -2097,6 +2269,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (28—30)% 的额外火焰伤害",
       "id": "normal-FireDamage-伤害-元素-火焰",
       "isPrefix": true,
@@ -2110,6 +2283,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (13—15)% 的额外冰霜伤害",
       "id": "normal-ColdDamage-伤害-元素-冰霜",
       "isPrefix": true,
@@ -2123,6 +2297,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (16—18)% 的额外冰霜伤害",
       "id": "normal-ColdDamage-伤害-元素-冰霜",
       "isPrefix": true,
@@ -2136,6 +2311,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (19—21)% 的额外冰霜伤害",
       "id": "normal-ColdDamage-伤害-元素-冰霜",
       "isPrefix": true,
@@ -2149,6 +2325,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (22—24)% 的额外冰霜伤害",
       "id": "normal-ColdDamage-伤害-元素-冰霜",
       "isPrefix": true,
@@ -2162,6 +2339,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (25—27)% 的额外冰霜伤害",
       "id": "normal-ColdDamage-伤害-元素-冰霜",
       "isPrefix": true,
@@ -2175,6 +2353,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (28—30)% 的额外冰霜伤害",
       "id": "normal-ColdDamage-伤害-元素-冰霜",
       "isPrefix": true,
@@ -2188,6 +2367,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (13—15)% 的额外闪电伤害",
       "id": "normal-LightningDamage-伤害-元素-闪电",
       "isPrefix": true,
@@ -2201,6 +2381,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (16—18)% 的额外闪电伤害",
       "id": "normal-LightningDamage-伤害-元素-闪电",
       "isPrefix": true,
@@ -2214,6 +2395,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (19—21)% 的额外闪电伤害",
       "id": "normal-LightningDamage-伤害-元素-闪电",
       "isPrefix": true,
@@ -2227,6 +2409,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (22—24)% 的额外闪电伤害",
       "id": "normal-LightningDamage-伤害-元素-闪电",
       "isPrefix": true,
@@ -2240,6 +2423,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (25—27)% 的额外闪电伤害",
       "id": "normal-LightningDamage-伤害-元素-闪电",
       "isPrefix": true,
@@ -2253,6 +2437,7 @@
       "currency": ""
     },
     {
+      "type": "normal",
       "name": "获得相当于伤害 (28—30)% 的额外闪电伤害",
       "id": "normal-LightningDamage-伤害-元素-闪电",
       "isPrefix": true,
@@ -2268,6 +2453,7 @@
   ],
   "desecrated": [
     {
+      "type": "desecrated",
       "name": "法术伤害提高 (55—64)%召唤生物的伤害提高 (55—64)%",
       "id": "Desecrated-MinionDamage-amanamu-施法-召唤生物",
       "isPrefix": true,
@@ -2281,6 +2467,7 @@
       "currency": "阿曼娜姆的"
     },
     {
+      "type": "desecrated",
       "name": "元素伤害提高 (74—89)%",
       "id": "Desecrated-WeaponDamageTypePrefix-amanamu-伤害-元素-火焰-冰霜-闪电",
       "isPrefix": true,
@@ -2297,6 +2484,7 @@
       "currency": "阿曼娜姆的"
     },
     {
+      "type": "desecrated",
       "name": "消耗生命的法术造成的法术伤害提高 (74—89)%",
       "id": "Desecrated-WeaponCasterDamagePrefix-amanamu",
       "isPrefix": true,
@@ -2308,6 +2496,7 @@
       "currency": "阿曼娜姆的"
     },
     {
+      "type": "desecrated",
       "name": "祈唤法术伤害提高 (75—89)%",
       "id": "Desecrated-WeaponCasterDamagePrefix-kurgal-施法",
       "isPrefix": true,
@@ -2320,6 +2509,7 @@
       "currency": "古加尔的"
     },
     {
+      "type": "desecrated",
       "name": "消耗效能提高 (5—10)%法术魔力消耗的 (15—25)% 转化为生命消耗",
       "id": "Desecrated-SkillLifeCost-amanamu-生命-施法",
       "isPrefix": false,
@@ -2333,6 +2523,7 @@
       "currency": "阿曼娜姆之"
     },
     {
+      "type": "desecrated",
       "name": "被你缓速的敌人受到的元素伤害提高 (4—7)%",
       "id": "Desecrated-HinderedEnemyTakeIncreasedDamage-amanamu",
       "isPrefix": false,
@@ -2344,6 +2535,7 @@
       "currency": "阿曼娜姆之"
     },
     {
+      "type": "desecrated",
       "name": "法术技能的效果区域提高 (8—16)%",
       "id": "Desecrated-SpellAreaOfEffect-amanamu-施法",
       "isPrefix": false,
@@ -2356,6 +2548,7 @@
       "currency": "阿曼娜姆之"
     },
     {
+      "type": "desecrated",
       "name": "近期每施放一个不同的非瞬发法术，施法速度提高 (3—5)%",
       "id": "Desecrated-IncreasedCastSpeed-kurgal",
       "isPrefix": false,
@@ -2367,6 +2560,7 @@
       "currency": "古加尔之"
     },
     {
+      "type": "desecrated",
       "name": "满魔时施法速度提高 (26—36)%",
       "id": "Desecrated-IncreasedCastSpeed-kurgal-魔力-施法-速度",
       "isPrefix": false,
@@ -2381,6 +2575,7 @@
       "currency": "古加尔之"
     },
     {
+      "type": "desecrated",
       "name": "被你缓速的敌人受到的混沌伤害提高 (4—7)%",
       "id": "Desecrated-HinderedEnemyTakeIncreasedDamage-kurgal",
       "isPrefix": false,
@@ -2392,6 +2587,7 @@
       "currency": "古加尔之"
     },
     {
+      "type": "desecrated",
       "name": "被你缓速的敌人受到的物理伤害提高 (4—7)%",
       "id": "Desecrated-HinderedEnemyTakeIncreasedDamage-ulaman",
       "isPrefix": false,
@@ -2403,6 +2599,7 @@
       "currency": "乌拉曼之"
     },
     {
+      "type": "desecrated",
       "name": "法术暴击会粉碎护甲，相当于造成物理伤害的 (11—18)%",
       "id": "Desecrated-ArmourBreak-ulaman-施法-暴击",
       "isPrefix": false,
@@ -2416,6 +2613,7 @@
       "currency": "乌拉曼之"
     },
     {
+      "type": "desecrated",
       "name": "粉碎的护甲提高 (31—39)%",
       "id": "Desecrated-ArmourBreak-ulaman",
       "isPrefix": false,
@@ -2427,6 +2625,7 @@
       "currency": "乌拉曼之"
     },
     {
+      "type": "desecrated",
       "name": "你造成的流血强度提高 (27—38)%",
       "id": "Desecrated-BleedingDamage-ulaman-伤害-物理-攻击-异常状态",
       "isPrefix": true,
@@ -2442,6 +2641,7 @@
       "currency": "乌拉曼的"
     },
     {
+      "type": "desecrated",
       "name": "获得相当于伤害 (21—25)% 的额外物理伤害",
       "id": "Desecrated-MartialWeaponGainedDamage-ulaman-伤害-物理",
       "isPrefix": true,
@@ -2457,6 +2657,7 @@
   ],
   "essence": [
     {
+      "type": "essence",
       "name": "法术伤害提高 (35—44)%",
       "id": "essence-WeaponCasterDamagePrefix-伤害-施法-1",
       "isPrefix": true,
@@ -2471,6 +2672,7 @@
       "currency": "次级魔法精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(9—12)",
       "id": "essence-Strength-属性-2",
       "isPrefix": false,
@@ -2484,6 +2686,7 @@
       "currency": "次级永恒精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(9—12)",
       "id": "essence-Dexterity-属性-2",
       "isPrefix": false,
@@ -2497,6 +2700,7 @@
       "currency": "次级永恒精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(9—12)",
       "id": "essence-Intelligence-属性-2",
       "isPrefix": false,
@@ -2510,6 +2714,7 @@
       "currency": "次级永恒精华"
     },
     {
+      "type": "essence",
       "name": "法术伤害提高 (55—64)%",
       "id": "essence-WeaponCasterDamagePrefix-伤害-施法-1",
       "isPrefix": true,
@@ -2524,6 +2729,7 @@
       "currency": "魔法精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(17—20)",
       "id": "essence-Strength-属性-2",
       "isPrefix": false,
@@ -2537,6 +2743,7 @@
       "currency": "永恒精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(17—20)",
       "id": "essence-Dexterity-属性-2",
       "isPrefix": false,
@@ -2550,6 +2757,7 @@
       "currency": "永恒精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(17—20)",
       "id": "essence-Intelligence-属性-2",
       "isPrefix": false,
@@ -2563,6 +2771,7 @@
       "currency": "永恒精华"
     },
     {
+      "type": "essence",
       "name": "法术伤害提高 (75—89)%",
       "id": "essence-WeaponCasterDamagePrefix-伤害-施法-1",
       "isPrefix": true,
@@ -2577,6 +2786,7 @@
       "currency": "强效魔法精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(25—27)",
       "id": "essence-Strength-属性-2",
       "isPrefix": false,
@@ -2590,6 +2800,7 @@
       "currency": "强效永恒精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(25—27)",
       "id": "essence-Dexterity-属性-2",
       "isPrefix": false,
@@ -2603,6 +2814,7 @@
       "currency": "强效永恒精华"
     },
     {
+      "type": "essence",
       "name": "力量、敏捷或智慧 +(25—27)",
       "id": "essence-Intelligence-属性-2",
       "isPrefix": false,
@@ -2616,6 +2828,7 @@
       "currency": "强效永恒精华"
     },
     {
+      "type": "essence",
       "name": "法术暴击率提高 (34—39)%",
       "id": "essence-SpellCriticalStrikeChanceIncrease-施法-暴击-2",
       "isPrefix": false,
@@ -2630,6 +2843,7 @@
       "currency": "次级寻觅精华"
     },
     {
+      "type": "essence",
       "name": "法术暴击率提高 (40—46)%",
       "id": "essence-SpellCriticalStrikeChanceIncrease-施法-暴击-2",
       "isPrefix": false,
@@ -2644,6 +2858,7 @@
       "currency": "寻觅精华"
     },
     {
+      "type": "essence",
       "name": "法术暴击率提高 (47—53)%",
       "id": "essence-SpellCriticalStrikeChanceIncrease-施法-暴击-2",
       "isPrefix": false,
@@ -2658,6 +2873,7 @@
       "currency": "强效寻觅精华"
     },
     {
+      "type": "essence",
       "name": "施法速度提高 (13—16)%",
       "id": "essence-IncreasedCastSpeed-施法-速度-2",
       "isPrefix": false,
@@ -2672,6 +2888,7 @@
       "currency": "次级迅捷精华"
     },
     {
+      "type": "essence",
       "name": "施法速度提高 (17—20)%",
       "id": "essence-IncreasedCastSpeed-施法-速度-2",
       "isPrefix": false,
@@ -2686,6 +2903,7 @@
       "currency": "迅捷精华"
     },
     {
+      "type": "essence",
       "name": "施法速度提高 (25—28)%",
       "id": "essence-IncreasedCastSpeed-施法-速度-2",
       "isPrefix": false,
@@ -2700,6 +2918,7 @@
       "currency": "强效迅捷精华"
     },
     {
+      "type": "essence",
       "name": "所有法术技能等级 +3",
       "id": "essence-IncreaseSocketedGemLevel-施法-宝石-2",
       "isPrefix": false,
@@ -2714,6 +2933,7 @@
       "currency": "完美魔法精华"
     },
     {
+      "type": "essence",
       "name": "深渊领主的印记",
       "id": "essence-EssenceAbyss--1",
       "isPrefix": true,
@@ -2725,6 +2945,7 @@
       "currency": "深渊精华"
     },
     {
+      "type": "essence",
       "name": "深渊领主的印记",
       "id": "essence-EssenceAbyss--2",
       "isPrefix": false,
@@ -2736,6 +2957,7 @@
       "currency": "深渊精华"
     },
     {
+      "type": "essence",
       "name": "魔力消耗效能提高 (18—20)%",
       "id": "essence-ManaCostEfficiency-魔力-2",
       "isPrefix": false,
@@ -2749,6 +2971,7 @@
       "currency": "完美迅捷精华"
     },
     {
+      "type": "alloy",
       "name": "损失符文结界时，获得等同于伤害 (21—26)% 的额外火焰伤害",
       "id": "essence-FireDamage-伤害-元素-火焰-1",
       "isPrefix": true,
@@ -2764,6 +2987,7 @@
       "currency": "适性合金"
     },
     {
+      "type": "alloy",
       "name": "+(51—74) 符文结界上限",
       "id": "essence-BaseRunicWard--2",
       "isPrefix": false,
@@ -2775,6 +2999,7 @@
       "currency": "防护合金"
     },
     {
+      "type": "alloy",
       "name": "曝露效果提高 (40—50)%",
       "id": "essence-ExposureEffect-元素-火焰-冰霜-闪电-2",
       "isPrefix": false,
@@ -2791,6 +3016,7 @@
       "currency": "棱镜合金"
     },
     {
+      "type": "alloy",
       "name": "元素灌注数量上限 +1",
       "id": "essence-ElementalInfusion-元素-2",
       "isPrefix": false,
@@ -2804,6 +3030,7 @@
       "currency": "神秘合金"
     },
     {
+      "type": "alloy",
       "name": "镶嵌的增幅器物品效果提高 (20—30)%",
       "id": "essence-SoulCore--2",
       "isPrefix": false,
@@ -2815,6 +3042,7 @@
       "currency": "君王合金"
     },
     {
+      "type": "alloy",
       "name": "+(142—188) 魔力上限所有法术技能等级 +1",
       "id": "essence-IncreasedMana-魔力-1",
       "isPrefix": true,
@@ -2828,6 +3056,7 @@
       "currency": "天界合金"
     },
     {
+      "type": "alloy",
       "name": "施法速度提高 (26—31)%获得相当于元素伤害 (7—11)% 的额外冰霜伤害",
       "id": "essence-IncreasedCastSpeed--2",
       "isPrefix": false,
@@ -2839,6 +3068,7 @@
       "currency": "超凡合金"
     },
     {
+      "type": "alloy",
       "name": "元素技能上限 +1",
       "id": "essence-ElementalSkillLimit-元素-2",
       "isPrefix": false,

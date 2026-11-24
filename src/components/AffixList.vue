@@ -7,7 +7,7 @@
       @click="() => handleClick(affix)"
     >
       <t-tag class="prefix" shape="round" theme="primary" variant="outline">
-        {{ `T${getTier(affix)}` }}
+        {{ detail ? detailTextPrefix(affix) : textPrefix(affix) }}
         {{ affix.isPrefix ? '前缀' : '后缀' }}
       </t-tag>
       {{ affix.name }}
@@ -16,18 +16,18 @@
           <t-button
             @click.stop="() => toggleStatus(affix, 'locked')"
             size="small"
-            :theme="itemStore.item.affixesMap.get(affix.id)?.locked ? 'primary' : 'default'"
-            :variant="itemStore.item.affixesMap.get(affix.id)?.locked ? 'base' : 'outline'"
-            :disabled="itemStore.item.affixesMap.get(affix.id)?.desecrated"
+            :theme="itemStore.statusOf(affix)?.locked ? 'primary' : 'default'"
+            :variant="itemStore.statusOf(affix)?.locked ? 'base' : 'outline'"
+            :disabled="itemStore.statusOf(affix)?.desecrated"
           >
             锁定
           </t-button>
           <t-button
             @click.stop="() => toggleStatus(affix, 'desecrated')"
             size="small"
-            :theme="itemStore.item.affixesMap.get(affix.id)?.desecrated ? 'primary' : 'default'"
-            :variant="itemStore.item.affixesMap.get(affix.id)?.desecrated ? 'base' : 'outline'"
-            :disabled="itemStore.item.affixesMap.get(affix.id)?.locked"
+            :theme="itemStore.statusOf(affix)?.desecrated ? 'primary' : 'default'"
+            :variant="itemStore.statusOf(affix)?.desecrated ? 'base' : 'outline'"
+            :disabled="itemStore.statusOf(affix)?.locked"
           >
             亵渎
           </t-button>
@@ -36,7 +36,7 @@
             size="small"
             theme="danger"
             variant="outline"
-            :disabled="itemStore.item.affixesMap.get(affix.id)?.locked"
+            :disabled="itemStore.statusOf(affix)?.locked"
           >
             删除
           </t-button>
@@ -56,16 +56,17 @@ interface Props {
   handleClick?: (affix: Affix) => void
   cursor?: boolean
   action?: boolean
+  detail?: boolean
 }
 
-const { affixes, handleClick = () => void 0, cursor, action } = defineProps<Props>()
+const { affixes, handleClick = () => void 0, cursor, action, detail } = defineProps<Props>()
 const itemStore = useItemStore()
 
 const getTier = (affix: Affix): number =>
   itemStore.affixTierMap.get(`${affix.id}-${affix.level}`) ?? 0
 
 const toggleStatus = (affix: Affix, status: 'locked' | 'desecrated'): void => {
-  const current = itemStore.item.affixesMap.get(affix.id)?.[status] ?? false
+  const current = itemStore.statusOf(affix)?.[status] ?? false
 
   if (current) {
     itemStore.updateAffix(affix, { [status]: false })
@@ -75,6 +76,16 @@ const toggleStatus = (affix: Affix, status: 'locked' | 'desecrated'): void => {
     itemStore.updateAffix(affix, { [status]: true })
   }
 }
+
+const textPrefix = (affix: Affix) => {
+  if (affix.type === 'desecrated') return '深渊'
+  if (affix.type === 'essence') return '精华'
+  if (affix.type === 'alloy') return '合金'
+  return 'T' + getTier(affix)
+}
+
+const detailTextPrefix = (affix: Affix) =>
+  affix.type === 'normal' ? 'T' + getTier(affix) : affix.currency
 </script>
 
 <style scoped>

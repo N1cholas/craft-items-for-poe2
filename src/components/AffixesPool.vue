@@ -10,6 +10,7 @@
         :affixes="generateAffixesPool.filter((a) => a.id === affixFamily.id)"
         cursor
         :handleClick="handleSelect"
+        detail
       />
     </t-collapse-panel>
   </t-collapse>
@@ -46,6 +47,8 @@ const handleSelect = (affix: Affix) => {
   target
     ? itemStore.updateAffix(affix, { level: affix.level })
     : itemStore.addAffix(affix, {
+        level: affix.level,
+        isPrefix: affix.isPrefix,
         locked: false,
         desecrated: false,
         crafted: false,

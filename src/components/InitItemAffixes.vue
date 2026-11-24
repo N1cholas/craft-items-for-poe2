@@ -10,7 +10,12 @@
         <AffixesPool type="desecrated" />
       </template>
     </t-tab-panel>
-    <t-tab-panel class="collapse-wrapper" :value="2" label="精华词条" :destroy-on-hide="false">
+    <t-tab-panel
+      class="collapse-wrapper"
+      :value="2"
+      label="精华和合金词条"
+      :destroy-on-hide="false"
+    >
       <template #panel>
         <AffixesPool type="essence" />
       </template>
@@ -26,6 +31,7 @@ const curTap = ref(0)
 <style scoped>
 .collapse-wrapper {
   height: calc(100vh - 350px);
+  min-height: 500px;
   overflow: scroll;
 }
 </style>

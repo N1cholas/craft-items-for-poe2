@@ -45,6 +45,7 @@ type RawDataFile = {
 }
 
 export type Affix = {
+  type: 'normal' | 'desecrated' | 'essence' | 'alloy'
   name: string
   currency: string
   isPrefix: boolean
@@ -78,6 +79,7 @@ async function transformAllRawDataFiles() {
       const fileContent: DataFile = {
         normal: rawDataFile.normal.map(createAffix),
         desecrated: rawDataFile.desecrated.map(createAffix),
+        // 这个池子有精华、深渊精华和合金
         essence: rawDataFile.essence
           .map(createCraftedAffix)
           .concat(rawDataFile.perfect_essence.map(createCraftedAffix)),
@@ -106,6 +108,7 @@ function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
   const id = `${category}-${family}-${tags.join('-')}`
 
   return {
+    type: hasType ? 'desecrated' : 'normal',
     name: stripHtmlTags(rawAffix.str),
     id,
     isPrefix: rawAffix.ModGenerationTypeID === '1',
@@ -124,6 +127,7 @@ function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
   const id = `${rawAffix.type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
 
   return {
+    type: rawAffix.IsAlloy ? 'alloy' : 'essence',
     name: stripHtmlTags(rawAffix.str),
     id,
     isPrefix: rawAffix.ModGenerationTypeID === '1',

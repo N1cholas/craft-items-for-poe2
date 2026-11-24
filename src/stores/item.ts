@@ -123,7 +123,7 @@ export const useItemStore = defineStore('item', () => {
     return { allowPrefix, allowSuffix, allowLocked, allowDesecrated, allowCrafted }
   })
 
-  // add or update affix 的校验
+  // 校验
   const canOccupy = (
     next: Pick<AffixStatus, 'locked' | 'desecrated' | 'crafted'>,
     prev?: Pick<AffixStatus, 'locked' | 'desecrated' | 'crafted'>,
@@ -135,17 +135,18 @@ export const useItemStore = defineStore('item', () => {
 
     if (next.locked && baseLocked >= item.value.maxLocked) return false
     if (next.desecrated && baseDesecrated >= item.value.maxDesecrated) return false
-    // if (next.crafted && baseCrafted >= item.value.maxCrafted) return false
-    //
-    // return true
-    return !(next.crafted && baseCrafted >= item.value.maxCrafted)
+    if (next.crafted && baseCrafted >= item.value.maxCrafted) return false
+
+    if (next.desecrated && next.locked) return false
+
+    return true
   }
 
   // test cases:
   // 新增 locked，无其他 locked => success
   // 新增 locked，已有 1 个 locked => fail
   // 新增非 locked => success
-  const addAffix = (affix: Affix, status: Omit<AffixStatus, 'isPrefix' | 'level'>): boolean => {
+  const addAffix = (affix: Affix, status: AffixStatus): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
     const { allowPrefix, allowSuffix } = countsChecked.value
@@ -248,6 +249,8 @@ export const useItemStore = defineStore('item', () => {
     return map
   })
 
+  const statusOf = (affix: Affix) => item.value.affixesMap.get(affix.id)
+
   return {
     item,
     itemTypeOptions,
@@ -263,5 +266,6 @@ export const useItemStore = defineStore('item', () => {
     undesecrated,
     itemAffixes,
     affixTierMap,
+    statusOf,
   }
 })
