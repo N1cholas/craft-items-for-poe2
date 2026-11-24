@@ -14,6 +14,15 @@
       <template #action v-if="action">
         <div class="action-wrapper">
           <t-button
+            @click.stop="() => toggleStatus(affix, 'desecrated')"
+            size="small"
+            :theme="itemStore.statusOf(affix)?.desecrated ? 'primary' : 'default'"
+            :variant="itemStore.statusOf(affix)?.desecrated ? 'base' : 'outline'"
+            :disabled="!itemStore.countsChecked.allowDesecrated"
+          >
+            亵渎
+          </t-button>
+          <t-button
             @click.stop="() => toggleStatus(affix, 'locked')"
             size="small"
             :theme="itemStore.statusOf(affix)?.locked ? 'primary' : 'default'"
@@ -21,15 +30,6 @@
             :disabled="itemStore.statusOf(affix)?.desecrated"
           >
             锁定
-          </t-button>
-          <t-button
-            @click.stop="() => toggleStatus(affix, 'desecrated')"
-            size="small"
-            :theme="itemStore.statusOf(affix)?.desecrated ? 'primary' : 'default'"
-            :variant="itemStore.statusOf(affix)?.desecrated ? 'base' : 'outline'"
-            :disabled="itemStore.statusOf(affix)?.locked"
-          >
-            亵渎
           </t-button>
           <t-button
             @click.stop="() => itemStore.removeAffix(affix)"

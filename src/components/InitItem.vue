@@ -82,7 +82,15 @@
       <AffixList :affixes="initAffixes" action />
     </template>
     <template #right>
-      <t-typography-title level="h5">选择初始化词缀</t-typography-title>
+      <t-typography-title level="h5">
+        初始化词缀:
+        {{ itemStore.itemAffixStatusCounts.prefix.length }}/{{ itemStore.item.maxPrefix }} 前缀
+        {{ itemStore.itemAffixStatusCounts.suffix.length }}/{{ itemStore.item.maxSuffix }} 后缀
+        {{ itemStore.itemAffixStatusCounts.desecrated.length }}/{{ itemStore.item.maxDesecrated }}
+        亵渎词条
+        {{ itemStore.itemAffixStatusCounts.crafted.length }}/{{ itemStore.item.maxCrafted }}
+        工艺词条
+      </t-typography-title>
       <InitItemAffixes />
     </template>
   </EqualLayout>

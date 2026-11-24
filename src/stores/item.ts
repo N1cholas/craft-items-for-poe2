@@ -101,7 +101,7 @@ export const useItemStore = defineStore('item', () => {
     }
   })
 
-  const affixStatus = computed(() => {
+  const itemAffixStatusCounts = computed(() => {
     const prefix: string[] = []
     const suffix: string[] = []
     const locked: string[] = []
@@ -122,7 +122,7 @@ export const useItemStore = defineStore('item', () => {
 
   // 词缀类型是否溢出
   const countsChecked = computed(() => {
-    const { prefix, suffix, locked, desecrated, crafted } = affixStatus.value
+    const { prefix, suffix, locked, desecrated, crafted } = itemAffixStatusCounts.value
     const allowPrefix = prefix.length < item.value.maxPrefix
     const allowSuffix = suffix.length < item.value.maxSuffix
     const allowLocked = locked.length < item.value.maxLocked
@@ -136,7 +136,7 @@ export const useItemStore = defineStore('item', () => {
     next: Omit<AffixStatus, 'isPrefix' | 'level'>,
     prev?: Omit<AffixStatus, 'isPrefix' | 'level'>,
   ): boolean => {
-    const { locked, desecrated, crafted } = affixStatus.value
+    const { locked, desecrated, crafted } = itemAffixStatusCounts.value
     const baseLocked = locked.length - (prev?.locked ? 1 : 0)
     const baseDesecrated = desecrated.length - (prev?.desecrated ? 1 : 0)
     const baseCrafted = crafted.length - (prev?.crafted ? 1 : 0)
@@ -264,7 +264,7 @@ export const useItemStore = defineStore('item', () => {
     ITEM_TYPE_OPTIONS,
     ITEM_RARITY_OPTIONS,
     itemAffixesPools,
-    affixStatus,
+    itemAffixStatusCounts,
     countsChecked,
     addAffix,
     updateAffix,

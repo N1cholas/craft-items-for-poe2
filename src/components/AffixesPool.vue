@@ -42,15 +42,33 @@ const affixFamilies = computed(() => {
 })
 
 const handleSelect = (affix: Affix) => {
-  const target = itemStore.item.affixesMap.get(affix.id)
+  if (affix.type === 'normal') {
+    const target = itemStore.item.affixesMap.get(affix.id)
 
-  target
-    ? itemStore.updateAffix(affix, { level: affix.level })
-    : itemStore.addAffix(affix, {
-        locked: false,
-        desecrated: false,
-        crafted: false,
-      })
+    target
+      ? itemStore.updateAffix(affix, { level: affix.level })
+      : itemStore.addAffix(affix, {
+          locked: false,
+          desecrated: false,
+          crafted: false,
+        })
+  }
+
+  if (affix.type === 'desecrated') {
+    itemStore.addAffix(affix, {
+      desecrated: true,
+      crafted: false,
+      locked: false,
+    })
+  }
+
+  if (affix.type === 'essence' || affix.type === 'alloy') {
+    itemStore.addAffix(affix, {
+      desecrated: false,
+      crafted: true,
+      locked: false,
+    })
+  }
 }
 
 const cleanTitle = (affix: Affix): string => {
