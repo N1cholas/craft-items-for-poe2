@@ -40,25 +40,25 @@ export type AffixStatus = {
   crafted: boolean
 }
 
-export const itemTypeLabelMap: Record<ItemType, string> = {
+export const ITEM_TYPE_MAP: Record<ItemType, string> = {
   bow: '弓',
   daggers: '匕首',
   quarterstaves: '细仗',
   wand: '法杖',
 }
 
-export const itemRarityLabelMap: Record<ItemRarity, string> = {
+export const ITEM_RARITY_MAP: Record<ItemRarity, string> = {
   normal: '普通',
   magic: '魔法',
   rare: '稀有',
 }
 
-const itemTypeOptions = Object.entries(itemTypeLabelMap).map(([value, label]) => ({
+const ITEM_TYPE_OPTIONS = Object.entries(ITEM_TYPE_MAP).map(([value, label]) => ({
   value,
   label,
 }))
 
-const itemRarityOptions = Object.entries(itemRarityLabelMap).map(([value, label]) => ({
+const ITEM_RARITY_OPTIONS = Object.entries(ITEM_RARITY_MAP).map(([value, label]) => ({
   value,
   label,
 }))
@@ -133,8 +133,8 @@ export const useItemStore = defineStore('item', () => {
 
   // 校验
   const canOccupy = (
-    next: Pick<AffixStatus, 'locked' | 'desecrated' | 'crafted'>,
-    prev?: Pick<AffixStatus, 'locked' | 'desecrated' | 'crafted'>,
+    next: Omit<AffixStatus, 'isPrefix' | 'level'>,
+    prev?: Omit<AffixStatus, 'isPrefix' | 'level'>,
   ): boolean => {
     const { locked, desecrated, crafted } = affixStatus.value
     const baseLocked = locked.length - (prev?.locked ? 1 : 0)
@@ -154,7 +154,7 @@ export const useItemStore = defineStore('item', () => {
   // 新增 locked，无其他 locked => success
   // 新增 locked，已有 1 个 locked => fail
   // 新增非 locked => success
-  const addAffix = (affix: Affix, status: AffixStatus): boolean => {
+  const addAffix = (affix: Affix, status: Omit<AffixStatus, 'isPrefix' | 'level'>): boolean => {
     const map = item.value.affixesMap
     const id = affix.id
     const { allowPrefix, allowSuffix } = countsChecked.value
@@ -244,7 +244,7 @@ export const useItemStore = defineStore('item', () => {
     const pools = dataStore.dataPool[item.value.type]
     const map = new Map<string, number>()
     if (!pools) return map
-    const all = [...pools.normal, ...pools.desecrated, ...pools.essence]
+    const all = [...pools.normal, ...pools.desecrated, ...pools.essence, ...pools.alloy]
     const byId = new Map<string, Affix[]>()
     for (const a of all) {
       if (!byId.has(a.id)) byId.set(a.id, [])
@@ -261,8 +261,8 @@ export const useItemStore = defineStore('item', () => {
 
   return {
     item,
-    itemTypeOptions,
-    itemRarityOptions,
+    ITEM_TYPE_OPTIONS,
+    ITEM_RARITY_OPTIONS,
     itemAffixesPools,
     affixStatus,
     countsChecked,

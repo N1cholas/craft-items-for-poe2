@@ -4,11 +4,11 @@
       <EqualLayout>
         <template #left>
           <t-typography-title level="h5">
-            物品类型：{{ itemTypeLabelMap[itemStore.item.type] }}
+            物品类型：{{ ITEM_TYPE_MAP[itemStore.item.type] }}
           </t-typography-title>
           <t-select v-model="itemStore.item.type" :disabled="disabled">
             <t-option
-              v-for="option in itemStore.itemTypeOptions"
+              v-for="option in itemStore.ITEM_TYPE_OPTIONS"
               :key="option.value"
               :value="option.value"
               :label="option.label"
@@ -17,7 +17,7 @@
         </template>
         <template #right>
           <t-typography-title level="h5">
-            物品品级：{{ itemRarityLabelMap[itemStore.item.rarity] }}
+            物品品级：{{ ITEM_RARITY_MAP[itemStore.item.rarity] }}
           </t-typography-title>
           <t-radio-group
             :disabled="disabled"
@@ -25,7 +25,7 @@
             v-model="itemStore.item.rarity"
           >
             <t-radio-button
-              v-for="option in itemStore.itemRarityOptions"
+              v-for="option in itemStore.ITEM_RARITY_OPTIONS"
               :key="option.value"
               :value="option.value"
             >
@@ -89,7 +89,7 @@
 </template>
 
 <script setup lang="ts">
-import { itemRarityLabelMap, itemTypeLabelMap, useItemStore } from '@/stores/item.ts'
+import { ITEM_RARITY_MAP, ITEM_TYPE_MAP, useItemStore } from '@/stores/item.ts'
 import EqualLayout from '@/components/EqualLayout.vue'
 import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
