@@ -40,7 +40,7 @@
         v-model="itemStore.item.level"
         :show-tooltip="true"
         :min="minLevel"
-        max="82"
+        :max="82"
       />
       <t-typography-title level="h5">
         词缀上限：前缀{{ itemStore.item.maxPrefix }} 后缀{{ itemStore.item.maxSuffix }} 工艺
@@ -79,7 +79,7 @@
         </t-input-adornment>
       </t-space>
       <t-typography-title level="h5">物品词缀</t-typography-title>
-      <AffixList :affixes="initAffixes" />
+      <AffixList :affixes="initAffixes" action />
     </template>
     <template #right>
       <t-typography-title level="h5">选择初始化词缀</t-typography-title>

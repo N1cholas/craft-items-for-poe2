@@ -46,8 +46,6 @@ const handleSelect = (affix: Affix) => {
   target
     ? itemStore.updateAffix(affix, { level: affix.level })
     : itemStore.addAffix(affix, {
-        level: affix.level,
-        isPrefix: affix.isPrefix,
         locked: false,
         desecrated: false,
         crafted: false,
