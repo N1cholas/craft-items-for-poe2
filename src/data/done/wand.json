@@ -2969,7 +2969,9 @@
       "isAlloy": false,
       "removes": true,
       "currency": "完美迅捷精华"
-    },
+    }
+  ],
+  "alloy": [
     {
       "type": "alloy",
       "name": "损失符文结界时，获得等同于伤害 (21—26)% 的额外火焰伤害",

@@ -45,7 +45,7 @@ type RawDataFile = {
 }
 
 export type Affix = {
-  type: 'normal' | 'desecrated' | 'essence' | 'alloy'
+  type: string
   name: string
   currency: string
   isPrefix: boolean
@@ -61,6 +61,7 @@ export type DataFile = {
   normal: Affix[]
   desecrated: Affix[]
   essence: Affix[]
+  alloy: Affix[]
 }
 
 async function transformAllRawDataFiles() {
@@ -76,13 +77,16 @@ async function transformAllRawDataFiles() {
 
       const rawDataFile = (await jsonfile.readFile(inputPath)) as RawDataFile
 
+      const essenceAndAlloy = rawDataFile.essence
+        .map(createCraftedAffix)
+        .concat(rawDataFile.perfect_essence.map(createCraftedAffix))
+
       const fileContent: DataFile = {
         normal: rawDataFile.normal.map(createAffix),
         desecrated: rawDataFile.desecrated.map(createAffix),
         // 这个池子有精华、深渊精华和合金
-        essence: rawDataFile.essence
-          .map(createCraftedAffix)
-          .concat(rawDataFile.perfect_essence.map(createCraftedAffix)),
+        essence: essenceAndAlloy.filter((a) => a.type === 'essence'),
+        alloy: essenceAndAlloy.filter((a) => a.type === 'alloy'),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })

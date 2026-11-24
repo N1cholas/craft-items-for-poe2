@@ -2679,7 +2679,9 @@
       "isAlloy": false,
       "removes": true,
       "currency": "深渊精华"
-    },
+    }
+  ],
+  "alloy": [
     {
       "type": "alloy",
       "name": "+(51—74) 符文结界上限",

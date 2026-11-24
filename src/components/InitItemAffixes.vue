@@ -10,14 +10,14 @@
         <AffixesPool type="desecrated" />
       </template>
     </t-tab-panel>
-    <t-tab-panel
-      class="collapse-wrapper"
-      :value="2"
-      label="精华和合金词条"
-      :destroy-on-hide="false"
-    >
+    <t-tab-panel class="collapse-wrapper" :value="2" label="精华词条" :destroy-on-hide="false">
       <template #panel>
         <AffixesPool type="essence" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel class="collapse-wrapper" :value="3" label="合金词条" :destroy-on-hide="false">
+      <template #panel>
+        <AffixesPool type="alloy" />
       </template>
     </t-tab-panel>
   </t-tabs>

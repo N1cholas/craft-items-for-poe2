@@ -84,13 +84,21 @@ export const useItemStore = defineStore('item', () => {
         normal: [],
         desecrated: [],
         essence: [],
+        alloy: [],
       } as DataFile)
 
-    const normal = pools.normal.filter((normal) => normal.level <= item.value.level)
-    const desecrated = pools.desecrated.filter((desecrated) => desecrated.level <= item.value.level)
-    const essence = pools.essence.filter((essence) => essence.level <= item.value.level)
+    const normal = pools.normal.filter((a) => a.level <= item.value.level)
+    const desecrated = pools.desecrated.filter((a) => a.level <= item.value.level)
+    const essence = pools.essence.filter((a) => a.level <= item.value.level)
+    const alloy = pools.alloy.filter((a) => a.level <= item.value.level)
 
-    return { normal, desecrated, essence, all: [...normal, ...desecrated, ...essence] }
+    return {
+      normal,
+      desecrated,
+      essence,
+      alloy,
+      all: [...normal, ...desecrated, ...essence, ...alloy],
+    }
   })
 
   const affixStatus = computed(() => {
