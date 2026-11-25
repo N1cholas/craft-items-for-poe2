@@ -14,11 +14,12 @@
       <template #action v-if="action">
         <div class="action-wrapper">
           <t-button
+            v-if="affix.type === 'normal'"
             @click.stop="() => toggleStatus(affix, 'desecrated')"
             size="small"
             :theme="itemStore.statusOf(affix)?.desecrated ? 'primary' : 'default'"
             :variant="itemStore.statusOf(affix)?.desecrated ? 'base' : 'outline'"
-            :disabled="!itemStore.countsChecked.allowDesecrated"
+            :disabled="itemStore.itemAffixes.some((a) => a.type === 'desecrated')"
           >
             亵渎
           </t-button>

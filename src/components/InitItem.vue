@@ -6,7 +6,7 @@
           <t-typography-title level="h5">
             物品类型：{{ ITEM_TYPE_MAP[itemStore.item.type] }}
           </t-typography-title>
-          <t-select v-model="itemStore.item.type" :disabled="disabled">
+          <t-select v-if="step === 0" v-model="itemStore.item.type" :disabled="disabled">
             <t-option
               v-for="option in itemStore.ITEM_TYPE_OPTIONS"
               :key="option.value"
@@ -20,6 +20,7 @@
             物品品级：{{ ITEM_RARITY_MAP[itemStore.item.rarity] }}
           </t-typography-title>
           <t-radio-group
+            v-if="step === 0"
             :disabled="disabled"
             variant="primary-filled"
             v-model="itemStore.item.rarity"
@@ -36,6 +37,7 @@
       </EqualLayout>
       <t-typography-title level="h5"> 物品等级：{{ itemStore.item.level }} </t-typography-title>
       <t-slider
+        v-if="step === 0"
         :disabled="disabled"
         v-model="itemStore.item.level"
         :show-tooltip="true"
@@ -46,7 +48,7 @@
         词缀上限：前缀{{ itemStore.item.maxPrefix }} 后缀{{ itemStore.item.maxSuffix }} 工艺
         {{ itemStore.item.maxCrafted }}
       </t-typography-title>
-      <t-space whitespace-nowrap="nowrap">
+      <t-space whitespace-nowrap="nowrap" v-if="step === 0">
         <t-input-adornment prepend="前缀上限：">
           <t-input-number
             :disabled="disabled"
@@ -79,11 +81,11 @@
         </t-input-adornment>
       </t-space>
       <t-typography-title level="h5">物品词缀</t-typography-title>
-      <AffixList :affixes="initAffixes" action />
+      <AffixList :affixes="initAffixes" :action="step === 0" />
     </template>
     <template #right>
       <t-typography-title level="h5">
-        初始化词缀:
+        词缀信息:
         {{ itemStore.itemAffixStatusCounts.prefix.length }}/{{ itemStore.item.maxPrefix }} 前缀
         {{ itemStore.itemAffixStatusCounts.suffix.length }}/{{ itemStore.item.maxSuffix }} 后缀
         {{ itemStore.itemAffixStatusCounts.desecrated.length }}/{{ itemStore.item.maxDesecrated }}
@@ -91,7 +93,8 @@
         {{ itemStore.itemAffixStatusCounts.crafted.length }}/{{ itemStore.item.maxCrafted }}
         工艺词条
       </t-typography-title>
-      <InitItemAffixes />
+      <InitItemAffixes v-if="step === 0" />
+      <CraftItem v-if="step === 1" />
     </template>
   </EqualLayout>
 </template>
@@ -102,6 +105,13 @@ import EqualLayout from '@/components/EqualLayout.vue'
 import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
+import CraftItem from '@/components/CraftItem.vue'
+
+interface Props {
+  step: number
+}
+
+const { step } = defineProps<Props>()
 
 const itemStore = useItemStore()
 

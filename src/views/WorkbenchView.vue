@@ -5,7 +5,7 @@
       <t-step-item title="步骤2" content="做装" />
       <t-step-item title="步骤3" content="总结" />
     </t-steps>
-    <InitItem />
+    <InitItem :step="curStep" />
     <t-space>
       <t-button v-if="curStep < 2" @click="handleNext">下一步</t-button>
       <t-button v-if="curStep === 1" @click="handleReset">重置</t-button>
