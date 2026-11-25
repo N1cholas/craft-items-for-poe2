@@ -24,7 +24,13 @@
             <ExaltedOrb name="完美崇高石" :affixMinLevel="50" />
           </div>
           <div class="currency-item">
+            <ChaosOrb name="混沌石" :affixMinLevel="0" />
+            <ChaosOrb name="高级混沌石" :affixMinLevel="35" />
+            <ChaosOrb name="完美混沌石" :affixMinLevel="50" />
+          </div>
+          <div class="currency-item">
             <AnnulmentOrb name="剥离石" />
+            <FracturingOrb name="破溃宝珠" />
           </div>
         </section>
       </t-collapse-panel>
@@ -41,6 +47,8 @@ import AugmentationOrb from '@/components/currency/AugmentationOrb.vue'
 import AnnulmentOrb from '@/components/currency/AnnulmentOrb.vue'
 import RegalOrb from '@/components/currency/RegalOrb.vue'
 import ExaltedOrb from '@/components/currency/ExaltedOrb.vue'
+import ChaosOrb from '@/components/currency/ChaosOrb.vue'
+import FracturingOrb from '@/components/currency/FracturingOrb.vue'
 
 const expand = ref([0, 1, 2, 3])
 </script>
@@ -49,6 +57,7 @@ const expand = ref([0, 1, 2, 3])
 .currency-wrapper {
   display: flex;
   gap: 10px;
+  flex-wrap: wrap;
 }
 .currency-item {
   display: flex;

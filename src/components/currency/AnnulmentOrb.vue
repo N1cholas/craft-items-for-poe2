@@ -16,13 +16,20 @@ const { name } = defineProps<Props>()
 const itemStore = useItemStore()
 
 const disabled = computed(
-  () => !(itemStore.item.rarity === 'magic' || itemStore.item.rarity === 'rare'),
+  () =>
+    !(
+      (itemStore.item.rarity === 'magic' || itemStore.item.rarity === 'rare') &&
+      poolWithLocked.value.length
+    ),
 )
 
-const handleClick = () => {
-  const pool = itemStore.itemAffixes
+const poolWithLocked = computed(() =>
+  itemStore.itemAffixes.filter((a) => !itemStore.item.affixesMap.get(a.id)?.locked),
+)
 
-  const picked = randomByWeightAscending(pool, (a) => a.dropChance)
+// 剥离石
+const handleClick = () => {
+  const picked = randomByWeightAscending(poolWithLocked.value, (a) => a.dropChance)
 
   if (!picked) return
 

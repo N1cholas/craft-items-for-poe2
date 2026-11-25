@@ -20,6 +20,7 @@ const disabled = computed(
   () => !(itemStore.item.rarity === 'magic' && itemStore.itemAffixes.length <= 2),
 )
 
+// 富豪石
 const handleClick = () => {
   let pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
   const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))

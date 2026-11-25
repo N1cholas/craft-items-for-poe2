@@ -20,6 +20,7 @@ const disabled = computed(
   () => !(itemStore.item.rarity === 'magic' && itemStore.itemAffixes.length < 2),
 )
 
+// 增幅石
 const handleClick = () => {
   let pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
   const existAffix = itemStore.itemAffixes?.[0]

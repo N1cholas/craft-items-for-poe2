@@ -80,10 +80,6 @@
           />
         </t-input-adornment>
       </t-space>
-      <t-typography-title level="h5">物品词缀</t-typography-title>
-      <AffixList :affixes="initAffixes" :action="step === 0" />
-    </template>
-    <template #right>
       <t-typography-title level="h5">
         词缀信息:
         {{ itemStore.itemAffixStatusCounts.prefix.length }}/{{ itemStore.item.maxPrefix }} 前缀
@@ -93,6 +89,9 @@
         {{ itemStore.itemAffixStatusCounts.crafted.length }}/{{ itemStore.item.maxCrafted }}
         工艺词条
       </t-typography-title>
+      <AffixList :affixes="initAffixes" :action="step === 0" />
+    </template>
+    <template #right>
       <InitItemAffixes v-if="step === 0" />
       <CraftItem v-if="step === 1" />
     </template>
