@@ -18,7 +18,7 @@ const { name, affixMinLevel } = defineProps<Props>()
 const itemStore = useItemStore()
 
 const removePoolWithoutLocked = computed(() =>
-  itemStore.itemAffixes.filter((a) => !itemStore.item.affixesMap.get(a.id)?.locked),
+  itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked),
 )
 
 const disabled = computed(

@@ -100,7 +100,7 @@ async function transformAllRawDataFiles() {
 }
 
 // todo: 对原始数据进行筛查affix family id是否唯一
-function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
+export function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
   const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const hasType = 'type' in rawAffix && rawAffix.type

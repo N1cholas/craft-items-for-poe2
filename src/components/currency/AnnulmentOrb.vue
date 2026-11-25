@@ -24,10 +24,10 @@ const disabled = computed(
 )
 
 const poolWithLocked = computed(() =>
-  itemStore.itemAffixes.filter((a) => !itemStore.item.affixesMap.get(a.id)?.locked),
+  itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked),
 )
 
-// 剥离石
+// 剥离石：移除物品上未锁的词条
 const handleClick = () => {
   const picked = randomByWeightAscending(poolWithLocked.value, (a) => a.dropChance)
 

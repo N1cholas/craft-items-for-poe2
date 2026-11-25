@@ -20,13 +20,13 @@ const disabled = computed(
     !(
       itemStore.item.rarity === 'rare' &&
       itemStore.itemAffixes.length >= 4 &&
-      itemStore.itemAffixes.every((a) => !itemStore.item.affixesMap.get(a.id)?.locked)
+      itemStore.itemAffixes.every((a) => !itemStore.statusOf(a)?.locked)
     ),
 )
 
 // 破溃宝珠
 const handleClick = () => {
-  const pool = itemStore.itemAffixes.filter((a) => !itemStore.item.affixesMap.get(a.id)?.desecrated)
+  const pool = itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.desecrated)
 
   if (!pool.length) return
 

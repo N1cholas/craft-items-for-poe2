@@ -43,7 +43,7 @@ const affixFamilies = computed(() => {
 
 const handleSelect = (affix: Affix) => {
   if (affix.type === 'normal') {
-    const target = itemStore.item.affixesMap.get(affix.id)
+    const target = itemStore.statusOf(affix)
 
     target
       ? itemStore.updateAffix(affix, { level: affix.level })
