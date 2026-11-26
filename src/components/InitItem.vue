@@ -82,12 +82,21 @@
       </t-space>
       <t-typography-title level="h5">
         词缀信息:
-        {{ itemStore.itemAffixStatusCounts.prefix.length }}/{{ itemStore.item.maxPrefix }} 前缀
-        {{ itemStore.itemAffixStatusCounts.suffix.length }}/{{ itemStore.item.maxSuffix }} 后缀
-        {{ itemStore.itemAffixStatusCounts.desecrated.length }}/{{ itemStore.item.maxDesecrated }}
-        亵渎词条
-        {{ itemStore.itemAffixStatusCounts.crafted.length }}/{{ itemStore.item.maxCrafted }}
-        工艺词条
+        <span>
+          前缀
+          {{ itemStore.itemAffixStatusCounts.prefix.length }}/{{ itemStore.item.maxPrefix }}
+        </span>
+        <span>
+          后缀 {{ itemStore.itemAffixStatusCounts.suffix.length }}/{{ itemStore.item.maxSuffix }}
+        </span>
+        <span>
+          亵渎词条
+          {{ itemStore.itemAffixStatusCounts.desecrated.length }}/{{ itemStore.item.maxDesecrated }}
+        </span>
+        <span>
+          工艺词条
+          {{ itemStore.itemAffixStatusCounts.crafted.length }}/{{ itemStore.item.maxCrafted }}
+        </span>
       </t-typography-title>
       <AffixList :affixes="initAffixes" :action="step === 0" />
     </template>

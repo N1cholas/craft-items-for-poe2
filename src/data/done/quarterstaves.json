@@ -2242,6 +2242,30 @@
       "dropChance": 1,
       "level": 65,
       "currency": "乌拉曼的"
+    },
+    {
+      "type": "desecrated",
+      "name": "亵渎词条未解密",
+      "id": "placeholder-1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": false,
+      "currency": ""
+    },
+    {
+      "type": "desecrated",
+      "name": "亵渎词条未解密",
+      "id": "placeholder-2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": false,
+      "currency": ""
     }
   ],
   "essence": [

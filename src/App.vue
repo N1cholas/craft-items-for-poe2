@@ -41,7 +41,7 @@ const activeMenu = computed(() => route.path.split('/')[1] || 'home')
 
 const handleActiveMenu = (val: string) => {
   const pathMap: Record<string, ROUTE_PATH> = {
-    home: ROUTE_PATH.HOME,
+    home: ROUTE_PATH.DEFAULT,
     workbench: ROUTE_PATH.WORKBENCH,
   }
   const path = pathMap[val]

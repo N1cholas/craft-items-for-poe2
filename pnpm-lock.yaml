@@ -17,9 +17,6 @@ importers:
       tdesign-vue-next:
         specifier: ^1.20.11
         version: 1.20.11(vue@3.5.45(typescript@6.0.3))
-      tsx:
-        specifier: ^4.23.15
-        version: 4.23.15
       vue:
         specifier: ^3.5.42
         version: 3.5.45(typescript@6.0.3)
@@ -90,6 +87,9 @@ importers:
       prettier:
         specifier: 3.9.6
         version: 3.9.6
+      tsx:
+        specifier: ^4.23.15
+        version: 4.23.15
       typescript:
         specifier: ~6.0.0
         version: 6.0.3

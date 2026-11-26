@@ -2,6 +2,7 @@ import { readdir } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import jsonfile from 'jsonfile'
+import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '@/stores/item.ts'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
@@ -64,21 +65,6 @@ export type DataFile = {
   alloy: Affix[]
 }
 
-export const DESECRATED_PLACEHOLDER_ID = 'desecrated-placeholder--'
-
-export const PLACEHOLDER_AFFIX = (isPrefix: boolean) => ({
-  type: 'desecrated',
-  name: '亵渎词条未解密',
-  id: DESECRATED_PLACEHOLDER_ID + isPrefix ? '1' : '2',
-  isPrefix,
-  tags: [],
-  dropChance: 0,
-  level: 0,
-  isAlloy: false,
-  removes: false,
-  currency: '',
-})
-
 async function transformAllRawDataFiles() {
   try {
     const files = await readdir(rawDataDir)
@@ -100,7 +86,7 @@ async function transformAllRawDataFiles() {
         normal: rawDataFile.normal.map(createAffix),
         desecrated: rawDataFile.desecrated
           .map(createAffix)
-          .concat(PLACEHOLDER_AFFIX(true), PLACEHOLDER_AFFIX(false)),
+          .concat(PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX),
         // 这个池子有精华、深渊精华和合金
         essence: essenceAndAlloy.filter((a) => a.type === 'essence'),
         alloy: essenceAndAlloy.filter((a) => a.type === 'alloy'),

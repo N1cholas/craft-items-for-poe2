@@ -3,8 +3,7 @@
 </template>
 
 <script setup lang="ts">
-import { useItemStore } from '@/stores/item.ts'
-import { PLACEHOLDER_AFFIX } from '@/data'
+import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX, useItemStore } from '@/stores/item.ts'
 import { computed } from 'vue'
 
 interface Props {
@@ -35,7 +34,7 @@ const handleClick = () => {
     isPrefix = Math.random() < 0.5
   } else isPrefix = canPrefix
 
-  itemStore.addAffix(PLACEHOLDER_AFFIX(isPrefix), {
+  itemStore.addAffix(isPrefix ? PLACEHOLDER_PREFIX_AFFIX : PLACEHOLDER_SUFFIX_AFFIX, {
     locked: false,
     desecrated: true,
     crafted: false,

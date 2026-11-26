@@ -119,6 +119,6 @@ const detailTextPrefix = (affix: Affix) =>
 }
 
 .desecrated {
-  color: #00ff00;
+  color: #2d862d;
 }
 </style>
