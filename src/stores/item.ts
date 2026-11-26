@@ -12,6 +12,11 @@ export type Item = {
   rarity: ItemRarity
   affixesMap: Map<string, AffixStatus>
   step: number
+  unrevealed: {
+    min: number
+    max: number
+    reset?: boolean
+  }
   maxPrefix: number
   maxSuffix: number
   maxLocked: number
@@ -25,6 +30,10 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   rarity: 'rare',
   affixesMap: new Map<string, AffixStatus>(),
   step: 0,
+  unrevealed: {
+    min: 0,
+    max: 100,
+  },
   maxPrefix: 3,
   maxSuffix: 3,
   maxLocked: 1,

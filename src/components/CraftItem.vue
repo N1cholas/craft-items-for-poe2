@@ -36,6 +36,7 @@
           <div class="currency-item">
             <AnnulmentOrb name="剥离石" />
             <FracturingOrb name="破溃宝珠" />
+            <UnrevealedModal />
           </div>
         </section>
       </t-collapse-panel>
@@ -55,6 +56,7 @@ import ExaltedOrb from '@/components/currency/ExaltedOrb.vue'
 import ChaosOrb from '@/components/currency/ChaosOrb.vue'
 import FracturingOrb from '@/components/currency/FracturingOrb.vue'
 import JawboneOrb from '@/components/currency/JawboneOrb.vue'
+import UnrevealedModal from '@/components/currency/UnrevealedModal.vue'
 
 const expand = ref([0, 1, 2, 3])
 </script>

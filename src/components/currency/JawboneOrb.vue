@@ -5,6 +5,7 @@
 <script setup lang="ts">
 import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX, useItemStore } from '@/stores/item.ts'
 import { computed } from 'vue'
+import { randomByWeightAscending } from '@/utils/randomByWeightAscending.ts'
 
 interface Props {
   name: string
@@ -16,12 +17,18 @@ const { name, affixMinLevel, affixMaxLevel } = defineProps<Props>()
 
 const itemStore = useItemStore()
 
+const hasUnrevealed = computed(() =>
+  itemStore.itemAffixes.some(
+    (a) => a.id === PLACEHOLDER_PREFIX_AFFIX.id || a.id === PLACEHOLDER_SUFFIX_AFFIX.id,
+  ),
+)
+
 const disabled = computed(
   () =>
     !(
       itemStore.item.rarity === 'rare' &&
       itemStore.countsChecked.allowDesecrated &&
-      (itemStore.countsChecked.allowPrefix || itemStore.countsChecked.allowSuffix)
+      !hasUnrevealed.value
     ),
 )
 
@@ -30,14 +37,31 @@ const handleClick = () => {
   const canSuffix = itemStore.countsChecked.allowSuffix
 
   let isPrefix: boolean
-  if (canPrefix && canSuffix) {
-    isPrefix = Math.random() < 0.5
-  } else isPrefix = canPrefix
 
-  itemStore.addAffix(isPrefix ? PLACEHOLDER_PREFIX_AFFIX : PLACEHOLDER_SUFFIX_AFFIX, {
+  if (!canPrefix && !canSuffix) {
+    const picked = randomByWeightAscending(
+      itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked),
+      (a) => a.dropChance,
+    )
+    if (!picked) return
+    const ok = itemStore.removeAffix(picked)
+    if (!ok) return
+    isPrefix = picked.isPrefix
+  } else if (canPrefix && canSuffix) {
+    isPrefix = Math.random() < 0.5
+  } else {
+    isPrefix = canPrefix
+  }
+
+  const ok = itemStore.addAffix(isPrefix ? PLACEHOLDER_PREFIX_AFFIX : PLACEHOLDER_SUFFIX_AFFIX, {
     locked: false,
     desecrated: true,
     crafted: false,
   })
+
+  if (ok) {
+    itemStore.item.unrevealed.min = affixMinLevel
+    itemStore.item.unrevealed.max = affixMaxLevel
+  }
 }
 </script>

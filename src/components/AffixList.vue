@@ -13,7 +13,7 @@
       <span
         :class="{
           locked: itemStore.statusOf(affix)?.locked,
-          desecrated: itemStore.statusOf(affix)?.desecrated,
+          desecrated: itemStore.statusOf(affix)?.desecrated || selectedId === affix.id,
         }"
       >
         {{ affix.name }}
@@ -61,13 +61,21 @@ import { useItemStore } from '@/stores/item.ts'
 
 interface Props {
   affixes: Affix[]
+  selectedId?: string
   handleClick?: (affix: Affix) => void
   cursor?: boolean
   action?: boolean
   detail?: boolean
 }
 
-const { affixes, handleClick = () => void 0, cursor, action, detail } = defineProps<Props>()
+const {
+  affixes,
+  handleClick = () => void 0,
+  cursor,
+  action,
+  detail,
+  selectedId,
+} = defineProps<Props>()
 const itemStore = useItemStore()
 
 const getTier = (affix: Affix): number =>
