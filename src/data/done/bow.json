@@ -3,10 +3,10 @@
     {
       "type": "normal",
       "name": "+(5—8) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 1,
@@ -15,10 +15,10 @@
     {
       "type": "normal",
       "name": "+(9—12) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 11,
@@ -27,10 +27,10 @@
     {
       "type": "normal",
       "name": "+(13—16) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 22,
@@ -39,10 +39,10 @@
     {
       "type": "normal",
       "name": "+(17—20) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 33,
@@ -51,10 +51,10 @@
     {
       "type": "normal",
       "name": "+(21—24) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 44,
@@ -63,10 +63,10 @@
     {
       "type": "normal",
       "name": "+(25—27) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 55,
@@ -75,10 +75,10 @@
     {
       "type": "normal",
       "name": "+(28—30) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 66,
@@ -87,10 +87,10 @@
     {
       "type": "normal",
       "name": "+(31—33) 敏捷",
-      "id": "normal-Dexterity-属性",
+      "id": "normal-Dexterity-attribute",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 1000,
       "level": 74,
@@ -149,12 +149,13 @@
     {
       "type": "normal",
       "name": "附加 (1—2) - (4—5) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 1,
@@ -163,12 +164,13 @@
     {
       "type": "normal",
       "name": "附加 (4—6) - (7—11) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 8,
@@ -177,12 +179,13 @@
     {
       "type": "normal",
       "name": "附加 (6—9) - (11—16) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 16,
@@ -191,12 +194,13 @@
     {
       "type": "normal",
       "name": "附加 (8—12) - (14—21) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 33,
@@ -205,12 +209,13 @@
     {
       "type": "normal",
       "name": "附加 (10—15) - (18—26) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 46,
@@ -219,12 +224,13 @@
     {
       "type": "normal",
       "name": "附加 (13—20) - (23—35) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 600,
       "level": 54,
@@ -233,12 +239,13 @@
     {
       "type": "normal",
       "name": "附加 (16—24) - (28—42) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 400,
       "level": 60,
@@ -247,12 +254,13 @@
     {
       "type": "normal",
       "name": "附加 (21—31) - (36—53) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 200,
       "level": 65,
@@ -261,12 +269,13 @@
     {
       "type": "normal",
       "name": "附加 (26—39) - (44—66) 物理伤害",
-      "id": "normal-PhysicalDamage-伤害-物理-攻击",
+      "id": "normal-PhysicalDamage-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 100,
       "level": 75,
@@ -275,13 +284,14 @@
     {
       "type": "normal",
       "name": "附加 (1—2) - (3—5) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 800,
       "level": 1,
@@ -290,13 +300,14 @@
     {
       "type": "normal",
       "name": "附加 (4—6) - (7—10) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 800,
       "level": 8,
@@ -305,13 +316,14 @@
     {
       "type": "normal",
       "name": "附加 (7—11) - (13—19) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 800,
       "level": 16,
@@ -320,13 +332,14 @@
     {
       "type": "normal",
       "name": "附加 (13—19) - (21—29) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 800,
       "level": 33,
@@ -335,13 +348,14 @@
     {
       "type": "normal",
       "name": "附加 (20—24) - (32—37) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 800,
       "level": 46,
@@ -350,13 +364,14 @@
     {
       "type": "normal",
       "name": "附加 (25—33) - (38—54) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 800,
       "level": 54,
@@ -365,13 +380,14 @@
     {
       "type": "normal",
       "name": "附加 (35—44) - (56—71) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 480,
       "level": 60,
@@ -380,13 +396,14 @@
     {
       "type": "normal",
       "name": "附加 (47—59) - (74—97) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 320,
       "level": 65,
@@ -395,13 +412,14 @@
     {
       "type": "normal",
       "name": "附加 (62—85) - (101—129) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 200,
       "level": 75,
@@ -410,13 +428,14 @@
     {
       "type": "normal",
       "name": "附加 (88—101) - (133—154) 火焰伤害",
-      "id": "normal-FireDamage-伤害-元素-火焰-攻击",
+      "id": "normal-FireDamage-elemental_damage-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 80,
       "level": 81,
@@ -425,13 +444,14 @@
     {
       "type": "normal",
       "name": "附加 (1—2) - (3—4) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 800,
       "level": 1,
@@ -440,13 +460,14 @@
     {
       "type": "normal",
       "name": "附加 (3—5) - (6—9) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 800,
       "level": 8,
@@ -455,13 +476,14 @@
     {
       "type": "normal",
       "name": "附加 (6—9) - (10—16) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 800,
       "level": 16,
@@ -470,13 +492,14 @@
     {
       "type": "normal",
       "name": "附加 (11—15) - (17—24) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 800,
       "level": 33,
@@ -485,13 +508,14 @@
     {
       "type": "normal",
       "name": "附加 (17—20) - (26—32) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 800,
       "level": 46,
@@ -500,13 +524,14 @@
     {
       "type": "normal",
       "name": "附加 (22—29) - (34—44) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 800,
       "level": 54,
@@ -515,13 +540,14 @@
     {
       "type": "normal",
       "name": "附加 (31—38) - (47—59) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 480,
       "level": 60,
@@ -530,13 +556,14 @@
     {
       "type": "normal",
       "name": "附加 (40—53) - (62—80) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 320,
       "level": 65,
@@ -545,13 +572,14 @@
     {
       "type": "normal",
       "name": "附加 (55—69) - (83—106) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 200,
       "level": 75,
@@ -560,13 +588,14 @@
     {
       "type": "normal",
       "name": "附加 (72—81) - (110—123) 冰霜伤害",
-      "id": "normal-ColdDamage-伤害-元素-冰霜-攻击",
+      "id": "normal-ColdDamage-elemental_damage-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 80,
       "level": 81,
@@ -575,13 +604,14 @@
     {
       "type": "normal",
       "name": "附加 1 - (4—6) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1200,
       "level": 1,
@@ -590,13 +620,14 @@
     {
       "type": "normal",
       "name": "附加 1 - (13—19) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1200,
       "level": 8,
@@ -605,13 +636,14 @@
     {
       "type": "normal",
       "name": "附加 (1—2) - (20—30) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1200,
       "level": 16,
@@ -620,13 +652,14 @@
     {
       "type": "normal",
       "name": "附加 (1—2) - (36—52) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1200,
       "level": 33,
@@ -635,13 +668,14 @@
     {
       "type": "normal",
       "name": "附加 (1—3) - (55—60) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1200,
       "level": 46,
@@ -650,13 +684,14 @@
     {
       "type": "normal",
       "name": "附加 (1—4) - (63—82) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1200,
       "level": 54,
@@ -665,13 +700,14 @@
     {
       "type": "normal",
       "name": "附加 (1—6) - (85—107) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 720,
       "level": 60,
@@ -680,13 +716,14 @@
     {
       "type": "normal",
       "name": "附加 (1—8) - (111—152) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 480,
       "level": 65,
@@ -695,13 +732,14 @@
     {
       "type": "normal",
       "name": "附加 (1—10) - (157—196) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 300,
       "level": 75,
@@ -710,13 +748,14 @@
     {
       "type": "normal",
       "name": "附加 (1—12) - (202—234) 闪电伤害",
-      "id": "normal-LightningDamage-伤害-元素-闪电-攻击",
+      "id": "normal-LightningDamage-elemental_damage-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 120,
       "level": 81,
@@ -725,12 +764,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (40—49)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 1,
@@ -739,12 +779,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (50—64)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 8,
@@ -753,12 +794,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (65—84)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 16,
@@ -767,12 +809,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (85—109)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 400,
       "level": 33,
@@ -781,12 +824,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (110—134)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 200,
       "level": 46,
@@ -795,12 +839,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (135—154)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 100,
       "level": 60,
@@ -809,12 +854,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (155—169)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 50,
       "level": 75,
@@ -823,12 +869,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (170—179)%",
-      "id": "normal-LocalPhysicalDamagePercent-伤害-物理-攻击",
+      "id": "normal-LocalPhysicalDamagePercent-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 25,
       "level": 82,
@@ -837,12 +884,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (15—19)%+(16—20) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 8,
@@ -851,12 +899,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (20—24)%+(21—46) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 14,
@@ -865,12 +914,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (25—34)%+(47—72) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 23,
@@ -879,12 +929,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (35—44)%+(73—97) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 38,
@@ -893,12 +944,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (45—54)%+(98—123) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 600,
       "level": 54,
@@ -907,12 +959,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (55—64)%+(124—149) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 400,
       "level": 65,
@@ -921,12 +974,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (65—74)%+(150—174) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 200,
       "level": 70,
@@ -935,12 +989,13 @@
     {
       "type": "normal",
       "name": "物理伤害提高 (75—79)%+(175—200) 命中值",
-      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-伤害-物理-攻击",
+      "id": "normal-LocalIncreasedPhysicalDamagePercentAndAccuracyRating-physical_damage-damage-physical-attack",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 100,
       "level": 81,
@@ -989,12 +1044,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (6—6.9)% 转化为生命偷取",
-      "id": "normal-LifeLeech-生命-物理-攻击",
+      "id": "normal-LifeLeech-resource-life-physical-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "物理",
-        "攻击"
+        "resource",
+        "life",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 21,
@@ -1003,12 +1059,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (7—7.9)% 转化为生命偷取",
-      "id": "normal-LifeLeech-生命-物理-攻击",
+      "id": "normal-LifeLeech-resource-life-physical-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "物理",
-        "攻击"
+        "resource",
+        "life",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 38,
@@ -1017,12 +1074,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (8—8.9)% 转化为生命偷取",
-      "id": "normal-LifeLeech-生命-物理-攻击",
+      "id": "normal-LifeLeech-resource-life-physical-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "物理",
-        "攻击"
+        "resource",
+        "life",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 54,
@@ -1031,12 +1089,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (9—9.9)% 转化为生命偷取",
-      "id": "normal-LifeLeech-生命-物理-攻击",
+      "id": "normal-LifeLeech-resource-life-physical-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "物理",
-        "攻击"
+        "resource",
+        "life",
+        "physical",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
@@ -1045,12 +1104,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (5—5.9)% 转化为魔力偷取",
-      "id": "normal-ManaLeech-魔力-物理-攻击",
+      "id": "normal-ManaLeech-resource-mana-physical-attack",
       "isPrefix": false,
       "tags": [
-        "魔力",
-        "物理",
-        "攻击"
+        "resource",
+        "mana",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 21,
@@ -1059,12 +1119,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (6—6.9)% 转化为魔力偷取",
-      "id": "normal-ManaLeech-魔力-物理-攻击",
+      "id": "normal-ManaLeech-resource-mana-physical-attack",
       "isPrefix": false,
       "tags": [
-        "魔力",
-        "物理",
-        "攻击"
+        "resource",
+        "mana",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 38,
@@ -1073,12 +1134,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (7—7.9)% 转化为魔力偷取",
-      "id": "normal-ManaLeech-魔力-物理-攻击",
+      "id": "normal-ManaLeech-resource-mana-physical-attack",
       "isPrefix": false,
       "tags": [
-        "魔力",
-        "物理",
-        "攻击"
+        "resource",
+        "mana",
+        "physical",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 54,
@@ -1087,12 +1149,13 @@
     {
       "type": "normal",
       "name": "物理伤害的 (8—8.9)% 转化为魔力偷取",
-      "id": "normal-ManaLeech-魔力-物理-攻击",
+      "id": "normal-ManaLeech-resource-mana-physical-attack",
       "isPrefix": false,
       "tags": [
-        "魔力",
-        "物理",
-        "攻击"
+        "resource",
+        "mana",
+        "physical",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
@@ -1101,10 +1164,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (4—6) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 1,
@@ -1113,10 +1177,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (7—9) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 11,
@@ -1125,10 +1190,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (10—18) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 22,
@@ -1137,10 +1203,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (19—28) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 33,
@@ -1149,10 +1216,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (29—40) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 44,
@@ -1161,10 +1229,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (41—53) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 55,
@@ -1173,10 +1242,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (54—68) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 66,
@@ -1185,10 +1255,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (69—84) 点生命",
-      "id": "normal-LifeGainedFromEnemyDeath-生命",
+      "id": "normal-LifeGainedFromEnemyDeath-resource-life",
       "isPrefix": false,
       "tags": [
-        "生命"
+        "resource",
+        "life"
       ],
       "dropChance": 750,
       "level": 77,
@@ -1197,10 +1268,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (2—3) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 1,
@@ -1209,10 +1281,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (4—5) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 12,
@@ -1221,10 +1294,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (6—9) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 23,
@@ -1233,10 +1307,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (10—14) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 34,
@@ -1245,10 +1320,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (15—20) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 45,
@@ -1257,10 +1333,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (21—27) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 56,
@@ -1269,10 +1346,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (28—35) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 67,
@@ -1281,10 +1359,11 @@
     {
       "type": "normal",
       "name": "每击败一名敌人获得 (36—45) 点魔力",
-      "id": "normal-ManaGainedFromEnemyDeath-魔力",
+      "id": "normal-ManaGainedFromEnemyDeath-resource-mana",
       "isPrefix": false,
       "tags": [
-        "魔力"
+        "resource",
+        "mana"
       ],
       "dropChance": 750,
       "level": 78,
@@ -1293,11 +1372,12 @@
     {
       "type": "normal",
       "name": "每击中一名敌人获得 2 点生命",
-      "id": "normal-LifeGainPerTarget-生命-攻击",
+      "id": "normal-LifeGainPerTarget-resource-life-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "攻击"
+        "resource",
+        "life",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 8,
@@ -1306,11 +1386,12 @@
     {
       "type": "normal",
       "name": "每击中一名敌人获得 3 点生命",
-      "id": "normal-LifeGainPerTarget-生命-攻击",
+      "id": "normal-LifeGainPerTarget-resource-life-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "攻击"
+        "resource",
+        "life",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 20,
@@ -1319,11 +1400,12 @@
     {
       "type": "normal",
       "name": "每击中一名敌人获得 4 点生命",
-      "id": "normal-LifeGainPerTarget-生命-攻击",
+      "id": "normal-LifeGainPerTarget-resource-life-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "攻击"
+        "resource",
+        "life",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 30,
@@ -1332,11 +1414,12 @@
     {
       "type": "normal",
       "name": "每击中一名敌人获得 5 点生命",
-      "id": "normal-LifeGainPerTarget-生命-攻击",
+      "id": "normal-LifeGainPerTarget-resource-life-attack",
       "isPrefix": false,
       "tags": [
-        "生命",
-        "攻击"
+        "resource",
+        "life",
+        "attack"
       ],
       "dropChance": 1000,
       "level": 40,
@@ -1345,11 +1428,11 @@
     {
       "type": "normal",
       "name": "攻击速度提高 (5—7)%",
-      "id": "normal-IncreasedAttackSpeed-攻击-速度",
+      "id": "normal-IncreasedAttackSpeed-attack-speed",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 1000,
       "level": 1,
@@ -1358,11 +1441,11 @@
     {
       "type": "normal",
       "name": "攻击速度提高 (8—10)%",
-      "id": "normal-IncreasedAttackSpeed-攻击-速度",
+      "id": "normal-IncreasedAttackSpeed-attack-speed",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 1000,
       "level": 11,
@@ -1371,11 +1454,11 @@
     {
       "type": "normal",
       "name": "攻击速度提高 (11—13)%",
-      "id": "normal-IncreasedAttackSpeed-攻击-速度",
+      "id": "normal-IncreasedAttackSpeed-attack-speed",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 1000,
       "level": 22,
@@ -1384,11 +1467,11 @@
     {
       "type": "normal",
       "name": "攻击速度提高 (14—16)%",
-      "id": "normal-IncreasedAttackSpeed-攻击-速度",
+      "id": "normal-IncreasedAttackSpeed-attack-speed",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 500,
       "level": 30,
@@ -1397,11 +1480,11 @@
     {
       "type": "normal",
       "name": "攻击速度提高 (17—19)%",
-      "id": "normal-IncreasedAttackSpeed-攻击-速度",
+      "id": "normal-IncreasedAttackSpeed-attack-speed",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 400,
       "level": 37,
@@ -1410,10 +1493,10 @@
     {
       "type": "normal",
       "name": "+(11—32) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 800,
       "level": 8,
@@ -1422,10 +1505,10 @@
     {
       "type": "normal",
       "name": "+(33—60) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 800,
       "level": 13,
@@ -1434,10 +1517,10 @@
     {
       "type": "normal",
       "name": "+(61—84) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 800,
       "level": 18,
@@ -1446,10 +1529,10 @@
     {
       "type": "normal",
       "name": "+(85—123) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 800,
       "level": 26,
@@ -1458,10 +1541,10 @@
     {
       "type": "normal",
       "name": "+(124—167) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 800,
       "level": 36,
@@ -1470,10 +1553,10 @@
     {
       "type": "normal",
       "name": "+(168—236) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 600,
       "level": 48,
@@ -1482,10 +1565,10 @@
     {
       "type": "normal",
       "name": "+(237—346) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 600,
       "level": 58,
@@ -1494,10 +1577,10 @@
     {
       "type": "normal",
       "name": "+(347—450) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 300,
       "level": 67,
@@ -1506,10 +1589,10 @@
     {
       "type": "normal",
       "name": "+(451—550) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 200,
       "level": 76,
@@ -1518,10 +1601,10 @@
     {
       "type": "normal",
       "name": "+(551—650) 命中值",
-      "id": "normal-IncreasedAccuracy-攻击",
+      "id": "normal-IncreasedAccuracy-attack",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 100,
       "level": 82,
@@ -1530,11 +1613,11 @@
     {
       "type": "normal",
       "name": "暴击几率 +(1.01—1.5)%",
-      "id": "normal-CriticalStrikeChanceIncrease-攻击-暴击",
+      "id": "normal-CriticalStrikeChanceIncrease-attack-critical",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 1000,
       "level": 1,
@@ -1543,11 +1626,11 @@
     {
       "type": "normal",
       "name": "暴击几率 +(1.51—2.1)%",
-      "id": "normal-CriticalStrikeChanceIncrease-攻击-暴击",
+      "id": "normal-CriticalStrikeChanceIncrease-attack-critical",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 1000,
       "level": 20,
@@ -1556,11 +1639,11 @@
     {
       "type": "normal",
       "name": "暴击几率 +(2.11—2.7)%",
-      "id": "normal-CriticalStrikeChanceIncrease-攻击-暴击",
+      "id": "normal-CriticalStrikeChanceIncrease-attack-critical",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 1000,
       "level": 30,
@@ -1569,11 +1652,11 @@
     {
       "type": "normal",
       "name": "暴击几率 +(3.11—3.8)%",
-      "id": "normal-CriticalStrikeChanceIncrease-攻击-暴击",
+      "id": "normal-CriticalStrikeChanceIncrease-attack-critical",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 500,
       "level": 44,
@@ -1582,11 +1665,11 @@
     {
       "type": "normal",
       "name": "暴击几率 +(3.81—4.4)%",
-      "id": "normal-CriticalStrikeChanceIncrease-攻击-暴击",
+      "id": "normal-CriticalStrikeChanceIncrease-attack-critical",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 250,
       "level": 59,
@@ -1595,11 +1678,11 @@
     {
       "type": "normal",
       "name": "暴击几率 +(4.41—5)%",
-      "id": "normal-CriticalStrikeChanceIncrease-攻击-暴击",
+      "id": "normal-CriticalStrikeChanceIncrease-attack-critical",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 125,
       "level": 73,
@@ -1608,12 +1691,12 @@
     {
       "type": "normal",
       "name": "+(10—11)% 暴击伤害加成",
-      "id": "normal-CriticalStrikeMultiplier-伤害-攻击-暴击",
+      "id": "normal-CriticalStrikeMultiplier-damage-attack-critical",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "攻击",
-        "暴击"
+        "damage",
+        "attack",
+        "critical"
       ],
       "dropChance": 1000,
       "level": 8,
@@ -1622,12 +1705,12 @@
     {
       "type": "normal",
       "name": "+(12—13)% 暴击伤害加成",
-      "id": "normal-CriticalStrikeMultiplier-伤害-攻击-暴击",
+      "id": "normal-CriticalStrikeMultiplier-damage-attack-critical",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "攻击",
-        "暴击"
+        "damage",
+        "attack",
+        "critical"
       ],
       "dropChance": 1000,
       "level": 21,
@@ -1636,12 +1719,12 @@
     {
       "type": "normal",
       "name": "+(14—16)% 暴击伤害加成",
-      "id": "normal-CriticalStrikeMultiplier-伤害-攻击-暴击",
+      "id": "normal-CriticalStrikeMultiplier-damage-attack-critical",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "攻击",
-        "暴击"
+        "damage",
+        "attack",
+        "critical"
       ],
       "dropChance": 1000,
       "level": 30,
@@ -1650,12 +1733,12 @@
     {
       "type": "normal",
       "name": "+(17—19)% 暴击伤害加成",
-      "id": "normal-CriticalStrikeMultiplier-伤害-攻击-暴击",
+      "id": "normal-CriticalStrikeMultiplier-damage-attack-critical",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "攻击",
-        "暴击"
+        "damage",
+        "attack",
+        "critical"
       ],
       "dropChance": 500,
       "level": 44,
@@ -1664,12 +1747,12 @@
     {
       "type": "normal",
       "name": "+(20—22)% 暴击伤害加成",
-      "id": "normal-CriticalStrikeMultiplier-伤害-攻击-暴击",
+      "id": "normal-CriticalStrikeMultiplier-damage-attack-critical",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "攻击",
-        "暴击"
+        "damage",
+        "attack",
+        "critical"
       ],
       "dropChance": 250,
       "level": 59,
@@ -1678,12 +1761,12 @@
     {
       "type": "normal",
       "name": "+(23—25)% 暴击伤害加成",
-      "id": "normal-CriticalStrikeMultiplier-伤害-攻击-暴击",
+      "id": "normal-CriticalStrikeMultiplier-damage-attack-critical",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "攻击",
-        "暴击"
+        "damage",
+        "attack",
+        "critical"
       ],
       "dropChance": 125,
       "level": 73,
@@ -1692,10 +1775,10 @@
     {
       "type": "normal",
       "name": "+(10—20) 命中值照亮范围提高 5%",
-      "id": "normal-LightRadiusAndAccuracy-攻击",
+      "id": "normal-LightRadiusAndAccuracy-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 1000,
       "level": 8,
@@ -1704,10 +1787,10 @@
     {
       "type": "normal",
       "name": "+(21—40) 命中值照亮范围提高 10%",
-      "id": "normal-LightRadiusAndAccuracy-攻击",
+      "id": "normal-LightRadiusAndAccuracy-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 1000,
       "level": 15,
@@ -1716,10 +1799,10 @@
     {
       "type": "normal",
       "name": "+(41—60) 命中值照亮范围提高 15%",
-      "id": "normal-LightRadiusAndAccuracy-攻击",
+      "id": "normal-LightRadiusAndAccuracy-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 1000,
       "level": 30,
@@ -1728,10 +1811,10 @@
     {
       "type": "normal",
       "name": "+(25—50)% 的溢出几率发射一支额外箭矢",
-      "id": "normal-AdditionalArrows-攻击",
+      "id": "normal-AdditionalArrows-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 400,
       "level": 46,
@@ -1740,10 +1823,10 @@
     {
       "type": "normal",
       "name": "+(75—100)% 的溢出几率发射一支额外箭矢",
-      "id": "normal-AdditionalArrows-攻击",
+      "id": "normal-AdditionalArrows-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 300,
       "level": 55,
@@ -1752,10 +1835,10 @@
     {
       "type": "normal",
       "name": "+(125—150)% 的溢出几率发射一支额外箭矢",
-      "id": "normal-AdditionalArrows-攻击",
+      "id": "normal-AdditionalArrows-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 200,
       "level": 66,
@@ -1764,10 +1847,10 @@
     {
       "type": "normal",
       "name": "+(175—200)% 的溢出几率发射一支额外箭矢",
-      "id": "normal-AdditionalArrows-攻击",
+      "id": "normal-AdditionalArrows-attack",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 125,
       "level": 82,
@@ -1776,14 +1859,16 @@
     {
       "type": "normal",
       "name": "攻击技能的元素伤害提高 (19—35)%",
-      "id": "normal-IncreasedWeaponElementalDamagePercent-伤害-元素-火焰-冰霜-闪电",
+      "id": "normal-IncreasedWeaponElementalDamagePercent-elemental_damage-has_attack_mod-damage-elemental-fire-cold-lightning",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "冰霜",
-        "闪电"
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
       ],
       "dropChance": 500,
       "level": 4,
@@ -1792,14 +1877,16 @@
     {
       "type": "normal",
       "name": "攻击技能的元素伤害提高 (36—52)%",
-      "id": "normal-IncreasedWeaponElementalDamagePercent-伤害-元素-火焰-冰霜-闪电",
+      "id": "normal-IncreasedWeaponElementalDamagePercent-elemental_damage-has_attack_mod-damage-elemental-fire-cold-lightning",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "冰霜",
-        "闪电"
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
       ],
       "dropChance": 500,
       "level": 16,
@@ -1808,14 +1895,16 @@
     {
       "type": "normal",
       "name": "攻击技能的元素伤害提高 (53—62)%",
-      "id": "normal-IncreasedWeaponElementalDamagePercent-伤害-元素-火焰-冰霜-闪电",
+      "id": "normal-IncreasedWeaponElementalDamagePercent-elemental_damage-has_attack_mod-damage-elemental-fire-cold-lightning",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "冰霜",
-        "闪电"
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
       ],
       "dropChance": 500,
       "level": 33,
@@ -1824,14 +1913,16 @@
     {
       "type": "normal",
       "name": "攻击技能的元素伤害提高 (63—72)%",
-      "id": "normal-IncreasedWeaponElementalDamagePercent-伤害-元素-火焰-冰霜-闪电",
+      "id": "normal-IncreasedWeaponElementalDamagePercent-elemental_damage-has_attack_mod-damage-elemental-fire-cold-lightning",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "冰霜",
-        "闪电"
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
       ],
       "dropChance": 500,
       "level": 46,
@@ -1840,14 +1931,16 @@
     {
       "type": "normal",
       "name": "攻击技能的元素伤害提高 (73—86)%",
-      "id": "normal-IncreasedWeaponElementalDamagePercent-伤害-元素-火焰-冰霜-闪电",
+      "id": "normal-IncreasedWeaponElementalDamagePercent-elemental_damage-has_attack_mod-damage-elemental-fire-cold-lightning",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "冰霜",
-        "闪电"
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
       ],
       "dropChance": 500,
       "level": 60,
@@ -1856,14 +1949,16 @@
     {
       "type": "normal",
       "name": "攻击技能的元素伤害提高 (87—100)%",
-      "id": "normal-IncreasedWeaponElementalDamagePercent-伤害-元素-火焰-冰霜-闪电",
+      "id": "normal-IncreasedWeaponElementalDamagePercent-elemental_damage-has_attack_mod-damage-elemental-fire-cold-lightning",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "冰霜",
-        "闪电"
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
       ],
       "dropChance": 500,
       "level": 81,
@@ -1872,219 +1967,240 @@
   ],
   "desecrated": [
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "攻击技能的效果区域提高 (12—23)%",
-      "id": "Desecrated-IncreasedAttackAreaOfEffect-amanamu-攻击",
+      "id": "Desecrated-IncreasedAttackAreaOfEffect-unveiled_mod-amanamu_mod-attack",
       "isPrefix": true,
       "tags": [
-        "amanamu",
-        "攻击"
+        "unveiled_mod",
+        "amanamu_mod",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "伙伴的伤害提高 (40—59)%当你的伙伴在场时，伤害提高 (40—59)%",
-      "id": "Desecrated-CompanionDamage-amanamu",
+      "id": "Desecrated-CompanionDamage-unveiled_mod-amanamu_mod",
       "isPrefix": true,
       "tags": [
-        "amanamu"
+        "unveiled_mod",
+        "amanamu_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "该武器的攻击穿透 (15—25)% 的火焰抗性",
-      "id": "Desecrated-FireResistancePenetration-amanamu-伤害-元素-火焰-攻击",
+      "id": "Desecrated-FireResistancePenetration-elemental_damage-unveiled_mod-amanamu_mod-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
-        "amanamu",
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "unveiled_mod",
+        "amanamu_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "投射物击中地形时有 (25—35)% 的几率额外连锁一次",
-      "id": "Desecrated-ChainFromTerrain-kurgal",
+      "id": "Desecrated-ChainFromTerrain-unveiled_mod-kurgal_mod",
       "isPrefix": true,
       "tags": [
-        "kurgal"
+        "unveiled_mod",
+        "kurgal_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "古加尔的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "该武器的攻击穿透 (15—25)% 的冰霜抗性",
-      "id": "Desecrated-ColdResistancePenetration-kurgal-伤害-元素-冰霜-攻击",
+      "id": "Desecrated-ColdResistancePenetration-elemental_damage-unveiled_mod-kurgal_mod-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
-        "kurgal",
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "古加尔的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "装备箭袋获得的加成提高 (30—40)%",
-      "id": "Desecrated-EquipmentModifierEffect-kurgal",
+      "id": "Desecrated-EquipmentModifierEffect-unveiled_mod-kurgal_mod",
       "isPrefix": true,
       "tags": [
-        "kurgal"
+        "unveiled_mod",
+        "kurgal_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "古加尔的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "技能的精魂保留效能提高 (5—10)%",
-      "id": "Desecrated-SpiritReservationEfficiency-amanamu",
+      "id": "Desecrated-SpiritReservationEfficiency-unveiled_mod-amanamu_mod",
       "isPrefix": false,
       "tags": [
-        "amanamu"
+        "unveiled_mod",
+        "amanamu_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "攻击速度提高 (12—18)%伙伴的攻击速度提高 (12—18)%",
-      "id": "Desecrated-CompanionAttackSpeed-amanamu",
+      "id": "Desecrated-CompanionAttackSpeed-unveiled_mod-amanamu_mod",
       "isPrefix": false,
       "tags": [
-        "amanamu"
+        "unveiled_mod",
+        "amanamu_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "(40—60)% 的几率穿透一个敌人",
-      "id": "Desecrated-ChanceToPierce-amanamu",
+      "id": "Desecrated-ChanceToPierce-unveiled_mod-amanamu_mod",
       "isPrefix": false,
       "tags": [
-        "amanamu"
+        "unveiled_mod",
+        "amanamu_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "投射物对 6 米外的敌人的暴击几率提高 (25—34)%",
-      "id": "Desecrated-CriticalStrikeChanceIncrease-kurgal",
+      "id": "Desecrated-CriticalStrikeChanceIncrease-unveiled_mod-kurgal_mod",
       "isPrefix": false,
       "tags": [
-        "kurgal"
+        "unveiled_mod",
+        "kurgal_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "古加尔之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "不可移动积蓄提高 (25—34)%",
-      "id": "Desecrated-Immobilise-kurgal",
+      "id": "Desecrated-Immobilise-unveiled_mod-kurgal_mod",
       "isPrefix": false,
       "tags": [
-        "kurgal"
+        "unveiled_mod",
+        "kurgal_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "古加尔之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "攻击的消耗效能提高 (8—15)%",
-      "id": "Desecrated-ManaCostEfficiency-kurgal-攻击",
+      "id": "Desecrated-ManaCostEfficiency-unveiled_mod-kurgal_mod-attack",
       "isPrefix": false,
       "tags": [
-        "kurgal",
-        "攻击"
+        "unveiled_mod",
+        "kurgal_mod",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "古加尔之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "攻击速度提高 (8—13)%当你的伙伴在你在场范围内时，攻击速度提高 (8—13)%",
-      "id": "Desecrated-CompanionDamage-ulaman",
+      "id": "Desecrated-CompanionDamage-unveiled_mod-ulaman_mod",
       "isPrefix": false,
       "tags": [
-        "ulaman"
+        "unveiled_mod",
+        "ulaman_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "乌拉曼之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "移动时，投射物攻击有 (10—18)% 的几率额外发射两个投射物",
-      "id": "Desecrated-AdditionalProjectiles-ulaman",
+      "id": "Desecrated-AdditionalProjectiles-unveiled_mod-ulaman_mod",
       "isPrefix": false,
       "tags": [
-        "ulaman"
+        "unveiled_mod",
+        "ulaman_mod"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "乌拉曼之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "技能的魔力消耗的 (15—20)% 转化为生命消耗",
-      "id": "Desecrated-LifeCost-ulaman-生命",
+      "id": "Desecrated-LifeCost-resource-unveiled_mod-ulaman_mod-life",
       "isPrefix": false,
       "tags": [
-        "ulaman",
-        "生命"
+        "resource",
+        "unveiled_mod",
+        "ulaman_mod",
+        "life"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "乌拉曼之"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "该武器的攻击穿透 (15—25)% 的闪电抗性",
-      "id": "Desecrated-LightningResistancePenetration-ulaman-伤害-元素-闪电-攻击",
+      "id": "Desecrated-LightningResistancePenetration-elemental_damage-unveiled_mod-ulaman_mod-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
-        "ulaman",
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "unveiled_mod",
+        "ulaman_mod",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 1,
       "level": 65,
       "currency": "乌拉曼的"
     },
     {
-      "type": "desecrated",
+      "type": "Desecrated",
       "name": "投射物对 6 米外的敌人造成的击中伤害提高 (60—79)%",
-      "id": "Desecrated-ProjectileDamage-ulaman",
+      "id": "Desecrated-ProjectileDamage-unveiled_mod-ulaman_mod",
       "isPrefix": true,
       "tags": [
-        "ulaman"
+        "unveiled_mod",
+        "ulaman_mod"
       ],
       "dropChance": 1,
       "level": 65,
@@ -2119,12 +2235,13 @@
     {
       "type": "essence",
       "name": "附加 (4—6) - (7—11) 物理伤害",
-      "id": "essence-PhysicalDamage-伤害-物理-攻击-1",
+      "id": "essence-PhysicalDamage-physical_damage-damage-physical-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 0,
       "level": 6,
@@ -2135,13 +2252,14 @@
     {
       "type": "essence",
       "name": "附加 (4—6) - (7—10) 火焰伤害",
-      "id": "essence-FireDamage-伤害-元素-火焰-攻击-1",
+      "id": "essence-FireDamage-elemental_damage-damage-elemental-fire-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 0,
       "level": 6,
@@ -2152,13 +2270,14 @@
     {
       "type": "essence",
       "name": "附加 (3—5) - (6—9) 冰霜伤害",
-      "id": "essence-ColdDamage-伤害-元素-冰霜-攻击-1",
+      "id": "essence-ColdDamage-elemental_damage-damage-elemental-cold-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 0,
       "level": 6,
@@ -2169,13 +2288,14 @@
     {
       "type": "essence",
       "name": "附加 1 - (13—19) 闪电伤害",
-      "id": "essence-LightningDamage-伤害-元素-闪电-攻击-1",
+      "id": "essence-LightningDamage-elemental_damage-damage-elemental-lightning-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 0,
       "level": 6,
@@ -2186,10 +2306,10 @@
     {
       "type": "essence",
       "name": "+(61—84) 命中值",
-      "id": "essence-IncreasedAccuracy-攻击-1",
+      "id": "essence-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 0,
       "level": 14,
@@ -2200,11 +2320,11 @@
     {
       "type": "essence",
       "name": "攻击速度提高 (8—10)%",
-      "id": "essence-IncreasedAttackSpeed-攻击-速度-2",
+      "id": "essence-IncreasedAttackSpeed-attack-speed-2",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 0,
       "level": 8,
@@ -2215,10 +2335,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(9—12)",
-      "id": "essence-Strength-属性-2",
+      "id": "essence-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 8,
@@ -2229,10 +2349,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(9—12)",
-      "id": "essence-Dexterity-属性-2",
+      "id": "essence-Dexterity-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 8,
@@ -2243,10 +2363,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(9—12)",
-      "id": "essence-Intelligence-属性-2",
+      "id": "essence-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 8,
@@ -2257,12 +2377,13 @@
     {
       "type": "essence",
       "name": "附加 (10—15) - (18—26) 物理伤害",
-      "id": "essence-PhysicalDamage-伤害-物理-攻击-1",
+      "id": "essence-PhysicalDamage-physical_damage-damage-physical-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 0,
       "level": 36,
@@ -2273,13 +2394,14 @@
     {
       "type": "essence",
       "name": "附加 (20—24) - (32—37) 火焰伤害",
-      "id": "essence-FireDamage-伤害-元素-火焰-攻击-1",
+      "id": "essence-FireDamage-elemental_damage-damage-elemental-fire-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 0,
       "level": 36,
@@ -2290,13 +2412,14 @@
     {
       "type": "essence",
       "name": "附加 (17—20) - (26—32) 冰霜伤害",
-      "id": "essence-ColdDamage-伤害-元素-冰霜-攻击-1",
+      "id": "essence-ColdDamage-elemental_damage-damage-elemental-cold-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 0,
       "level": 36,
@@ -2307,13 +2430,14 @@
     {
       "type": "essence",
       "name": "附加 (1—3) - (55—60) 闪电伤害",
-      "id": "essence-LightningDamage-伤害-元素-闪电-攻击-1",
+      "id": "essence-LightningDamage-elemental_damage-damage-elemental-lightning-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 0,
       "level": 36,
@@ -2324,10 +2448,10 @@
     {
       "type": "essence",
       "name": "+(124—167) 命中值",
-      "id": "essence-IncreasedAccuracy-攻击-1",
+      "id": "essence-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 0,
       "level": 28,
@@ -2338,11 +2462,11 @@
     {
       "type": "essence",
       "name": "攻击速度提高 (11—13)%",
-      "id": "essence-IncreasedAttackSpeed-攻击-速度-2",
+      "id": "essence-IncreasedAttackSpeed-attack-speed-2",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 0,
       "level": 17,
@@ -2353,10 +2477,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(17—20)",
-      "id": "essence-Strength-属性-2",
+      "id": "essence-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 26,
@@ -2367,10 +2491,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(17—20)",
-      "id": "essence-Dexterity-属性-2",
+      "id": "essence-Dexterity-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 26,
@@ -2381,10 +2505,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(17—20)",
-      "id": "essence-Intelligence-属性-2",
+      "id": "essence-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 26,
@@ -2395,12 +2519,13 @@
     {
       "type": "essence",
       "name": "附加 (16—24) - (28—42) 物理伤害",
-      "id": "essence-PhysicalDamage-伤害-物理-攻击-1",
+      "id": "essence-PhysicalDamage-physical_damage-damage-physical-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理",
-        "攻击"
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
       ],
       "dropChance": 0,
       "level": 48,
@@ -2411,13 +2536,14 @@
     {
       "type": "essence",
       "name": "附加 (35—44) - (56—71) 火焰伤害",
-      "id": "essence-FireDamage-伤害-元素-火焰-攻击-1",
+      "id": "essence-FireDamage-elemental_damage-damage-elemental-fire-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
       ],
       "dropChance": 0,
       "level": 48,
@@ -2428,13 +2554,14 @@
     {
       "type": "essence",
       "name": "附加 (31—38) - (47—59) 冰霜伤害",
-      "id": "essence-ColdDamage-伤害-元素-冰霜-攻击-1",
+      "id": "essence-ColdDamage-elemental_damage-damage-elemental-cold-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
       ],
       "dropChance": 0,
       "level": 48,
@@ -2445,13 +2572,14 @@
     {
       "type": "essence",
       "name": "附加 (1—6) - (85—107) 闪电伤害",
-      "id": "essence-LightningDamage-伤害-元素-闪电-攻击-1",
+      "id": "essence-LightningDamage-elemental_damage-damage-elemental-lightning-attack-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电",
-        "攻击"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
       ],
       "dropChance": 0,
       "level": 48,
@@ -2462,10 +2590,10 @@
     {
       "type": "essence",
       "name": "+(237—346) 命中值",
-      "id": "essence-IncreasedAccuracy-攻击-1",
+      "id": "essence-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 0,
       "level": 46,
@@ -2476,10 +2604,10 @@
     {
       "type": "essence",
       "name": "+(237—346) 命中值",
-      "id": "essence-IncreasedAccuracy-攻击-1",
+      "id": "essence-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 0,
       "level": 46,
@@ -2490,11 +2618,11 @@
     {
       "type": "essence",
       "name": "攻击速度提高 (14—16)%",
-      "id": "essence-IncreasedAttackSpeed-攻击-速度-2",
+      "id": "essence-IncreasedAttackSpeed-attack-speed-2",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 0,
       "level": 24,
@@ -2505,10 +2633,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(25—27)",
-      "id": "essence-Strength-属性-2",
+      "id": "essence-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 44,
@@ -2519,10 +2647,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(25—27)",
-      "id": "essence-Dexterity-属性-2",
+      "id": "essence-Dexterity-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 44,
@@ -2533,10 +2661,10 @@
     {
       "type": "essence",
       "name": "力量、敏捷或智慧 +(25—27)",
-      "id": "essence-Intelligence-属性-2",
+      "id": "essence-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
-        "属性"
+        "attribute"
       ],
       "dropChance": 0,
       "level": 44,
@@ -2547,11 +2675,11 @@
     {
       "type": "essence",
       "name": "暴击几率 +(1.51—2.1)%",
-      "id": "essence-CriticalStrikeChanceIncrease-攻击-暴击-2",
+      "id": "essence-CriticalStrikeChanceIncrease-attack-critical-2",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 0,
       "level": 16,
@@ -2562,11 +2690,11 @@
     {
       "type": "essence",
       "name": "暴击几率 +(2.11—2.7)%",
-      "id": "essence-CriticalStrikeChanceIncrease-攻击-暴击-2",
+      "id": "essence-CriticalStrikeChanceIncrease-attack-critical-2",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 0,
       "level": 24,
@@ -2577,11 +2705,11 @@
     {
       "type": "essence",
       "name": "暴击几率 +(3.11—3.8)%",
-      "id": "essence-CriticalStrikeChanceIncrease-攻击-暴击-2",
+      "id": "essence-CriticalStrikeChanceIncrease-attack-critical-2",
       "isPrefix": false,
       "tags": [
-        "攻击",
-        "暴击"
+        "attack",
+        "critical"
       ],
       "dropChance": 0,
       "level": 35,
@@ -2592,11 +2720,12 @@
     {
       "type": "essence",
       "name": "获得相当于伤害 (15—20)% 的额外物理伤害",
-      "id": "essence-MartialWeaponGainedDamage-伤害-物理-1",
+      "id": "essence-MartialWeaponGainedDamage-physical_damage-damage-physical-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "物理"
+        "physical_damage",
+        "damage",
+        "physical"
       ],
       "dropChance": 0,
       "level": 57,
@@ -2607,12 +2736,13 @@
     {
       "type": "essence",
       "name": "获得相当于伤害 (15—20)% 的额外火焰伤害",
-      "id": "essence-MartialWeaponGainedDamage-伤害-元素-火焰-1",
+      "id": "essence-MartialWeaponGainedDamage-elemental_damage-damage-elemental-fire-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "火焰"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
       ],
       "dropChance": 0,
       "level": 57,
@@ -2623,12 +2753,13 @@
     {
       "type": "essence",
       "name": "获得相当于伤害 (15—20)% 的额外冰霜伤害",
-      "id": "essence-MartialWeaponGainedDamage-伤害-元素-冰霜-1",
+      "id": "essence-MartialWeaponGainedDamage-elemental_damage-damage-elemental-cold-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "冰霜"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
       ],
       "dropChance": 0,
       "level": 57,
@@ -2639,12 +2770,13 @@
     {
       "type": "essence",
       "name": "获得相当于伤害 (15—20)% 的额外闪电伤害",
-      "id": "essence-MartialWeaponGainedDamage-伤害-元素-闪电-1",
+      "id": "essence-MartialWeaponGainedDamage-elemental_damage-damage-elemental-lightning-1",
       "isPrefix": true,
       "tags": [
-        "伤害",
-        "元素",
-        "闪电"
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
       ],
       "dropChance": 0,
       "level": 57,
@@ -2655,10 +2787,10 @@
     {
       "type": "essence",
       "name": "所有攻击技能等级 +2",
-      "id": "essence-IncreaseSocketedGemLevel-攻击-2",
+      "id": "essence-IncreaseSocketedGemLevel-attack-2",
       "isPrefix": false,
       "tags": [
-        "攻击"
+        "attack"
       ],
       "dropChance": 0,
       "level": 57,
@@ -2669,10 +2801,10 @@
     {
       "type": "essence",
       "name": "此武器进行造成最后一击时有 (20—25)% 的几率获得猛攻",
-      "id": "essence-Onslaught-速度-2",
+      "id": "essence-Onslaught-speed-2",
       "isPrefix": false,
       "tags": [
-        "速度"
+        "speed"
       ],
       "dropChance": 0,
       "level": 57,
@@ -2709,9 +2841,11 @@
     {
       "type": "alloy",
       "name": "+(51—74) 符文结界上限",
-      "id": "essence-BaseRunicWard--2",
+      "id": "essence-BaseRunicWard-runic_ward-2",
       "isPrefix": false,
-      "tags": [],
+      "tags": [
+        "runic_ward"
+      ],
       "dropChance": 0,
       "level": 20,
       "isAlloy": true,
@@ -2721,11 +2855,11 @@
     {
       "type": "alloy",
       "name": "你造成的异常状态强度提高 (20—30)%",
-      "id": "essence-AilmentEffect-伤害-异常状态-2",
+      "id": "essence-AilmentEffect-damage-ailment-2",
       "isPrefix": false,
       "tags": [
-        "伤害",
-        "异常状态"
+        "damage",
+        "ailment"
       ],
       "dropChance": 0,
       "level": 36,
@@ -2748,11 +2882,11 @@
     {
       "type": "alloy",
       "name": "+(327—427) 命中值攻击速度提高 (5—8)%",
-      "id": "essence-IncreasedAccuracy-攻击-速度-1",
+      "id": "essence-IncreasedAccuracy-attack-speed-1",
       "isPrefix": true,
       "tags": [
-        "攻击",
-        "速度"
+        "attack",
+        "speed"
       ],
       "dropChance": 0,
       "level": 52,
@@ -2783,6 +2917,120 @@
       "isAlloy": true,
       "removes": true,
       "currency": "符文缚者的合金"
+    }
+  ],
+  "destruction": [
+    {
+      "type": "additional",
+      "name": "外延物理词缀增幅提高 (10—15)%",
+      "id": "misc-PhysicalModifierEffect-physical-2",
+      "isPrefix": false,
+      "tags": [
+        "physical"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延火焰词缀增幅提高 (15—20)%",
+      "id": "misc-ElementalModifierEffect-elemental-fire-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "fire"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延闪电词缀增幅提高 (15—20)%",
+      "id": "misc-ElementalModifierEffect-elemental-lightning-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "lightning"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延冰霜词缀增幅提高 (15—20)%",
+      "id": "misc-ElementalModifierEffect-elemental-cold-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延元素伤害词缀增幅提高 (15—20)%",
+      "id": "misc-ElementalModifierEffect-elemental-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延混沌词缀增幅提高 (15—20)%",
+      "id": "misc-ChaosModifierEffect-chaos-2",
+      "isPrefix": false,
+      "tags": [
+        "chaos"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延魔力词缀增幅提高 (25—30)%",
+      "id": "misc-ManaModifierEffect-resource-mana-2",
+      "isPrefix": false,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "of Destruction"
+    },
+    {
+      "type": "additional",
+      "name": "外延速度词缀增幅提高 (25—30)%",
+      "id": "misc-SpeedModifierEffect-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "Thrud's"
+    },
+    {
+      "type": "additional",
+      "name": "外延暴击词缀增幅提高 (20—30)%",
+      "id": "misc-CriticalModifierEffect-critical-1",
+      "isPrefix": true,
+      "tags": [
+        "critical"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "Thrud's"
     }
   ]
 }

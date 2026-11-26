@@ -20,6 +20,11 @@
         <AffixesPool type="alloy" />
       </template>
     </t-tab-panel>
+    <t-tab-panel class="collapse-wrapper" :value="4" label="毁灭词条" :destroy-on-hide="false">
+      <template #panel>
+        <AffixesPool type="destruction" />
+      </template>
+    </t-tab-panel>
   </t-tabs>
 </template>
 <script setup lang="ts">

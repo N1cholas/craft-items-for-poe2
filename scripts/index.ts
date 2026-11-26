@@ -7,8 +7,8 @@ import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '../src/data/
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 
-const rawDataDir = resolve(__dirname, 'raw')
-const dataDir = resolve(__dirname, 'done')
+const rawDataDir = resolve(__dirname, '../src/data/raw')
+const dataDir = resolve(__dirname, '../src/data/done')
 
 type RawNormalAffix = {
   Name: string
@@ -38,11 +38,25 @@ type RawEssenceAffix = Omit<RawNormalAffix, 'mod_fossil_item' | 'hover'> & {
   IsPerfect: string // '1' 完美精华 '0' 非完美精华
 }
 
-type RawDataFile = {
-  normal: RawNormalAffix[]
-  desecrated: RawDesecratedAffix[]
-  essence: RawEssenceAffix[]
-  perfect_essence: RawEssenceAffix[]
+type RawAdditionalAffix = {
+  type: string
+  Level: string
+  DropChance: number
+  ModGenerationTypeID: string
+  mod_no: string[]
+  fossil_no: string[]
+  Code: string
+  ModTypeID: string
+  ModDomainsID: string
+  ModFamilyList: string[]
+  TagsList: string[]
+  WeightList: string[]
+  ID: string
+  Name: string
+  str: string
+  adds_no: string[]
+  spawn_no: string[]
+  reqlvl: number
 }
 
 export type Affix = {
@@ -63,6 +77,15 @@ export type DataFile = {
   desecrated: Affix[]
   essence: Affix[]
   alloy: Affix[]
+  destruction: Affix[]
+}
+
+type RawDataFile = {
+  normal: RawNormalAffix[]
+  desecrated: RawDesecratedAffix[]
+  essence: RawEssenceAffix[]
+  perfect_essence: RawEssenceAffix[]
+  destruction: RawAdditionalAffix[]
 }
 
 async function transformAllRawDataFiles() {
@@ -90,6 +113,7 @@ async function transformAllRawDataFiles() {
         // 这个池子有精华、深渊精华和合金
         essence: essenceAndAlloy.filter((a) => a.type === 'essence'),
         alloy: essenceAndAlloy.filter((a) => a.type === 'alloy'),
+        destruction: rawDataFile.destruction.map(createAdditionalAffix),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })
@@ -104,18 +128,18 @@ async function transformAllRawDataFiles() {
 
 // todo: 对原始数据进行筛查affix family id是否唯一
 function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
-  const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const hasType = 'type' in rawAffix && rawAffix.type
 
-  const category = hasType ? rawAffix.type : 'normal'
+  const type = hasType ? rawAffix.type : 'normal'
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
-  const id = `${category}-${family}-${tags.join('-')}`
+  const id = `${type}-${family}-${tags.join('-')}`
 
   return {
-    type: hasType ? 'desecrated' : 'normal',
+    type,
     name: stripHtmlTags(rawAffix.str),
     id,
     isPrefix: rawAffix.ModGenerationTypeID === '1',
@@ -127,7 +151,7 @@ function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
 }
 
 function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
-  const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -143,6 +167,25 @@ function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
     level: Number(rawAffix.reqlvl),
     isAlloy: rawAffix.IsAlloy,
     removes: rawAffix.Removes,
+    currency: stripHtmlTags(rawAffix.Name),
+  }
+}
+
+function createAdditionalAffix(rawAffix: RawAdditionalAffix): Affix {
+  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+
+  const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
+
+  const id = `${rawAffix.type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
+
+  return {
+    type: 'additional',
+    name: stripHtmlTags(rawAffix.str),
+    id,
+    isPrefix: rawAffix.ModGenerationTypeID === '1',
+    tags,
+    dropChance: Number(rawAffix.DropChance),
+    level: Number(rawAffix.reqlvl),
     currency: stripHtmlTags(rawAffix.Name),
   }
 }

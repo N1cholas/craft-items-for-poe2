@@ -3,7 +3,7 @@ import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
 import type { Affix, DataFile } from '../../scripts'
 
-export type ItemType = 'bow' | 'daggers' | 'quarterstaves' | 'wand'
+export type ItemType = 'bow' | 'daggers' | 'quarterstaves'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {
@@ -53,7 +53,6 @@ export const ITEM_TYPE_MAP: Record<ItemType, string> = {
   bow: '弓',
   daggers: '匕首',
   quarterstaves: '细仗',
-  wand: '法杖',
 }
 
 export const ITEM_RARITY_MAP: Record<ItemRarity, string> = {
@@ -94,19 +93,22 @@ export const useItemStore = defineStore('item', () => {
         desecrated: [],
         essence: [],
         alloy: [],
+        destruction: [],
       } as DataFile)
 
     const normal = pools.normal.filter((a) => a.level <= item.value.level)
     const desecrated = pools.desecrated.filter((a) => a.level <= item.value.level)
     const essence = pools.essence.filter((a) => a.level <= item.value.level)
     const alloy = pools.alloy.filter((a) => a.level <= item.value.level)
+    const destruction = pools.destruction.filter((a) => a.level <= item.value.level)
 
     return {
       normal,
       desecrated,
       essence,
       alloy,
-      all: [...normal, ...desecrated, ...essence, ...alloy],
+      destruction,
+      all: [...normal, ...desecrated, ...essence, ...alloy, ...destruction],
     }
   })
 
