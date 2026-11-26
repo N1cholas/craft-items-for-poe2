@@ -1,6 +1,6 @@
 import { type Ref, ref } from 'vue'
 import { defineStore } from 'pinia'
-import type { DataFile } from '@/data'
+import type { DataFile } from '../../scripts'
 import bowData from '@/data/done/bow.json'
 import daggersData from '@/data/done/daggers.json'
 import quarterstavesData from '@/data/done/quarterstaves.json'

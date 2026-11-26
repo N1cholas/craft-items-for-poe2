@@ -56,7 +56,7 @@
 </template>
 
 <script setup lang="ts">
-import type { Affix } from '@/data'
+import type { Affix } from '../../scripts'
 import { useItemStore } from '@/stores/item.ts'
 
 interface Props {

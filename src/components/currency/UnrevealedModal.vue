@@ -20,11 +20,12 @@
 </template>
 
 <script setup lang="ts">
-import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX, useItemStore } from '@/stores/item.ts'
+import { useItemStore } from '@/stores/item.ts'
 import { computed, ref } from 'vue'
 import { randomManyByWeight } from '@/utils/randomManyByWeight.ts'
-import type { Affix } from '@/data'
+import type { Affix } from '../../../scripts'
 import AffixList from '@/components/AffixList.vue'
+import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '@/data/placeholder.ts'
 
 const itemStore = useItemStore()
 

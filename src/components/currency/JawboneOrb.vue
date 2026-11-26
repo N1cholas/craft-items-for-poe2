@@ -3,9 +3,10 @@
 </template>
 
 <script setup lang="ts">
-import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX, useItemStore } from '@/stores/item.ts'
+import { useItemStore } from '@/stores/item.ts'
 import { computed } from 'vue'
 import { randomByWeightAscending } from '@/utils/randomByWeightAscending.ts'
+import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '@/data/placeholder.ts'
 
 interface Props {
   name: string

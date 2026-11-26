@@ -19,7 +19,7 @@
 import { computed } from 'vue'
 import { useItemStore } from '@/stores/item.ts'
 import { deduplicateByMax } from '@/utils/deduplicateByMax.ts'
-import type { Affix, DataFile } from '@/data'
+import type { Affix, DataFile } from '../../scripts'
 import AffixList from '@/components/AffixList.vue'
 
 interface Props {

@@ -2,7 +2,7 @@ import { readdir } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import jsonfile from 'jsonfile'
-import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '@/stores/item.ts'
+import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '../src/data/placeholder.ts'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
@@ -103,7 +103,7 @@ async function transformAllRawDataFiles() {
 }
 
 // todo: 对原始数据进行筛查affix family id是否唯一
-export function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
+function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
   const tags = rawAffix.mod_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const hasType = 'type' in rawAffix && rawAffix.type

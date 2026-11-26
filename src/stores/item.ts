@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import type { Affix, DataFile } from '@/data'
+import type { Affix, DataFile } from '../../scripts'
 
 export type ItemType = 'bow' | 'daggers' | 'quarterstaves' | 'wand'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
@@ -71,32 +71,6 @@ const ITEM_RARITY_OPTIONS = Object.entries(ITEM_RARITY_MAP).map(([value, label])
   value,
   label,
 }))
-
-export const PLACEHOLDER_PREFIX_AFFIX = {
-  type: 'desecrated',
-  name: '亵渎词条未解密',
-  id: 'placeholder-1',
-  isPrefix: true,
-  tags: [],
-  dropChance: 0,
-  level: 0,
-  isAlloy: false,
-  removes: false,
-  currency: '',
-}
-
-export const PLACEHOLDER_SUFFIX_AFFIX = {
-  type: 'desecrated',
-  name: '亵渎词条未解密',
-  id: 'placeholder-2',
-  isPrefix: false,
-  tags: [],
-  dropChance: 0,
-  level: 0,
-  isAlloy: false,
-  removes: false,
-  currency: '',
-}
 
 // 只放数据逻辑，不放视图逻辑
 export const useItemStore = defineStore('item', () => {
