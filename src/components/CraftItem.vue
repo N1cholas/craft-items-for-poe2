@@ -29,6 +29,11 @@
             <ChaosOrb name="完美混沌石" :affixMinLevel="50" />
           </div>
           <div class="currency-item">
+            <JawboneOrb name="啃噬颚骨" :affixMinLevel="0" :affixMaxLevel="64" />
+            <JawboneOrb name="遗存颚骨" :affixMinLevel="0" :affixMaxLevel="100" />
+            <JawboneOrb name="远古颚骨" :affixMinLevel="40" :affixMaxLevel="100" />
+          </div>
+          <div class="currency-item">
             <AnnulmentOrb name="剥离石" />
             <FracturingOrb name="破溃宝珠" />
           </div>
@@ -49,6 +54,7 @@ import RegalOrb from '@/components/currency/RegalOrb.vue'
 import ExaltedOrb from '@/components/currency/ExaltedOrb.vue'
 import ChaosOrb from '@/components/currency/ChaosOrb.vue'
 import FracturingOrb from '@/components/currency/FracturingOrb.vue'
+import JawboneOrb from '@/components/currency/JawboneOrb.vue'
 
 const expand = ref([0, 1, 2, 3])
 </script>

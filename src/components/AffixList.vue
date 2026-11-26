@@ -10,7 +10,14 @@
         {{ detail ? detailTextPrefix(affix) : textPrefix(affix) }}
         {{ affix.isPrefix ? '前缀' : '后缀' }}
       </t-tag>
-      <span :class="{ locked: itemStore.statusOf(affix)?.locked }">{{ affix.name }}</span>
+      <span
+        :class="{
+          locked: itemStore.statusOf(affix)?.locked,
+          desecrated: itemStore.statusOf(affix)?.desecrated,
+        }"
+      >
+        {{ affix.name }}
+      </span>
       <template #action v-if="action">
         <div class="action-wrapper">
           <t-button
@@ -109,5 +116,9 @@ const detailTextPrefix = (affix: Affix) =>
 
 .locked {
   color: #c8a96e;
+}
+
+.desecrated {
+  color: #00ff00;
 }
 </style>
