@@ -46,6 +46,8 @@ async function transformAllRawDataFiles() {
         essence: essenceAndAlloy.filter((a) => a.type === 'essence'),
         alloy: essenceAndAlloy.filter((a) => a.type === 'alloy'),
         destruction: rawDataFile.destruction.map((a) => createAdditionalAffix(a, 'destruction')),
+        marksman: rawDataFile.marksman.map((a) => createAdditionalAffix(a, 'marksman')),
+        decay: rawDataFile.decay.map((a) => createAdditionalAffix(a, 'decay')),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })

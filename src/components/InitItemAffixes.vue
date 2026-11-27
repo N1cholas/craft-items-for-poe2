@@ -20,9 +20,37 @@
         <AffixesPool type="alloy" />
       </template>
     </t-tab-panel>
-    <t-tab-panel class="collapse-wrapper" :value="4" label="毁灭词条" :destroy-on-hide="false">
+    <t-tab-panel
+      v-if="itemStore.itemAffixesPools.destruction.length"
+      class="collapse-wrapper"
+      :value="4"
+      label="毁灭词条"
+      :destroy-on-hide="false"
+    >
       <template #panel>
         <AffixesPool type="destruction" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel
+      v-if="itemStore.itemAffixesPools.marksman.length"
+      class="collapse-wrapper"
+      :value="5"
+      label="射手词条"
+      :destroy-on-hide="false"
+    >
+      <template #panel>
+        <AffixesPool type="marksman" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel
+      v-if="itemStore.itemAffixesPools.decay.length"
+      class="collapse-wrapper"
+      :value="6"
+      label="腐蚀词条"
+      :destroy-on-hide="false"
+    >
+      <template #panel>
+        <AffixesPool type="decay" />
       </template>
     </t-tab-panel>
   </t-tabs>
@@ -30,6 +58,9 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import AffixesPool from '@/components/AffixesPool.vue'
+import { useItemStore } from '@/stores/item.ts'
+
+const itemStore = useItemStore()
 
 const curTap = ref(0)
 </script>

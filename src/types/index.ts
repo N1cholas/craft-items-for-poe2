@@ -12,9 +12,11 @@ export type RawNormalAffix = {
   mod_fossil_item: string[]
   hover: string
 }
+
 export type RawDesecratedAffix = RawNormalAffix & {
   type: string
 }
+
 export type RawEssenceAffix = Omit<RawNormalAffix, 'mod_fossil_item' | 'hover'> & {
   type: string
   Code: string // affix id
@@ -23,6 +25,7 @@ export type RawEssenceAffix = Omit<RawNormalAffix, 'mod_fossil_item' | 'hover'> 
   Removes: boolean // 使用时是否移除词条，搭配IsPerfect判断是否是深渊精华
   IsPerfect: string // '1' 完美精华 '0' 非完美精华
 }
+
 export type RawAdditionalAffix = {
   type: string
   Level: string
@@ -50,6 +53,8 @@ export type RawDataFile = {
   essence: RawEssenceAffix[]
   perfect_essence: RawEssenceAffix[]
   destruction: RawAdditionalAffix[]
+  marksman: RawAdditionalAffix[]
+  decay: RawAdditionalAffix[]
 }
 
 export type AffixType = keyof DataFile
@@ -60,6 +65,8 @@ export type DataFile = {
   essence: Affix[]
   alloy: Affix[]
   destruction: Affix[]
+  marksman: Affix[]
+  decay: Affix[]
 }
 
 export type Affix = {
@@ -75,7 +82,7 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType = 'bow'
+export type ItemType = 'bow' | 'gloves'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {

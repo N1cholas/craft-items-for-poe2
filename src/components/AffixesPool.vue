@@ -42,7 +42,12 @@ const affixFamilies = computed(() => {
 })
 
 const handleSelect = (affix: Affix) => {
-  if (affix.type === 'normal' || affix.type === 'destruction') {
+  if (
+    affix.type === 'normal' ||
+    affix.type === 'destruction' ||
+    affix.type === 'marksman' ||
+    affix.type === 'decay'
+  ) {
     const target = itemStore.statusOf(affix)
 
     target
