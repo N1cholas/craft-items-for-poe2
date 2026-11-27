@@ -1,5 +1,5 @@
 <template>
-  <t-collapse expand-mutex>
+  <t-collapse :disabled="disabled" expand-mutex>
     <t-collapse-panel
       v-for="affixFamily in affixFamilies"
       :value="affixFamily.id"
@@ -7,6 +7,7 @@
       :header="cleanTitle(affixFamily)"
     >
       <AffixList
+        v-if="!disabled"
         :affixes="generateAffixesPool.filter((a) => a.id === affixFamily.id)"
         cursor
         :handleClick="handleSelect"
@@ -24,9 +25,10 @@ import type { Affix, DataFile } from '@/types'
 
 interface Props {
   type: keyof DataFile
+  disabled?: boolean
 }
 
-const { type } = defineProps<Props>()
+const { type, disabled } = defineProps<Props>()
 
 const itemStore = useItemStore()
 

@@ -108,6 +108,7 @@ export type Item = {
   maxLocked: number
   maxCrafted: number
   maxDesecrated: number
+  socket: Socket
 }
 
 export type AffixStatus = {
@@ -117,3 +118,13 @@ export type AffixStatus = {
   desecrated: boolean
   crafted: boolean
 }
+
+export type Socket = Record<
+  | keyof Pick<
+      DataFile,
+      'destruction' | 'marksman' | 'chronomancy' | 'decay' | 'soul' | 'berserking'
+    >
+  | 'increaseSuffix'
+  | 'increaseCrafted',
+  boolean
+>

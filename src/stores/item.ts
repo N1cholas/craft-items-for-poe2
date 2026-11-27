@@ -19,6 +19,16 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   maxLocked: 1,
   maxDesecrated: 1,
   maxCrafted: 1,
+  socket: {
+    increaseSuffix: false,
+    increaseCrafted: false,
+    decay: false,
+    destruction: false,
+    soul: false,
+    chronomancy: false,
+    berserking: false,
+    marksman: false,
+  },
 })
 
 export const ITEM_TYPE_MAP: Record<ItemType, string> = {
@@ -255,7 +265,18 @@ export const useItemStore = defineStore('item', () => {
     const pools = dataStore.dataPool[item.value.type]
     const map = new Map<string, number>()
     if (!pools) return map
-    const all = [...pools.normal, ...pools.desecrated, ...pools.essence, ...pools.alloy]
+    const all = [
+      ...pools.normal,
+      ...pools.desecrated,
+      ...pools.essence,
+      ...pools.alloy,
+      ...pools.destruction,
+      ...pools.marksman,
+      ...pools.decay,
+      ...pools.chronomancy,
+      ...pools.soul,
+      ...pools.berserking,
+    ]
     const byId = new Map<string, Affix[]>()
     for (const a of all) {
       if (!byId.has(a.id)) byId.set(a.id, [])

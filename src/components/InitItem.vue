@@ -48,38 +48,6 @@
         词缀上限：前缀{{ itemStore.item.maxPrefix }} 后缀{{ itemStore.item.maxSuffix }} 工艺
         {{ itemStore.item.maxCrafted }}
       </t-typography-title>
-      <t-space whitespace-nowrap="nowrap" v-if="step === 0">
-        <t-input-adornment prepend="前缀上限：">
-          <t-input-number
-            :disabled="disabled"
-            v-model="itemStore.item.maxPrefix"
-            :min="0"
-            :max="10"
-            align="center"
-            theme="column"
-          />
-        </t-input-adornment>
-        <t-input-adornment prepend="后缀上限：">
-          <t-input-number
-            :disabled="disabled"
-            v-model="itemStore.item.maxSuffix"
-            :min="0"
-            :max="10"
-            align="center"
-            theme="column"
-          />
-        </t-input-adornment>
-        <t-input-adornment prepend="工艺上限：">
-          <t-input-number
-            :disabled="disabled"
-            v-model="itemStore.item.maxCrafted"
-            :min="1"
-            :max="2"
-            align="center"
-            theme="column"
-          />
-        </t-input-adornment>
-      </t-space>
       <t-typography-title level="h5">
         词缀信息:
         <span>
