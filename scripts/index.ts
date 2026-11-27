@@ -2,91 +2,22 @@ import { readdir } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import jsonfile from 'jsonfile'
-import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '../src/data/placeholder.ts'
+import type {
+  Affix,
+  DataFile,
+  RawAdditionalAffix,
+  RawDataFile,
+  RawDesecratedAffix,
+  RawEssenceAffix,
+  RawNormalAffix,
+} from '../src/types'
+import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '../src/data/placeholder'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 
 const rawDataDir = resolve(__dirname, '../src/data/raw')
 const dataDir = resolve(__dirname, '../src/data/done')
-
-type RawNormalAffix = {
-  Name: string
-  Level: string
-  ModGenerationTypeID: string
-  ModFamilyList: string[]
-  DropChance: string
-  str: string
-  fossil_no: string[]
-  adds_no: string[]
-  spawn_no: string[]
-  mod_no: string[]
-  mod_fossil_item: string[]
-  hover: string
-}
-
-type RawDesecratedAffix = RawNormalAffix & {
-  type: string
-}
-
-type RawEssenceAffix = Omit<RawNormalAffix, 'mod_fossil_item' | 'hover'> & {
-  type: string
-  Code: string // affix id
-  reqlvl: number // 精华使用的最低装备等级
-  IsAlloy: boolean // 是否是合金
-  Removes: boolean // 使用时是否移除词条，搭配IsPerfect判断是否是深渊精华
-  IsPerfect: string // '1' 完美精华 '0' 非完美精华
-}
-
-type RawAdditionalAffix = {
-  type: string
-  Level: string
-  DropChance: number
-  ModGenerationTypeID: string
-  mod_no: string[]
-  fossil_no: string[]
-  Code: string
-  ModTypeID: string
-  ModDomainsID: string
-  ModFamilyList: string[]
-  TagsList: string[]
-  WeightList: string[]
-  ID: string
-  Name: string
-  str: string
-  adds_no: string[]
-  spawn_no: string[]
-  reqlvl: number
-}
-
-export type Affix = {
-  type: string
-  name: string
-  currency: string
-  isPrefix: boolean
-  id: string
-  tags: string[]
-  dropChance: number
-  level: number
-  isAlloy?: boolean
-  removes?: boolean
-}
-
-export type DataFile = {
-  normal: Affix[]
-  desecrated: Affix[]
-  essence: Affix[]
-  alloy: Affix[]
-  destruction: Affix[]
-}
-
-type RawDataFile = {
-  normal: RawNormalAffix[]
-  desecrated: RawDesecratedAffix[]
-  essence: RawEssenceAffix[]
-  perfect_essence: RawEssenceAffix[]
-  destruction: RawAdditionalAffix[]
-}
 
 async function transformAllRawDataFiles() {
   try {
@@ -113,7 +44,7 @@ async function transformAllRawDataFiles() {
         // 这个池子有精华、深渊精华和合金
         essence: essenceAndAlloy.filter((a) => a.type === 'essence'),
         alloy: essenceAndAlloy.filter((a) => a.type === 'alloy'),
-        destruction: rawDataFile.destruction.map(createAdditionalAffix),
+        destruction: rawDataFile.destruction.map((a) => createAdditionalAffix(a, 'destruction')),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })
@@ -171,7 +102,7 @@ function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
   }
 }
 
-function createAdditionalAffix(rawAffix: RawAdditionalAffix): Affix {
+function createAdditionalAffix(rawAffix: RawAdditionalAffix, type: string): Affix {
   const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
@@ -179,7 +110,7 @@ function createAdditionalAffix(rawAffix: RawAdditionalAffix): Affix {
   const id = `${rawAffix.type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
 
   return {
-    type: 'additional',
+    type,
     name: stripHtmlTags(rawAffix.str),
     id,
     isPrefix: rawAffix.ModGenerationTypeID === '1',

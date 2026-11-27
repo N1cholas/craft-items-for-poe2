@@ -1,28 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import type { Affix, DataFile } from '../../scripts'
-
-export type ItemType = 'bow' | 'daggers' | 'quarterstaves'
-export type ItemRarity = 'normal' | 'magic' | 'rare'
-
-export type Item = {
-  type: ItemType
-  level: number
-  rarity: ItemRarity
-  affixesMap: Map<string, AffixStatus>
-  step: number
-  unrevealed: {
-    min: number
-    max: number
-    reset?: boolean
-  }
-  maxPrefix: number
-  maxSuffix: number
-  maxLocked: number
-  maxCrafted: number
-  maxDesecrated: number
-}
+import type { Affix, AffixStatus, DataFile, Item, ItemRarity, ItemType } from '@/types'
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
   type,
@@ -41,18 +20,8 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   maxCrafted: 1,
 })
 
-export type AffixStatus = {
-  level: number
-  isPrefix: boolean
-  locked: boolean
-  desecrated: boolean
-  crafted: boolean
-}
-
 export const ITEM_TYPE_MAP: Record<ItemType, string> = {
   bow: '弓',
-  daggers: '匕首',
-  quarterstaves: '细仗',
 }
 
 export const ITEM_RARITY_MAP: Record<ItemRarity, string> = {

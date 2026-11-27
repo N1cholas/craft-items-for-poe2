@@ -19,8 +19,8 @@
 import { computed } from 'vue'
 import { useItemStore } from '@/stores/item.ts'
 import { deduplicateByMax } from '@/utils/deduplicateByMax.ts'
-import type { Affix, DataFile } from '../../scripts'
 import AffixList from '@/components/AffixList.vue'
+import type { Affix, DataFile } from '@/types'
 
 interface Props {
   type: keyof DataFile
@@ -42,7 +42,7 @@ const affixFamilies = computed(() => {
 })
 
 const handleSelect = (affix: Affix) => {
-  if (affix.type === 'normal' || affix.type === 'additional') {
+  if (affix.type === 'normal' || affix.type === 'destruction') {
     const target = itemStore.statusOf(affix)
 
     target

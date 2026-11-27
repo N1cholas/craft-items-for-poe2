@@ -56,8 +56,8 @@
 </template>
 
 <script setup lang="ts">
-import type { Affix } from '../../scripts'
 import { useItemStore } from '@/stores/item.ts'
+import type { Affix } from '@/types'
 
 interface Props {
   affixes: Affix[]
@@ -97,7 +97,7 @@ const textPrefix = (affix: Affix) => {
   if (affix.type === 'desecrated') return '深渊'
   if (affix.type === 'essence') return '精华'
   if (affix.type === 'alloy') return '合金'
-  if (affix.type === 'additional') return '增幅'
+  if (affix.type === 'destruction') return '增幅'
   return 'T' + getTier(affix)
 }
 

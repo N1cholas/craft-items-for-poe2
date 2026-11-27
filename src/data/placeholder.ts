@@ -1,4 +1,4 @@
-import type { Affix } from '../../scripts'
+import type { Affix } from '@/types'
 
 export const PLACEHOLDER_PREFIX_AFFIX: Affix = {
   type: 'desecrated',

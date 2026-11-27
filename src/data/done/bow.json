@@ -2921,7 +2921,7 @@
   ],
   "destruction": [
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延物理词缀增幅提高 (10—15)%",
       "id": "misc-PhysicalModifierEffect-physical-2",
       "isPrefix": false,
@@ -2933,7 +2933,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延火焰词缀增幅提高 (15—20)%",
       "id": "misc-ElementalModifierEffect-elemental-fire-2",
       "isPrefix": false,
@@ -2946,7 +2946,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延闪电词缀增幅提高 (15—20)%",
       "id": "misc-ElementalModifierEffect-elemental-lightning-2",
       "isPrefix": false,
@@ -2959,7 +2959,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延冰霜词缀增幅提高 (15—20)%",
       "id": "misc-ElementalModifierEffect-elemental-cold-2",
       "isPrefix": false,
@@ -2972,7 +2972,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延元素伤害词缀增幅提高 (15—20)%",
       "id": "misc-ElementalModifierEffect-elemental-2",
       "isPrefix": false,
@@ -2984,7 +2984,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延混沌词缀增幅提高 (15—20)%",
       "id": "misc-ChaosModifierEffect-chaos-2",
       "isPrefix": false,
@@ -2996,7 +2996,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延魔力词缀增幅提高 (25—30)%",
       "id": "misc-ManaModifierEffect-resource-mana-2",
       "isPrefix": false,
@@ -3009,7 +3009,7 @@
       "currency": "of Destruction"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延速度词缀增幅提高 (25—30)%",
       "id": "misc-SpeedModifierEffect-speed-1",
       "isPrefix": true,
@@ -3021,7 +3021,7 @@
       "currency": "Thrud's"
     },
     {
-      "type": "additional",
+      "type": "destruction",
       "name": "外延暴击词缀增幅提高 (20—30)%",
       "id": "misc-CriticalModifierEffect-critical-1",
       "isPrefix": true,
