@@ -7,7 +7,8 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   type,
   level: 82,
   rarity: 'rare',
-  affixesMap: new Map<string, AffixStatus>(),
+  affixesMap: new Map(),
+  additionalAffixEnable: new Map(),
   step: 0,
   unrevealed: {
     min: 0,

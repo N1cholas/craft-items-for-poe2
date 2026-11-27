@@ -35,8 +35,8 @@ async function transformAllRawDataFiles() {
 
       // 这个池子有精华、深渊精华和合金
       const essenceAndAlloy = rawDataFile.essence
+        .concat(rawDataFile.perfect_essence)
         .map(createCraftedAffix)
-        .concat(rawDataFile.perfect_essence.map(createCraftedAffix))
 
       const fileContent: DataFile = {
         normal: rawDataFile.normal.map(createAffix),
@@ -73,7 +73,7 @@ function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
-  const id = `${type}-${family}-${tags.join('-')}`
+  const id = `${type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
 
   return {
     type,
@@ -92,10 +92,12 @@ function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
-  const id = `${rawAffix.type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
+  const type: AffixType = rawAffix.IsAlloy ? 'alloy' : 'essence'
+
+  const id = `${type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
 
   return {
-    type: rawAffix.IsAlloy ? 'alloy' : 'essence',
+    type,
     name: stripHtmlTags(rawAffix.str),
     id,
     isPrefix: rawAffix.ModGenerationTypeID === '1',
@@ -113,7 +115,7 @@ function createAdditionalAffix(rawAffix: RawAdditionalAffix, type: AffixType): A
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
-  const id = `${rawAffix.type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
+  const id = `${type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
 
   return {
     type,

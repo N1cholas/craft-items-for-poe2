@@ -3,7 +3,7 @@
     {
       "type": "normal",
       "name": "+(5—8) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -15,7 +15,7 @@
     {
       "type": "normal",
       "name": "+(9—12) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -27,7 +27,7 @@
     {
       "type": "normal",
       "name": "+(13—16) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -39,7 +39,7 @@
     {
       "type": "normal",
       "name": "+(17—20) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -51,7 +51,7 @@
     {
       "type": "normal",
       "name": "+(21—24) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -63,7 +63,7 @@
     {
       "type": "normal",
       "name": "+(25—27) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -75,7 +75,7 @@
     {
       "type": "normal",
       "name": "+(28—30) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -87,7 +87,7 @@
     {
       "type": "normal",
       "name": "+(31—33) 力量",
-      "id": "normal-Strength-attribute",
+      "id": "normal-Strength-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -99,7 +99,7 @@
     {
       "type": "normal",
       "name": "+(5—8) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -111,7 +111,7 @@
     {
       "type": "normal",
       "name": "+(9—12) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -123,7 +123,7 @@
     {
       "type": "normal",
       "name": "+(13—16) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -135,7 +135,7 @@
     {
       "type": "normal",
       "name": "+(17—20) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -147,7 +147,7 @@
     {
       "type": "normal",
       "name": "+(21—24) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -159,7 +159,7 @@
     {
       "type": "normal",
       "name": "+(25—27) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -171,7 +171,7 @@
     {
       "type": "normal",
       "name": "+(28—30) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -183,7 +183,7 @@
     {
       "type": "normal",
       "name": "+(31—33) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -195,7 +195,7 @@
     {
       "type": "normal",
       "name": "+(34—36) 智慧",
-      "id": "normal-Intelligence-attribute",
+      "id": "normal-Intelligence-attribute-2",
       "isPrefix": false,
       "tags": [
         "attribute"
@@ -207,7 +207,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(6—10)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -223,7 +223,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(11—15)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -239,7 +239,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(16—20)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -255,7 +255,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(21—25)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -271,7 +271,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(26—30)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -287,7 +287,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(31—35)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -303,7 +303,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(36—40)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -319,7 +319,7 @@
     {
       "type": "normal",
       "name": "火焰抗性 +(41—45)%",
-      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -335,7 +335,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(6—10)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -351,7 +351,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(11—15)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -367,7 +367,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(16—20)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -383,7 +383,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(21—25)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -399,7 +399,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(26—30)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -415,7 +415,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(31—35)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -431,7 +431,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(36—40)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -447,7 +447,7 @@
     {
       "type": "normal",
       "name": "冰霜抗性 +(41—45)%",
-      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
       "isPrefix": false,
       "tags": [
         "cold_resistance",
@@ -463,7 +463,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(6—10)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -479,7 +479,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(11—15)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -495,7 +495,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(16—20)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -511,7 +511,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(21—25)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -527,7 +527,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(26—30)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -543,7 +543,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(31—35)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -559,7 +559,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(36—40)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -575,7 +575,7 @@
     {
       "type": "normal",
       "name": "闪电抗性 +(41—45)%",
-      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
       "isPrefix": false,
       "tags": [
         "elemental_resistance",
@@ -591,7 +591,7 @@
     {
       "type": "normal",
       "name": "混沌抗性 +(4—7)%",
-      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -605,7 +605,7 @@
     {
       "type": "normal",
       "name": "混沌抗性 +(8—11)%",
-      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -619,7 +619,7 @@
     {
       "type": "normal",
       "name": "混沌抗性 +(12—15)%",
-      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -633,7 +633,7 @@
     {
       "type": "normal",
       "name": "混沌抗性 +(16—19)%",
-      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -647,7 +647,7 @@
     {
       "type": "normal",
       "name": "混沌抗性 +(20—23)%",
-      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -661,7 +661,7 @@
     {
       "type": "normal",
       "name": "混沌抗性 +(24—27)%",
-      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -675,7 +675,7 @@
     {
       "type": "normal",
       "name": "+(10—19) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -688,7 +688,7 @@
     {
       "type": "normal",
       "name": "+(20—29) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -701,7 +701,7 @@
     {
       "type": "normal",
       "name": "+(30—39) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -714,7 +714,7 @@
     {
       "type": "normal",
       "name": "+(40—59) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -727,7 +727,7 @@
     {
       "type": "normal",
       "name": "+(60—69) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -740,7 +740,7 @@
     {
       "type": "normal",
       "name": "+(70—84) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -753,7 +753,7 @@
     {
       "type": "normal",
       "name": "+(85—99) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -766,7 +766,7 @@
     {
       "type": "normal",
       "name": "+(100—119) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -779,7 +779,7 @@
     {
       "type": "normal",
       "name": "+(120—149) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -792,7 +792,7 @@
     {
       "type": "normal",
       "name": "+(150—174) 生命上限",
-      "id": "normal-IncreasedLife-resource-life",
+      "id": "normal-IncreasedLife-resource-life-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -805,7 +805,7 @@
     {
       "type": "normal",
       "name": "+(10—14) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -818,7 +818,7 @@
     {
       "type": "normal",
       "name": "+(15—24) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -831,7 +831,7 @@
     {
       "type": "normal",
       "name": "+(25—34) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -844,7 +844,7 @@
     {
       "type": "normal",
       "name": "+(35—54) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -857,7 +857,7 @@
     {
       "type": "normal",
       "name": "+(55—64) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -870,7 +870,7 @@
     {
       "type": "normal",
       "name": "+(65—79) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -883,7 +883,7 @@
     {
       "type": "normal",
       "name": "+(80—89) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -896,7 +896,7 @@
     {
       "type": "normal",
       "name": "+(90—104) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -909,7 +909,7 @@
     {
       "type": "normal",
       "name": "+(105—124) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -922,7 +922,7 @@
     {
       "type": "normal",
       "name": "+(125—149) 魔力上限",
-      "id": "normal-IncreasedMana-resource-mana",
+      "id": "normal-IncreasedMana-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -935,7 +935,7 @@
     {
       "type": "normal",
       "name": "+(16—27) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -948,7 +948,7 @@
     {
       "type": "normal",
       "name": "+(28—56) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -961,7 +961,7 @@
     {
       "type": "normal",
       "name": "+(57—77) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -974,7 +974,7 @@
     {
       "type": "normal",
       "name": "+(78—98) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -987,7 +987,7 @@
     {
       "type": "normal",
       "name": "+(99—127) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1000,7 +1000,7 @@
     {
       "type": "normal",
       "name": "+(128—159) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1013,7 +1013,7 @@
     {
       "type": "normal",
       "name": "+(160—190) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1026,7 +1026,7 @@
     {
       "type": "normal",
       "name": "+(191—221) 护甲",
-      "id": "normal-BaseLocalDefences-defences-armour",
+      "id": "normal-BaseLocalDefences-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1039,7 +1039,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (15—26)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1052,7 +1052,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (27—42)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1065,7 +1065,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (43—55)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1078,7 +1078,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (56—67)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1091,7 +1091,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (68—79)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1104,7 +1104,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (80—91)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1117,7 +1117,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (92—100)%",
-      "id": "normal-DefencesPercent-defences-armour",
+      "id": "normal-DefencesPercent-defences-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1130,7 +1130,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (6—13)%+(7—10) 生命上限",
-      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour",
+      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1145,7 +1145,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (14—20)%+(11—19) 生命上限",
-      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour",
+      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1160,7 +1160,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (21—26)%+(20—25) 生命上限",
-      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour",
+      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1175,7 +1175,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (27—32)%+(26—32) 生命上限",
-      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour",
+      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1190,7 +1190,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (33—38)%+(33—41) 生命上限",
-      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour",
+      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1205,7 +1205,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (39—42)%+(42—49) 生命上限",
-      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour",
+      "id": "normal-BaseLocalDefencesAndLife-defences-resource-life-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1220,7 +1220,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (6—13)%+(6—8) 魔力上限",
-      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour",
+      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1235,7 +1235,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (14—20)%+(9—16) 魔力上限",
-      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour",
+      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1250,7 +1250,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (21—26)%+(17—20) 魔力上限",
-      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour",
+      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1265,7 +1265,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (27—32)%+(21—26) 魔力上限",
-      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour",
+      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1280,7 +1280,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (33—38)%+(27—32) 魔力上限",
-      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour",
+      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1295,7 +1295,7 @@
     {
       "type": "normal",
       "name": "护甲提高 (39—42)%+(33—39) 魔力上限",
-      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour",
+      "id": "normal-BaseLocalDefencesAndMana-defences-resource-mana-armour-1",
       "isPrefix": true,
       "tags": [
         "defences",
@@ -1310,7 +1310,7 @@
     {
       "type": "normal",
       "name": "属性需求降低 15%",
-      "id": "normal-LocalAttributeRequirements-",
+      "id": "normal-LocalAttributeRequirements--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 800,
@@ -1320,7 +1320,7 @@
     {
       "type": "normal",
       "name": "属性需求降低 20%",
-      "id": "normal-LocalAttributeRequirements-",
+      "id": "normal-LocalAttributeRequirements--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 800,
@@ -1330,7 +1330,7 @@
     {
       "type": "normal",
       "name": "属性需求降低 25%",
-      "id": "normal-LocalAttributeRequirements-",
+      "id": "normal-LocalAttributeRequirements--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 800,
@@ -1340,7 +1340,7 @@
     {
       "type": "normal",
       "name": "属性需求降低 30%",
-      "id": "normal-LocalAttributeRequirements-",
+      "id": "normal-LocalAttributeRequirements--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 800,
@@ -1350,7 +1350,7 @@
     {
       "type": "normal",
       "name": "属性需求降低 35%",
-      "id": "normal-LocalAttributeRequirements-",
+      "id": "normal-LocalAttributeRequirements--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 800,
@@ -1360,7 +1360,7 @@
     {
       "type": "normal",
       "name": "所有召唤生物技能等级 +1",
-      "id": "normal-IncreaseSocketedGemLevel-minion-gem",
+      "id": "normal-IncreaseSocketedGemLevel-minion-gem-2",
       "isPrefix": false,
       "tags": [
         "minion",
@@ -1373,7 +1373,7 @@
     {
       "type": "normal",
       "name": "所有召唤生物技能等级 +2",
-      "id": "normal-IncreaseSocketedGemLevel-minion-gem",
+      "id": "normal-IncreaseSocketedGemLevel-minion-gem-2",
       "isPrefix": false,
       "tags": [
         "minion",
@@ -1386,7 +1386,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (1—2)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1400,7 +1400,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (2.1—3)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1414,7 +1414,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (3.1—4)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1428,7 +1428,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (4.1—6)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1442,7 +1442,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (6.1—9)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1456,7 +1456,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (9.1—13)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1470,7 +1470,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (13.1—18)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1484,7 +1484,7 @@
     {
       "type": "normal",
       "name": "生命每秒再生 (18.1—23)",
-      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life-2",
       "isPrefix": false,
       "tags": [
         "flat_life_regen",
@@ -1498,7 +1498,7 @@
     {
       "type": "normal",
       "name": "+(11—32) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1510,7 +1510,7 @@
     {
       "type": "normal",
       "name": "+(33—60) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1522,7 +1522,7 @@
     {
       "type": "normal",
       "name": "+(61—84) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1534,7 +1534,7 @@
     {
       "type": "normal",
       "name": "+(85—123) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1546,7 +1546,7 @@
     {
       "type": "normal",
       "name": "+(124—167) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1558,7 +1558,7 @@
     {
       "type": "normal",
       "name": "+(168—236) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1570,7 +1570,7 @@
     {
       "type": "normal",
       "name": "+(237—346) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1582,7 +1582,7 @@
     {
       "type": "normal",
       "name": "+(347—450) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1594,7 +1594,7 @@
     {
       "type": "normal",
       "name": "+(451—550) 命中值",
-      "id": "normal-IncreasedAccuracy-attack",
+      "id": "normal-IncreasedAccuracy-attack-1",
       "isPrefix": true,
       "tags": [
         "attack"
@@ -1606,7 +1606,7 @@
     {
       "type": "normal",
       "name": "暴击率提高 (10—14)%",
-      "id": "normal-CriticalStrikeChanceIncrease-critical",
+      "id": "normal-CriticalStrikeChanceIncrease-critical-2",
       "isPrefix": false,
       "tags": [
         "critical"
@@ -1618,7 +1618,7 @@
     {
       "type": "normal",
       "name": "暴击率提高 (15—19)%",
-      "id": "normal-CriticalStrikeChanceIncrease-critical",
+      "id": "normal-CriticalStrikeChanceIncrease-critical-2",
       "isPrefix": false,
       "tags": [
         "critical"
@@ -1630,7 +1630,7 @@
     {
       "type": "normal",
       "name": "暴击率提高 (20—24)%",
-      "id": "normal-CriticalStrikeChanceIncrease-critical",
+      "id": "normal-CriticalStrikeChanceIncrease-critical-2",
       "isPrefix": false,
       "tags": [
         "critical"
@@ -1642,7 +1642,7 @@
     {
       "type": "normal",
       "name": "暴击率提高 (25—29)%",
-      "id": "normal-CriticalStrikeChanceIncrease-critical",
+      "id": "normal-CriticalStrikeChanceIncrease-critical-2",
       "isPrefix": false,
       "tags": [
         "critical"
@@ -1654,7 +1654,7 @@
     {
       "type": "normal",
       "name": "暴击率提高 (30—34)%",
-      "id": "normal-CriticalStrikeChanceIncrease-critical",
+      "id": "normal-CriticalStrikeChanceIncrease-critical-2",
       "isPrefix": false,
       "tags": [
         "critical"
@@ -1666,7 +1666,7 @@
     {
       "type": "normal",
       "name": "物品稀有度提高 (6—10)%",
-      "id": "normal-ItemFoundRarityIncrease-drop",
+      "id": "normal-ItemFoundRarityIncrease-drop-2",
       "isPrefix": false,
       "tags": [
         "drop"
@@ -1678,7 +1678,7 @@
     {
       "type": "normal",
       "name": "物品稀有度提高 (11—14)%",
-      "id": "normal-ItemFoundRarityIncrease-drop",
+      "id": "normal-ItemFoundRarityIncrease-drop-2",
       "isPrefix": false,
       "tags": [
         "drop"
@@ -1690,7 +1690,7 @@
     {
       "type": "normal",
       "name": "物品稀有度提高 (15—18)%",
-      "id": "normal-ItemFoundRarityIncrease-drop",
+      "id": "normal-ItemFoundRarityIncrease-drop-2",
       "isPrefix": false,
       "tags": [
         "drop"
@@ -1702,7 +1702,7 @@
     {
       "type": "normal",
       "name": "物品稀有度提高 (8—11)%",
-      "id": "normal-ItemFoundRarityIncreasePrefix-drop",
+      "id": "normal-ItemFoundRarityIncreasePrefix-drop-1",
       "isPrefix": true,
       "tags": [
         "drop"
@@ -1714,7 +1714,7 @@
     {
       "type": "normal",
       "name": "物品稀有度提高 (12—15)%",
-      "id": "normal-ItemFoundRarityIncreasePrefix-drop",
+      "id": "normal-ItemFoundRarityIncreasePrefix-drop-1",
       "isPrefix": true,
       "tags": [
         "drop"
@@ -1726,7 +1726,7 @@
     {
       "type": "normal",
       "name": "物品稀有度提高 (16—19)%",
-      "id": "normal-ItemFoundRarityIncreasePrefix-drop",
+      "id": "normal-ItemFoundRarityIncreasePrefix-drop-1",
       "isPrefix": true,
       "tags": [
         "drop"
@@ -1738,7 +1738,7 @@
     {
       "type": "normal",
       "name": "+(10—20) 命中值照亮范围提高 5%",
-      "id": "normal-LightRadiusAndAccuracy-attack",
+      "id": "normal-LightRadiusAndAccuracy-attack-2",
       "isPrefix": false,
       "tags": [
         "attack"
@@ -1750,7 +1750,7 @@
     {
       "type": "normal",
       "name": "+(21—40) 命中值照亮范围提高 10%",
-      "id": "normal-LightRadiusAndAccuracy-attack",
+      "id": "normal-LightRadiusAndAccuracy-attack-2",
       "isPrefix": false,
       "tags": [
         "attack"
@@ -1762,7 +1762,7 @@
     {
       "type": "normal",
       "name": "+(41—60) 命中值照亮范围提高 15%",
-      "id": "normal-LightRadiusAndAccuracy-attack",
+      "id": "normal-LightRadiusAndAccuracy-attack-2",
       "isPrefix": false,
       "tags": [
         "attack"
@@ -1774,7 +1774,7 @@
     {
       "type": "normal",
       "name": "+(14—19)% 的护甲同样作用于元素伤害",
-      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental-2",
       "isPrefix": false,
       "tags": [
         "defences",
@@ -1788,7 +1788,7 @@
     {
       "type": "normal",
       "name": "+(20—25)% 的护甲同样作用于元素伤害",
-      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental-2",
       "isPrefix": false,
       "tags": [
         "defences",
@@ -1802,7 +1802,7 @@
     {
       "type": "normal",
       "name": "+(26—31)% 的护甲同样作用于元素伤害",
-      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental-2",
       "isPrefix": false,
       "tags": [
         "defences",
@@ -1816,7 +1816,7 @@
     {
       "type": "normal",
       "name": "+(32—37)% 的护甲同样作用于元素伤害",
-      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental-2",
       "isPrefix": false,
       "tags": [
         "defences",
@@ -1830,7 +1830,7 @@
     {
       "type": "normal",
       "name": "+(38—43)% 的护甲同样作用于元素伤害",
-      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental-2",
       "isPrefix": false,
       "tags": [
         "defences",
@@ -1846,7 +1846,7 @@
     {
       "type": "desecrated",
       "name": "将所受伤害的(10—20)%吸纳为生命",
-      "id": "desecrated-DamageTakenGainedAsLife-resource-unveiled_mod-amanamu_mod-life",
+      "id": "desecrated-DamageTakenGainedAsLife-resource-unveiled_mod-amanamu_mod-life-2",
       "isPrefix": false,
       "tags": [
         "resource",
@@ -1861,7 +1861,7 @@
     {
       "type": "desecrated",
       "name": "+(9—15) 力量和智慧",
-      "id": "desecrated-Strength-unveiled_mod-amanamu_mod-attribute",
+      "id": "desecrated-Strength-unveiled_mod-amanamu_mod-attribute-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -1875,7 +1875,7 @@
     {
       "type": "desecrated",
       "name": "在场范围提高 (25—35)%",
-      "id": "desecrated-PresenceRadius-unveiled_mod-amanamu_mod-aura",
+      "id": "desecrated-PresenceRadius-unveiled_mod-amanamu_mod-aura-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -1889,7 +1889,7 @@
     {
       "type": "desecrated",
       "name": "荣耀产生速度提高 (10—20)%",
-      "id": "desecrated-GloryGeneration-unveiled_mod-amanamu_mod",
+      "id": "desecrated-GloryGeneration-unveiled_mod-amanamu_mod-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -1902,7 +1902,7 @@
     {
       "type": "desecrated",
       "name": "技能的精魂保留效能提高 (4—8)%",
-      "id": "desecrated-SpiritReservationEfficiency-unveiled_mod-amanamu_mod",
+      "id": "desecrated-SpiritReservationEfficiency-unveiled_mod-amanamu_mod-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -1915,7 +1915,7 @@
     {
       "type": "desecrated",
       "name": "+(13—17)% 火焰与混沌抗性",
-      "id": "desecrated-FireAndChaosDamageResistance-chaos_resistance-elemental_resistance-fire_resistance-unveiled_mod-amanamu_mod-elemental-fire-chaos-resistance",
+      "id": "desecrated-FireAndChaosDamageResistance-chaos_resistance-elemental_resistance-fire_resistance-unveiled_mod-amanamu_mod-elemental-fire-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -1935,7 +1935,7 @@
     {
       "type": "desecrated",
       "name": "+(23—31)% 的护甲同样作用于混沌伤害",
-      "id": "desecrated-ArmourAppliesToChaosDamage-unveiled_mod-kurgal_mod",
+      "id": "desecrated-ArmourAppliesToChaosDamage-unveiled_mod-kurgal_mod-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -1948,7 +1948,7 @@
     {
       "type": "desecrated",
       "name": "魔力消耗效能提高 (6—10)%",
-      "id": "desecrated-ManaCostEfficiency-resource-unveiled_mod-kurgal_mod-mana",
+      "id": "desecrated-ManaCostEfficiency-resource-unveiled_mod-kurgal_mod-mana-2",
       "isPrefix": false,
       "tags": [
         "resource",
@@ -1963,7 +1963,7 @@
     {
       "type": "desecrated",
       "name": "将所受元素伤害的 (10—20)% 吸纳为能量护盾",
-      "id": "desecrated-ElementalDamageTakenRecoupedAsEnergyShield-unveiled_mod-kurgal_mod",
+      "id": "desecrated-ElementalDamageTakenRecoupedAsEnergyShield-unveiled_mod-kurgal_mod-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -1976,7 +1976,7 @@
     {
       "type": "desecrated",
       "name": "+(13—17)% 冰霜与混沌抗性",
-      "id": "desecrated-ColdAndChaosDamageResistance-chaos_resistance-cold_resistance-elemental_resistance-unveiled_mod-kurgal_mod-elemental-cold-chaos-resistance",
+      "id": "desecrated-ColdAndChaosDamageResistance-chaos_resistance-cold_resistance-elemental_resistance-unveiled_mod-kurgal_mod-elemental-cold-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -1996,7 +1996,7 @@
     {
       "type": "desecrated",
       "name": "+(9—15) 敏捷和智慧",
-      "id": "desecrated-Dexterity-unveiled_mod-kurgal_mod-attribute",
+      "id": "desecrated-Dexterity-unveiled_mod-kurgal_mod-attribute-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2010,7 +2010,7 @@
     {
       "type": "desecrated",
       "name": "+(9—15) 力量和敏捷",
-      "id": "desecrated-Strength-unveiled_mod-ulaman_mod-attribute",
+      "id": "desecrated-Strength-unveiled_mod-ulaman_mod-attribute-2",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2024,7 +2024,7 @@
     {
       "type": "desecrated",
       "name": "生命消耗效能提高 (8—12)%",
-      "id": "desecrated-LifeCostEfficiency-resource-unveiled_mod-ulaman_mod-life",
+      "id": "desecrated-LifeCostEfficiency-resource-unveiled_mod-ulaman_mod-life-2",
       "isPrefix": false,
       "tags": [
         "resource",
@@ -2039,7 +2039,7 @@
     {
       "type": "desecrated",
       "name": "+(13—17)% 闪电与混沌抗性",
-      "id": "desecrated-LightningAndChaosDamageResistance-chaos_resistance-elemental_resistance-lightning_resistance-unveiled_mod-ulaman_mod-elemental-lightning-chaos-resistance",
+      "id": "desecrated-LightningAndChaosDamageResistance-chaos_resistance-elemental_resistance-lightning_resistance-unveiled_mod-ulaman_mod-elemental-lightning-chaos-resistance-2",
       "isPrefix": false,
       "tags": [
         "chaos_resistance",
@@ -2890,7 +2890,7 @@
     {
       "type": "alloy",
       "name": "魔力消耗效能提高 (18—29)%",
-      "id": "essence-ManaCostEfficiency-resource-mana-1",
+      "id": "alloy-ManaCostEfficiency-resource-mana-1",
       "isPrefix": true,
       "tags": [
         "resource",
@@ -2905,7 +2905,7 @@
     {
       "type": "alloy",
       "name": "执政官增益状态持续时间提高 (35—42)%",
-      "id": "essence-ArchonDuration--2",
+      "id": "alloy-ArchonDuration--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 0,
@@ -2917,7 +2917,7 @@
     {
       "type": "alloy",
       "name": "法术技能的效果区域提高 (10—15)%",
-      "id": "essence-SpellAreaOfEffect-caster-2",
+      "id": "alloy-SpellAreaOfEffect-caster-2",
       "isPrefix": false,
       "tags": [
         "caster"
@@ -2931,7 +2931,7 @@
     {
       "type": "alloy",
       "name": "符文结界提高 (24—30)%",
-      "id": "essence-LocalRunicWardPercent--1",
+      "id": "alloy-LocalRunicWardPercent--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 0,
@@ -2950,7 +2950,7 @@
     {
       "type": "berserking",
       "name": "+(4—7) 怒火上限",
-      "id": "misc-MaximumRage--1",
+      "id": "berserking-MaximumRage--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -2960,7 +2960,7 @@
     {
       "type": "berserking",
       "name": "+(8—12) 怒火上限",
-      "id": "misc-MaximumRage--1",
+      "id": "berserking-MaximumRage--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -2970,7 +2970,7 @@
     {
       "type": "berserking",
       "name": "战吼的伤害提高 (20—34)%",
-      "id": "misc-WarcryDamage-damage-1",
+      "id": "berserking-WarcryDamage-damage-1",
       "isPrefix": true,
       "tags": [
         "damage"
@@ -2982,7 +2982,7 @@
     {
       "type": "berserking",
       "name": "战吼的伤害提高 (35—49)%",
-      "id": "misc-WarcryDamage-damage-1",
+      "id": "berserking-WarcryDamage-damage-1",
       "isPrefix": true,
       "tags": [
         "damage"
@@ -2994,7 +2994,7 @@
     {
       "type": "berserking",
       "name": "战吼的伤害提高 (50—75)%",
-      "id": "misc-WarcryDamage-damage-1",
+      "id": "berserking-WarcryDamage-damage-1",
       "isPrefix": true,
       "tags": [
         "damage"
@@ -3006,7 +3006,7 @@
     {
       "type": "berserking",
       "name": "战吼计入的总威力值提高 (20—34)%",
-      "id": "misc-WarcryPower--1",
+      "id": "berserking-WarcryPower--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -3016,7 +3016,7 @@
     {
       "type": "berserking",
       "name": "战吼计入的总威力值提高 (35—55)%",
-      "id": "misc-WarcryPower--1",
+      "id": "berserking-WarcryPower--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -3026,7 +3026,7 @@
     {
       "type": "berserking",
       "name": "护甲完全破损效果提高 (15—24)%",
-      "id": "misc-ArmourBreakEffect-physical-1",
+      "id": "berserking-ArmourBreakEffect-physical-1",
       "isPrefix": true,
       "tags": [
         "physical"
@@ -3038,7 +3038,7 @@
     {
       "type": "berserking",
       "name": "护甲完全破损效果提高 (25—39)%",
-      "id": "misc-ArmourBreakEffect-physical-1",
+      "id": "berserking-ArmourBreakEffect-physical-1",
       "isPrefix": true,
       "tags": [
         "physical"
@@ -3050,7 +3050,7 @@
     {
       "type": "berserking",
       "name": "护甲完全破损效果提高 (40—60)%",
-      "id": "misc-ArmourBreakEffect-physical-1",
+      "id": "berserking-ArmourBreakEffect-physical-1",
       "isPrefix": true,
       "tags": [
         "physical"
@@ -3062,7 +3062,7 @@
     {
       "type": "berserking",
       "name": "荣耀产生速度提高 (20—49)%",
-      "id": "misc-GloryGeneration--1",
+      "id": "berserking-GloryGeneration--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -3072,7 +3072,7 @@
     {
       "type": "berserking",
       "name": "荣耀产生速度提高 (50—85)%",
-      "id": "misc-GloryGeneration--1",
+      "id": "berserking-GloryGeneration--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -3082,7 +3082,7 @@
     {
       "type": "berserking",
       "name": "怒火消耗效能提高 (20—34)%",
-      "id": "misc-RageCost--1",
+      "id": "berserking-RageCost--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -3092,7 +3092,7 @@
     {
       "type": "berserking",
       "name": "怒火消耗效能提高 (35—60)%",
-      "id": "misc-RageCost--1",
+      "id": "berserking-RageCost--1",
       "isPrefix": true,
       "tags": [],
       "dropChance": 1,
@@ -3102,7 +3102,7 @@
     {
       "type": "berserking",
       "name": "固有的怒火损失延迟 1 秒开始",
-      "id": "misc-RageLossDelay--2",
+      "id": "berserking-RageLossDelay--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3112,7 +3112,7 @@
     {
       "type": "berserking",
       "name": "固有的怒火损失延迟 (3—5) 秒开始",
-      "id": "misc-RageLossDelay--2",
+      "id": "berserking-RageLossDelay--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3122,7 +3122,7 @@
     {
       "type": "berserking",
       "name": "被敌人击中时获得 (4—5) 点怒火",
-      "id": "misc-GainRage--2",
+      "id": "berserking-GainRage--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3132,7 +3132,7 @@
     {
       "type": "berserking",
       "name": "被敌人击中时获得 (6—10) 点怒火",
-      "id": "misc-GainRage--2",
+      "id": "berserking-GainRage--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3142,7 +3142,7 @@
     {
       "type": "berserking",
       "name": "战吼速度提高 (23—36)%",
-      "id": "misc-WarcrySpeed-speed-2",
+      "id": "berserking-WarcrySpeed-speed-2",
       "isPrefix": false,
       "tags": [
         "speed"
@@ -3154,7 +3154,7 @@
     {
       "type": "berserking",
       "name": "战吼速度提高 (37—50)%",
-      "id": "misc-WarcrySpeed-speed-2",
+      "id": "berserking-WarcrySpeed-speed-2",
       "isPrefix": false,
       "tags": [
         "speed"
@@ -3166,7 +3166,7 @@
     {
       "type": "berserking",
       "name": "战吼冷却回复速度提高 (23—36)%",
-      "id": "misc-WarcryCooldownSpeed--2",
+      "id": "berserking-WarcryCooldownSpeed--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3176,7 +3176,7 @@
     {
       "type": "berserking",
       "name": "战吼冷却回复速度提高 (37—50)%",
-      "id": "misc-WarcryCooldownSpeed--2",
+      "id": "berserking-WarcryCooldownSpeed--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3186,7 +3186,7 @@
     {
       "type": "berserking",
       "name": "战吼技能的效果范围提高 (15—29)%",
-      "id": "misc-AreaOfEffect--2",
+      "id": "berserking-AreaOfEffect--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3196,7 +3196,7 @@
     {
       "type": "berserking",
       "name": "战吼技能的效果范围提高 (30—50)%",
-      "id": "misc-AreaOfEffect--2",
+      "id": "berserking-AreaOfEffect--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3206,7 +3206,7 @@
     {
       "type": "berserking",
       "name": "你使用战吼时回复 (2—3)% 生命",
-      "id": "misc-WarcryLifeRecovery--2",
+      "id": "berserking-WarcryLifeRecovery--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3216,7 +3216,7 @@
     {
       "type": "berserking",
       "name": "你使用战吼时回复 (4—5)% 生命",
-      "id": "misc-WarcryLifeRecovery--2",
+      "id": "berserking-WarcryLifeRecovery--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3226,7 +3226,7 @@
     {
       "type": "berserking",
       "name": "护甲破损持续时间提高 (50—99)%",
-      "id": "misc-ArmourBreakDuration--2",
+      "id": "berserking-ArmourBreakDuration--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3236,7 +3236,7 @@
     {
       "type": "berserking",
       "name": "护甲破损持续时间提高 (100—150)%",
-      "id": "misc-ArmourBreakDuration--2",
+      "id": "berserking-ArmourBreakDuration--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3246,7 +3246,7 @@
     {
       "type": "berserking",
       "name": "击中时有 (20—39)% 的几率额外积累一次连击",
-      "id": "misc-AdditionalComboChance--2",
+      "id": "berserking-AdditionalComboChance--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,
@@ -3256,7 +3256,7 @@
     {
       "type": "berserking",
       "name": "击中时有 (40—60)% 的几率额外积累一次连击",
-      "id": "misc-AdditionalComboChance--2",
+      "id": "berserking-AdditionalComboChance--2",
       "isPrefix": false,
       "tags": [],
       "dropChance": 1,

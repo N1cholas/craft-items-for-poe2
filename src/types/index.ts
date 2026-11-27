@@ -96,6 +96,7 @@ export type Item = {
   level: number
   rarity: ItemRarity
   affixesMap: Map<string, AffixStatus>
+  additionalAffixEnable: Map<keyof DataFile, boolean>
   step: number
   unrevealed: {
     min: number
