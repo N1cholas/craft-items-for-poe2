@@ -43,8 +43,27 @@ export type RawAdditionalAffix = {
   spawn_no: string[]
   reqlvl: number
 }
+
+export type RawDataFile = {
+  normal: RawNormalAffix[]
+  desecrated: RawDesecratedAffix[]
+  essence: RawEssenceAffix[]
+  perfect_essence: RawEssenceAffix[]
+  destruction: RawAdditionalAffix[]
+}
+
+export type AffixType = keyof DataFile
+
+export type DataFile = {
+  normal: Affix[]
+  desecrated: Affix[]
+  essence: Affix[]
+  alloy: Affix[]
+  destruction: Affix[]
+}
+
 export type Affix = {
-  type: string
+  type: AffixType
   name: string
   currency: string
   isPrefix: boolean
@@ -54,21 +73,6 @@ export type Affix = {
   level: number
   isAlloy?: boolean
   removes?: boolean
-}
-export type DataFile = {
-  normal: Affix[]
-  desecrated: Affix[]
-  essence: Affix[]
-  alloy: Affix[]
-  destruction: Affix[]
-}
-
-export type RawDataFile = {
-  normal: RawNormalAffix[]
-  desecrated: RawDesecratedAffix[]
-  essence: RawEssenceAffix[]
-  perfect_essence: RawEssenceAffix[]
-  destruction: RawAdditionalAffix[]
 }
 
 export type ItemType = 'bow'

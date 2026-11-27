@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import jsonfile from 'jsonfile'
 import type {
   Affix,
+  AffixType,
   DataFile,
   RawAdditionalAffix,
   RawDataFile,
@@ -32,6 +33,7 @@ async function transformAllRawDataFiles() {
 
       const rawDataFile = (await jsonfile.readFile(inputPath)) as RawDataFile
 
+      // 这个池子有精华、深渊精华和合金
       const essenceAndAlloy = rawDataFile.essence
         .map(createCraftedAffix)
         .concat(rawDataFile.perfect_essence.map(createCraftedAffix))
@@ -41,7 +43,6 @@ async function transformAllRawDataFiles() {
         desecrated: rawDataFile.desecrated
           .map(createAffix)
           .concat(PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX),
-        // 这个池子有精华、深渊精华和合金
         essence: essenceAndAlloy.filter((a) => a.type === 'essence'),
         alloy: essenceAndAlloy.filter((a) => a.type === 'alloy'),
         destruction: rawDataFile.destruction.map((a) => createAdditionalAffix(a, 'destruction')),
@@ -63,7 +64,7 @@ function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix): Affix {
 
   const hasType = 'type' in rawAffix && rawAffix.type
 
-  const type = hasType ? rawAffix.type : 'normal'
+  const type: AffixType = hasType ? 'desecrated' : 'normal'
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -102,7 +103,7 @@ function createCraftedAffix(rawAffix: RawEssenceAffix): Affix {
   }
 }
 
-function createAdditionalAffix(rawAffix: RawAdditionalAffix, type: string): Affix {
+function createAdditionalAffix(rawAffix: RawAdditionalAffix, type: AffixType): Affix {
   const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name

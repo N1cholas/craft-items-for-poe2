@@ -1967,9 +1967,9 @@
   ],
   "desecrated": [
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "攻击技能的效果区域提高 (12—23)%",
-      "id": "Desecrated-IncreasedAttackAreaOfEffect-unveiled_mod-amanamu_mod-attack",
+      "id": "desecrated-IncreasedAttackAreaOfEffect-unveiled_mod-amanamu_mod-attack",
       "isPrefix": true,
       "tags": [
         "unveiled_mod",
@@ -1981,9 +1981,9 @@
       "currency": "阿曼娜姆的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "伙伴的伤害提高 (40—59)%当你的伙伴在场时，伤害提高 (40—59)%",
-      "id": "Desecrated-CompanionDamage-unveiled_mod-amanamu_mod",
+      "id": "desecrated-CompanionDamage-unveiled_mod-amanamu_mod",
       "isPrefix": true,
       "tags": [
         "unveiled_mod",
@@ -1994,9 +1994,9 @@
       "currency": "阿曼娜姆的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "该武器的攻击穿透 (15—25)% 的火焰抗性",
-      "id": "Desecrated-FireResistancePenetration-elemental_damage-unveiled_mod-amanamu_mod-damage-elemental-fire-attack",
+      "id": "desecrated-FireResistancePenetration-elemental_damage-unveiled_mod-amanamu_mod-damage-elemental-fire-attack",
       "isPrefix": true,
       "tags": [
         "elemental_damage",
@@ -2012,9 +2012,9 @@
       "currency": "阿曼娜姆的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "投射物击中地形时有 (25—35)% 的几率额外连锁一次",
-      "id": "Desecrated-ChainFromTerrain-unveiled_mod-kurgal_mod",
+      "id": "desecrated-ChainFromTerrain-unveiled_mod-kurgal_mod",
       "isPrefix": true,
       "tags": [
         "unveiled_mod",
@@ -2025,9 +2025,9 @@
       "currency": "古加尔的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "该武器的攻击穿透 (15—25)% 的冰霜抗性",
-      "id": "Desecrated-ColdResistancePenetration-elemental_damage-unveiled_mod-kurgal_mod-damage-elemental-cold-attack",
+      "id": "desecrated-ColdResistancePenetration-elemental_damage-unveiled_mod-kurgal_mod-damage-elemental-cold-attack",
       "isPrefix": true,
       "tags": [
         "elemental_damage",
@@ -2043,9 +2043,9 @@
       "currency": "古加尔的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "装备箭袋获得的加成提高 (30—40)%",
-      "id": "Desecrated-EquipmentModifierEffect-unveiled_mod-kurgal_mod",
+      "id": "desecrated-EquipmentModifierEffect-unveiled_mod-kurgal_mod",
       "isPrefix": true,
       "tags": [
         "unveiled_mod",
@@ -2056,9 +2056,9 @@
       "currency": "古加尔的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "技能的精魂保留效能提高 (5—10)%",
-      "id": "Desecrated-SpiritReservationEfficiency-unveiled_mod-amanamu_mod",
+      "id": "desecrated-SpiritReservationEfficiency-unveiled_mod-amanamu_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2069,9 +2069,9 @@
       "currency": "阿曼娜姆之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "攻击速度提高 (12—18)%伙伴的攻击速度提高 (12—18)%",
-      "id": "Desecrated-CompanionAttackSpeed-unveiled_mod-amanamu_mod",
+      "id": "desecrated-CompanionAttackSpeed-unveiled_mod-amanamu_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2082,9 +2082,9 @@
       "currency": "阿曼娜姆之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "(40—60)% 的几率穿透一个敌人",
-      "id": "Desecrated-ChanceToPierce-unveiled_mod-amanamu_mod",
+      "id": "desecrated-ChanceToPierce-unveiled_mod-amanamu_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2095,9 +2095,9 @@
       "currency": "阿曼娜姆之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "投射物对 6 米外的敌人的暴击几率提高 (25—34)%",
-      "id": "Desecrated-CriticalStrikeChanceIncrease-unveiled_mod-kurgal_mod",
+      "id": "desecrated-CriticalStrikeChanceIncrease-unveiled_mod-kurgal_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2108,9 +2108,9 @@
       "currency": "古加尔之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "不可移动积蓄提高 (25—34)%",
-      "id": "Desecrated-Immobilise-unveiled_mod-kurgal_mod",
+      "id": "desecrated-Immobilise-unveiled_mod-kurgal_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2121,9 +2121,9 @@
       "currency": "古加尔之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "攻击的消耗效能提高 (8—15)%",
-      "id": "Desecrated-ManaCostEfficiency-unveiled_mod-kurgal_mod-attack",
+      "id": "desecrated-ManaCostEfficiency-unveiled_mod-kurgal_mod-attack",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2135,9 +2135,9 @@
       "currency": "古加尔之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "攻击速度提高 (8—13)%当你的伙伴在你在场范围内时，攻击速度提高 (8—13)%",
-      "id": "Desecrated-CompanionDamage-unveiled_mod-ulaman_mod",
+      "id": "desecrated-CompanionDamage-unveiled_mod-ulaman_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2148,9 +2148,9 @@
       "currency": "乌拉曼之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "移动时，投射物攻击有 (10—18)% 的几率额外发射两个投射物",
-      "id": "Desecrated-AdditionalProjectiles-unveiled_mod-ulaman_mod",
+      "id": "desecrated-AdditionalProjectiles-unveiled_mod-ulaman_mod",
       "isPrefix": false,
       "tags": [
         "unveiled_mod",
@@ -2161,9 +2161,9 @@
       "currency": "乌拉曼之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "技能的魔力消耗的 (15—20)% 转化为生命消耗",
-      "id": "Desecrated-LifeCost-resource-unveiled_mod-ulaman_mod-life",
+      "id": "desecrated-LifeCost-resource-unveiled_mod-ulaman_mod-life",
       "isPrefix": false,
       "tags": [
         "resource",
@@ -2176,9 +2176,9 @@
       "currency": "乌拉曼之"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "该武器的攻击穿透 (15—25)% 的闪电抗性",
-      "id": "Desecrated-LightningResistancePenetration-elemental_damage-unveiled_mod-ulaman_mod-damage-elemental-lightning-attack",
+      "id": "desecrated-LightningResistancePenetration-elemental_damage-unveiled_mod-ulaman_mod-damage-elemental-lightning-attack",
       "isPrefix": true,
       "tags": [
         "elemental_damage",
@@ -2194,9 +2194,9 @@
       "currency": "乌拉曼的"
     },
     {
-      "type": "Desecrated",
+      "type": "desecrated",
       "name": "投射物对 6 米外的敌人造成的击中伤害提高 (60—79)%",
-      "id": "Desecrated-ProjectileDamage-unveiled_mod-ulaman_mod",
+      "id": "desecrated-ProjectileDamage-unveiled_mod-ulaman_mod",
       "isPrefix": true,
       "tags": [
         "unveiled_mod",
