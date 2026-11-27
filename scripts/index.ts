@@ -7,9 +7,11 @@ import type {
   AffixType,
   DataFile,
   RawAdditionalAffix,
+  RawBreachAffix,
   RawDataFile,
   RawDesecratedAffix,
   RawEssenceAffix,
+  RawLiquidAffix,
   RawNormalAffix,
 } from '../src/types'
 import { PLACEHOLDER_PREFIX_AFFIX, PLACEHOLDER_SUFFIX_AFFIX } from '../src/data/placeholder'
@@ -51,6 +53,12 @@ async function transformAllRawDataFiles() {
         chronomancy: rawDataFile.chronomancy.map((a) => createAdditionalAffix(a, 'chronomancy')),
         soul: rawDataFile.soul.map((a) => createAdditionalAffix(a, 'soul')),
         berserking: rawDataFile.berserking.map((a) => createAdditionalAffix(a, 'berserking')),
+        breach_otherworldly: rawDataFile.breach_otherworldly.map((a) =>
+          createBreachAffix(a, 'breach_otherworldly'),
+        ),
+        breach_minion: rawDataFile.breach_minion.map((a) => createBreachAffix(a, 'breach_minion')),
+        breach_caster: rawDataFile.breach_caster.map((a) => createBreachAffix(a, 'breach_caster')),
+        liquid: rawDataFile.liquid.map((a) => createLiquidAffix(a, 'liquid')),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })
@@ -124,6 +132,44 @@ function createAdditionalAffix(rawAffix: RawAdditionalAffix, type: AffixType): A
     isPrefix: rawAffix.ModGenerationTypeID === '1',
     tags,
     dropChance: Number(rawAffix.DropChance),
+    level: Number(rawAffix.reqlvl),
+    currency: stripHtmlTags(rawAffix.Name),
+  }
+}
+
+function createBreachAffix(rawAffix: RawBreachAffix, type: AffixType): Affix {
+  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+
+  const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
+
+  const id = `${type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
+
+  return {
+    type,
+    name: stripHtmlTags(rawAffix.str),
+    id,
+    isPrefix: rawAffix.ModGenerationTypeID === '1',
+    tags,
+    dropChance: Number(rawAffix.DropChance),
+    level: Number(rawAffix.Level),
+    currency: stripHtmlTags(rawAffix.Name),
+  }
+}
+
+function createLiquidAffix(rawAffix: RawLiquidAffix, type: AffixType): Affix {
+  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+
+  const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
+
+  const id = `${type}-${family}-${tags.join('-')}-${rawAffix.ModGenerationTypeID}`
+
+  return {
+    type,
+    name: stripHtmlTags(rawAffix.str),
+    id,
+    isPrefix: rawAffix.ModGenerationTypeID === '1',
+    tags,
+    dropChance: 0, // 液化情感没有dropChance
     level: Number(rawAffix.reqlvl),
     currency: stripHtmlTags(rawAffix.Name),
   }

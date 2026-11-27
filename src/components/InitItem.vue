@@ -4,11 +4,11 @@
       <EqualLayout>
         <template #left>
           <t-typography-title level="h5">
-            物品类型：{{ ITEM_TYPE_MAP[itemStore.item.type] }}
+            物品类型：{{ ITEM_TYPE_OPTIONS[itemStore.item.type].label }}
           </t-typography-title>
           <t-select v-if="step === 0" v-model="itemStore.item.type" :disabled="disabled">
             <t-option
-              v-for="option in itemStore.ITEM_TYPE_OPTIONS"
+              v-for="option in ITEM_TYPE_OPTIONS"
               :key="option.value"
               :value="option.value"
               :label="option.label"
@@ -17,7 +17,7 @@
         </template>
         <template #right>
           <t-typography-title level="h5">
-            物品品级：{{ ITEM_RARITY_MAP[itemStore.item.rarity] }}
+            物品品级：{{ ITEM_RARITY_OPTIONS[itemStore.item.rarity].label }}
           </t-typography-title>
           <t-radio-group
             v-if="step === 0"
@@ -26,7 +26,7 @@
             v-model="itemStore.item.rarity"
           >
             <t-radio-button
-              v-for="option in itemStore.ITEM_RARITY_OPTIONS"
+              v-for="option in ITEM_RARITY_OPTIONS"
               :key="option.value"
               :value="option.value"
             >
@@ -76,12 +76,13 @@
 </template>
 
 <script setup lang="ts">
-import { ITEM_RARITY_MAP, ITEM_TYPE_MAP, useItemStore } from '@/stores/item.ts'
+import { useItemStore } from '@/stores/item.ts'
 import EqualLayout from '@/components/EqualLayout.vue'
 import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
 import CraftItem from '@/components/CraftItem.vue'
+import { ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
 
 interface Props {
   step: number

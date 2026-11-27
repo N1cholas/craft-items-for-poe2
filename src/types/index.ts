@@ -47,17 +47,53 @@ export type RawAdditionalAffix = {
   reqlvl: number
 }
 
+export type RawBreachAffix = {
+  ModFamilyList: string[]
+  Level: string
+  Name: string
+  ModGenerationTypeID: string
+  DropChance: number
+  str: string
+  fossil_no: string[]
+  adds_no: string[]
+  spawn_no: string[]
+  mod_no: string[]
+  mod_fossil_item: string[]
+  hover: string
+}
+
+export type RawLiquidAffix = {
+  Code: string
+  Level: string
+  ModGenerationTypeID: string
+  ModFamilyList: string[]
+  str: string
+  fossil_no: string[]
+  adds_no: string[]
+  spawn_no: string[]
+  mod_no: string[]
+  reqlvl: number
+  Name: string
+}
+
 export type RawDataFile = {
   normal: RawNormalAffix[]
   desecrated: RawDesecratedAffix[]
   essence: RawEssenceAffix[]
   perfect_essence: RawEssenceAffix[]
+  // 插槽词缀
   destruction: RawAdditionalAffix[]
   marksman: RawAdditionalAffix[]
   decay: RawAdditionalAffix[]
   chronomancy: RawAdditionalAffix[]
   soul: RawAdditionalAffix[]
   berserking: RawAdditionalAffix[]
+  // 裂隙树词缀
+  breach_otherworldly: RawBreachAffix[]
+  breach_minion: RawBreachAffix[]
+  breach_caster: RawBreachAffix[]
+  // 液化情感
+  liquid: RawLiquidAffix[]
 }
 
 export type AffixType = keyof DataFile
@@ -73,6 +109,10 @@ export type DataFile = {
   chronomancy: Affix[]
   soul: Affix[]
   berserking: Affix[]
+  breach_otherworldly: Affix[]
+  breach_minion: Affix[]
+  breach_caster: Affix[]
+  liquid: Affix[]
 }
 
 export type Affix = {
@@ -88,7 +128,8 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType = 'bow' | 'gloves' | 'boots' | 'armours' | 'helmets'
+export type ItemType =
+  'bow' | 'gloves' | 'boots' | 'armours' | 'helmets' | 'rings' | 'amulets' | 'ruby'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {
@@ -128,3 +169,20 @@ export type Socket = Record<
   | 'increaseCrafted',
   boolean
 >
+
+export const ITEM_TYPE_OPTIONS: Record<ItemType, { value: ItemType; label: string }> = {
+  bow: { value: 'bow', label: '弓' },
+  gloves: { value: 'gloves', label: '手套' },
+  boots: { value: 'boots', label: '鞋子' },
+  armours: { value: 'armours', label: '衣服' },
+  helmets: { value: 'helmets', label: '头盔' },
+  rings: { value: 'rings', label: '戒指' },
+  amulets: { value: 'amulets', label: '项链' },
+  ruby: { value: 'ruby', label: '红玉' },
+}
+
+export const ITEM_RARITY_OPTIONS: Record<ItemRarity, { value: ItemRarity; label: string }> = {
+  normal: { value: 'normal', label: '普通' },
+  magic: { value: 'magic', label: '魔法' },
+  rare: { value: 'rare', label: '稀有' },
+}

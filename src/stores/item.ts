@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import type { Affix, AffixStatus, DataFile, Item, ItemRarity, ItemType } from '@/types'
+import { type Affix, type AffixStatus, type DataFile, type Item, type ItemType } from '@/types'
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
   type,
@@ -31,30 +31,6 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
   },
 })
 
-export const ITEM_TYPE_MAP: Record<ItemType, string> = {
-  bow: '弓',
-  gloves: '手套',
-  boots: '鞋子',
-  armours: '衣服',
-  helmets: '头盔',
-}
-
-export const ITEM_RARITY_MAP: Record<ItemRarity, string> = {
-  normal: '普通',
-  magic: '魔法',
-  rare: '稀有',
-}
-
-const ITEM_TYPE_OPTIONS = Object.entries(ITEM_TYPE_MAP).map(([value, label]) => ({
-  value,
-  label,
-}))
-
-const ITEM_RARITY_OPTIONS = Object.entries(ITEM_RARITY_MAP).map(([value, label]) => ({
-  value,
-  label,
-}))
-
 // 只放数据逻辑，不放视图逻辑
 export const useItemStore = defineStore('item', () => {
   const dataStore = useDataStore()
@@ -70,56 +46,28 @@ export const useItemStore = defineStore('item', () => {
 
   // 物品词缀池
   const itemAffixesPools = computed(() => {
-    const pools =
-      dataStore.dataPool[item.value.type] ??
-      ({
-        normal: [],
-        desecrated: [],
-        essence: [],
-        alloy: [],
-        destruction: [],
-        marksman: [],
-        decay: [],
-        chronomancy: [],
-        soul: [],
-        berserking: [],
-      } as DataFile)
+    const pools = dataStore.dataPool.get(item.value.type) as DataFile
 
-    const normal = pools.normal.filter((a) => a.level <= item.value.level)
-    const desecrated = pools.desecrated.filter((a) => a.level <= item.value.level)
-    const essence = pools.essence.filter((a) => a.level <= item.value.level)
-    const alloy = pools.alloy.filter((a) => a.level <= item.value.level)
-    const destruction = pools.destruction.filter((a) => a.level <= item.value.level)
-    const marksman = pools.marksman.filter((a) => a.level <= item.value.level)
-    const decay = pools.decay.filter((a) => a.level <= item.value.level)
-    const chronomancy = pools.chronomancy.filter((a) => a.level <= item.value.level)
-    const soul = pools.soul.filter((a) => a.level <= item.value.level)
-    const berserking = pools.berserking.filter((a) => a.level <= item.value.level)
+    const byLevel = (pool: Affix[]) => pool.filter((a) => a.level <= item.value.level)
 
-    return {
-      normal,
-      desecrated,
-      essence,
-      alloy,
-      destruction,
-      marksman,
-      decay,
-      chronomancy,
-      soul,
-      berserking,
-      all: [
-        ...normal,
-        ...desecrated,
-        ...essence,
-        ...alloy,
-        ...destruction,
-        ...marksman,
-        ...decay,
-        ...chronomancy,
-        ...soul,
-        ...berserking,
-      ],
+    const filtered = {
+      normal: byLevel(pools.normal),
+      desecrated: byLevel(pools.desecrated),
+      essence: byLevel(pools.essence),
+      alloy: byLevel(pools.alloy),
+      destruction: byLevel(pools.destruction),
+      marksman: byLevel(pools.marksman),
+      decay: byLevel(pools.decay),
+      chronomancy: byLevel(pools.chronomancy),
+      soul: byLevel(pools.soul),
+      berserking: byLevel(pools.berserking),
+      breach_otherworldly: byLevel(pools.breach_otherworldly),
+      breach_minion: byLevel(pools.breach_minion),
+      breach_caster: byLevel(pools.breach_caster),
+      liquid: byLevel(pools.liquid),
     }
+
+    return { ...filtered, all: Object.values(filtered).flat() }
   })
 
   const itemAffixStatusCounts = computed(() => {
@@ -262,7 +210,7 @@ export const useItemStore = defineStore('item', () => {
   })
 
   const affixTierMap = computed(() => {
-    const pools = dataStore.dataPool[item.value.type]
+    const pools = dataStore.dataPool.get(item.value.type)
     const map = new Map<string, number>()
     if (!pools) return map
     const all = [
@@ -276,6 +224,10 @@ export const useItemStore = defineStore('item', () => {
       ...pools.chronomancy,
       ...pools.soul,
       ...pools.berserking,
+      ...pools.breach_otherworldly,
+      ...pools.breach_minion,
+      ...pools.breach_caster,
+      ...pools.liquid,
     ]
     const byId = new Map<string, Affix[]>()
     for (const a of all) {
@@ -293,8 +245,6 @@ export const useItemStore = defineStore('item', () => {
 
   return {
     item,
-    ITEM_TYPE_OPTIONS,
-    ITEM_RARITY_OPTIONS,
     itemAffixesPools,
     itemAffixStatusCounts,
     countsChecked,

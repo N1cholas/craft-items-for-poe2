@@ -3037,5 +3037,9 @@
   "decay": [],
   "chronomancy": [],
   "soul": [],
-  "berserking": []
+  "berserking": [],
+  "breach_otherworldly": [],
+  "breach_minion": [],
+  "breach_caster": [],
+  "liquid": []
 }

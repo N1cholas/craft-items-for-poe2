@@ -1,0 +1,2152 @@
+{
+  "baseitem": {
+    "ItemType": "Metadata/Items/Jewels/JewelStr",
+    "Code": "Ruby",
+    "ModDomainsID": "11",
+    "ItemVisualIdentityID": "11534",
+    "ItemClassesID": "42",
+    "cn": "Jewel",
+    "IconPath": "",
+    "link_name": "<a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/5772d17cbb176082dbad6a81eb891783baa82b9b98677ab0193a1794114a3cc8\" href=\"Ruby\">红玉</a><span data-tabname=\"红玉 Modifiers\"></span>",
+    "attr": [],
+    "tags": null
+  },
+  "ids": [134, 135],
+  "config": {
+    "normal": {
+      "icon": "",
+      "title": "基础"
+    },
+    "rotmother": {
+      "icon": "",
+      "title": "Rotmother's Ducat"
+    },
+    "breach_otherworldly": {
+      "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/daa1af8644da4bbd4e4eb9d3b6da16d0ea7d790ad64314395dc3e543a0193b21&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;变形锁骨&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;起源之树&lt;/span&gt;\">异界的</span>"
+    },
+    "breach_minion": {
+      "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />起源之树</span> 召唤生物"
+    },
+    "breach_caster": {
+      "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />起源之树</span> 施法"
+    },
+    "misc": {
+      "title": "Misc"
+    },
+    "chronomancy": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/96dddbeed82964115634dc781a1801122514ee914858d917a4a730c163e86749\" href=\"Uhtreds_Sidereus\">乌崔德的星辰</a>"
+    },
+    "marksman": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/035fa3878991f734dfabb549197791fa5b4332497a75ded680eb1cdbac4e095b\" href=\"Kolrs_Hunt\">克尔的狩猎</a>"
+    },
+    "decay": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/29b13547b2362766ed65b0a4b205a710f98e66b18b5545c30a72b986facfd5c3\" href=\"Katlas_Gloom\">卡塔拉的阴霾</a>"
+    },
+    "soul": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/52d13a2bfb60d5b6539a042ac608d506897beba383b0f115677b3e0c9c0b2554\" href=\"Medveds_Tending\">梅德维德的照料</a>"
+    },
+    "destruction": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/992f6063f64f49ee196641a7bcbb393238c4f85f6a09d003e05623670f0ca999\" href=\"Thruds_Might\">斯鲁德的神力</a>"
+    },
+    "berserking": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/4d8487315780c478d0a70b0f1c7aaf4e921392efd27f1bc8a279c67fc2f4d9ae\" href=\"Voranas_Carnage\">沃拉娜的屠戮</a>"
+    },
+    "liquid": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+      "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/51f72ac072ccc9d35bb180b876fd88a12eec97d0db4b5f1c3782186c940d33fe\" href=\"Liquid_Emotions\">液化情感</a>"
+    },
+    "shaper": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+      "title": "The Shaper"
+    },
+    "elder": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+      "title": "The Elder"
+    },
+    "crusader": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+      "title": "圣战者"
+    },
+    "redeemer": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+      "title": "救赎者"
+    },
+    "hunter": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+      "title": "狩猎者"
+    },
+    "warlord": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+      "title": "督军"
+    },
+    "delve": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+      "title": "地心探索"
+    },
+    "incursion": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+      "title": "穿越"
+    },
+    "desecrated": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+      "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b01b58a8844d769824503fa46a2d00615db68dcc3a753e51bf21046bea27747\" href=\"Desecrated_Modifiers\">渎灵词缀</a>"
+    },
+    "veiled": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+      "title": "隐匿"
+    },
+    "master": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+      "title": "工艺工作台"
+    },
+    "essence": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+      "title": "精华"
+    },
+    "perfect_essence": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+      "title": "Perfect 精华 / Alloy"
+    },
+    "bestiary": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+      "title": "猎魔"
+    },
+    "warbands": {
+      "title": "战团"
+    },
+    "sentinel": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+      "title": "重组器"
+    },
+    "infamous": {
+      "title": "Infamous",
+      "icon": ""
+    },
+    "haunted": {
+      "icon": "<span >NecropolisCorpse</span>",
+      "title": "Haunted Modifiers"
+    },
+    "socketable": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+      "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/50e76b71f2fdba48553346c54dc7fddd55c7d968d78b4c582b062b5fc4a54566\">增幅器</a>",
+      "class": "enchantMod"
+    },
+    "bonded": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+      "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e334dd4591b04950890a437ab3ffa4afd3606836093d803d613880cb5b418711\" href=\"Bonded_Modifiers\">绑定词缀</a>",
+      "class": "bondedMod"
+    },
+    "enchant": {
+      "title": "附魔",
+      "class": "enchantMod"
+    },
+    "corrupted": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+      "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e855c4ba4ac280af67ff42620d54f7cb931825200e1ebf698f060edd459dce32\">被腐化</a>",
+      "class": "enchantMod"
+    },
+    "corruption_upgrade": {
+      "title": "Orb of Sacrifice",
+      "class": "enchantMod"
+    },
+    "graft_corrupted": {
+      "title": "Unstable Implant"
+    },
+    "searing": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+      "title": "The Searing Exarch"
+    },
+    "eater": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+      "title": "The Eater of Worlds"
+    },
+    "synthesis": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+      "title": "虚空忆境",
+      "class": "enchantMod"
+    },
+    "synthesis_corrupted": {
+      "title": "虚空忆境 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e855c4ba4ac280af67ff42620d54f7cb931825200e1ebf698f060edd459dce32\">被腐化</a>",
+      "class": "enchantMod"
+    },
+    "scourgeup": {
+      "title": "异度天灾 Beneficial",
+      "class": "scourged"
+    },
+    "scourgedown": {
+      "title": "异度天灾 Detrimental",
+      "class": "scourged"
+    }
+  },
+  "gen": {
+    "1": "前缀",
+    "2": "后缀"
+  },
+  "opt": {
+    "ModDomainsID": "11",
+    "ids": [134, 135],
+    "ItemClassesID": "42",
+    "ItemClassesCode": "Jewel",
+    "tags": null,
+    "BaseItemName": "Ruby"
+  },
+  "normal": [
+    {
+      "Name": "爆破的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AreaOfEffect"],
+      "DropChance": 1,
+      "str": "效果区域提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/9987d0e8a966ec6fce799e85d4c6800be50b1e99be38a8100f618ee8cec28e57"
+    },
+    {
+      "Name": "装甲的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedPhysicalDamageReductionRatingPercent"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["defences", "armour"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/681f99c510c64dba30490764613792dd0a992223e7f73a3c2e8ceca41cb9b720"
+    },
+    {
+      "Name": "碎离的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ArmourBreak"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"ArmourBreak\" href=\"Armour_Break\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ff529b27272f1cf66af90bf7e86f84fdcbf2e3045bb113b4cef0938225054427\">粉碎</a>的<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4d60de29e459781924ec058f798363bb5e4e3f56dcda5d429f286336a9f881c3"
+    },
+    {
+      "Name": "共鸣的",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ArmourBreakDuration"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"ArmourBreak\" href=\"Armour_Break\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ff529b27272f1cf66af90bf7e86f84fdcbf2e3045bb113b4cef0938225054427\">护甲破损</a>持续时间提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8eddb1e726096155a93983dc671e56d87ec6ca3a77173732560e3c2ca430d1af"
+    },
+    {
+      "Name": "战意的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AttackDamage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/ecaaae253cadd48a1277d4712309fb1f71afac49f3fc08d339970d08f88969da"
+    },
+    {
+      "Name": "流血的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["BleedChanceIncrease"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6a2d9c84b1c19f6b9caca6754d3ffd28998315c8b6dacd3c6759edc0acbb729c\">击中</a>时有 <span class='mod-value'>(3<span class=\"ndash\">—</span>7)</span>% 的几率造成<a data-keyword=\"Bleeding\" href=\"Bleeding\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/8bc654524b01cfc8b3e912f8194905c5beb6df39c0704c50520ef0dba54ba0e3\">流血</a>",
+      "fossil_no": ["bleed", "physical", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/75cdc0d883c9565baa2162057b7e195fadaaa33cdbf8998cf22b0ae1c2e007fb"
+    },
+    {
+      "Name": "出血之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["BleedDuration"],
+      "DropChance": 1,
+      "str": "流血持续时间提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["bleed", "physical", "attack", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/909138da135e6211d8d03b3481ce6fd3997543b1aaf60d2222042a619e46fc61"
+    },
+    {
+      "Name": "庇护的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedBlockChance"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Block\" href=\"Block\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ced9a05ae31ebdaf8164f455fb35b2504a1b855529e77777f5fd49ed3dad17ad\">格挡</a>几率提高 <span class='mod-value'>(3<span class=\"ndash\">—</span>7)</span>%",
+      "fossil_no": ["block"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/132fc86ce7e355dfd07ed4dc7cf49a52dd9eba53cb2a7c79668cfca7bf5e608e"
+    },
+    {
+      "Name": "寻机的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamagevsArmourBrokenEnemies"],
+      "DropChance": 1,
+      "str": "对<a data-keyword=\"ArmourBreak\" href=\"Armour_Break\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ff529b27272f1cf66af90bf7e86f84fdcbf2e3045bb113b4cef0938225054427\">护甲完全破损</a>的敌人造成的伤害提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>25)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8584354b99d823272e63fec451a7158c85842e355f918d078d3be08a320c5ba8"
+    },
+    {
+      "Name": "虹光的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ElementalDamagePercent"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"ElementalDamage\" href=\"Elemental_Damage_Types\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/92a0617dad74a1da4b55b8f3c7dbe4df83da5f113007af4f307a87271d7d5a29\">元素伤害</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "cold", "lightning"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/46fd9aac89f65397bd1121785245ad0bd4fa7d6d0b93fa12f9c526b43b239cdc"
+    },
+    {
+      "Name": "赋能的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ExertedAttackDamage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Empowered\" href=\"Empowered_Skills\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/82f6d4586015c04aa3276598f5109ec20446e003ba8630f869ce3e0c499b7085\">强化攻击</a>造成的伤害提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/39447e827295ee5b5d1851f02815eee6bb3673c6e397fd8f6ba41d4982b9570e"
+    },
+    {
+      "Name": "烈火的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamagePercentage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8c6f2820e2fead35c78e2e56d092ef136088c1f8564fb08ebeb3de7ba2a30ebb"
+    },
+    {
+      "Name": "焚灭的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireResistancePenetration"],
+      "DropChance": 1,
+      "str": "伤害<a data-keyword=\"Penetration\" href=\"Resistance_Penetration\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c28f4bc22fcf51cf6d02e12e951b54fbfddeef4efeee259d0d29231482520eb4\">穿透</a> <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>% <a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">火焰抗性</a>",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c181a7b40ca31e64ca78f57b943cfc59b1bdff32583049ae709eb1ffe1a42786"
+    },
+    {
+      "Name": "点燃之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IgniteChanceIncrease"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Flammability\" href=\"Flammability\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/776fe07610a97ad89c99f3b79b757165c70270859a233c9ad24321fcbd563a47\">易燃</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["elemental", "fire", "ailment"],
+      "adds_no": ["no_cold_spell_mods", "no_lightning_spell_mods", "no_chaos_spell_mods"],
+      "spawn_no": ["strjewel", "intjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3a038fb162427ecba29acfd15a18e99f063fdba615b1a228c1d3685bc6027be4"
+    },
+    {
+      "Name": "燃烧的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IgniteEffect"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Ignite\" href=\"Ignite\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a48234fed63405edbe7e891f3b4c4ef5efce77fbc19b71298768f3ca67d8298\">点燃</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/16da6370c1ce753de35b5ddc86137d183b1459c0660d42c8eb818931446350bf"
+    },
+    {
+      "Name": "冗长之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["SkillEffectDuration"],
+      "DropChance": 1,
+      "str": "技能效果持续时间提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/9fd1bf64ce58c73709d8e8bb0232621b82b383dc247a6065e2584a11f325139c"
+    },
+    {
+      "Name": "抵御之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Knockback"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Knockback\" href=\"Knockback\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/34f23098ca7c1a50d0c3e3ff020f7348f6edd5857341b3df0813faedc9b2d1de\">击退</a>距离提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/48e337cff6f4c725b4d3e2e53191e5e41d4f54df4a8bcb169bf0f79aca4e4ad9"
+    },
+    {
+      "Name": "牺牲之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeCost"],
+      "DropChance": 1,
+      "str": "技能的魔力消耗的 <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span>% <a data-keyword=\"StatConversion\" href=\"Stat_Conversion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/242068987f83ff32aef55f86d50707c4f5e74357dbf8691598bc76bb17e8b7fd\">转化</a>为生命消耗",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/196185a189563165753a9099246c57c62267507e7f231f8c55255822422b484c"
+    },
+    {
+      "Name": "狂怒之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeLeech"],
+      "DropChance": 1,
+      "str": "生命<a data-keyword=\"LifeLeech\" href=\"Life_Leech\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/41c1335abb39f2bd5b3eb981a41a344da043d5eb7dc74d1ab64ee2aa2faee4f6\">偷取</a>量提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/ac888a5ee586b2bcfc4cf87f08f9e6fc547e9bb7565f986f52d539cc095d9a7d"
+    },
+    {
+      "Name": "回复之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeRegenerationRate"],
+      "DropChance": 1,
+      "str": "生命再生率提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6d2dd70e7dcd0ee309896bc393037df7e2837f0b655516390768bd1e85138dda"
+    },
+    {
+      "Name": "搏动的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["SpecificWeaponDamage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Mace\" href=\"Maces\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ab3e325c248cbdbcf12573b38e5c1f7b4b029a1ef383894ef339f96b722120e8\">锤类</a>的伤害提高 <span class='mod-value'>(6<span class=\"ndash\">—</span>16)</span>%",
+      "fossil_no": ["damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/239505129eebc0258cd00dce78159f796c8355de2668dd9885cb0781eb7f5580"
+    },
+    {
+      "Name": "捶击之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["MaceStun"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Mace\" href=\"Maces\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ab3e325c248cbdbcf12573b38e5c1f7b4b029a1ef383894ef339f96b722120e8\">锤类</a>的<a data-keyword=\"Stun\" href=\"Stun\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/69f4ddffb1d87e28017bdc83b30411506b01f874051828bd654cab2a0475965b\">晕眩积蓄</a>提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>25)</span>%",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/09e6f1e17a980f839aaf4add54f6dedf0d2a2890ab0e13542c65a879b31f103f"
+    },
+    {
+      "Name": "凤凰之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["MaximumFireResist"],
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+1</span>% <a data-keyword=\"MaximumResistances\" href=\"Maximum_Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/81993dfc0b8d1493a60c2dced9046f4889958a8f9069628821a72ccf19a7e229\">火焰抗性上限</a>",
+      "fossil_no": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f1aae0611b0cb8a414b64a80ae32583a1cfc49fef07f19781509d65c37ac48ce"
+    },
+    {
+      "Name": "愤怒的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["MaximumRage"],
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(1<span class=\"ndash\">—</span>2)</span> <a data-keyword=\"Rage\" href=\"Rage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2415ac23421a84154c3f83d20594b6f832b0e3b8fb73731432d09dd6b3914da5\">怒火</a>上限",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/16d7fe246950beb0531bab36cbee800f8599a05c9a48fc9472dc6778a0217a87"
+    },
+    {
+      "Name": "冲突的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["MeleeDamage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Melee\" href=\"Melee\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fd6107b1087639d11934afc1eae81767a9450b64a72641660c6b43a0a46e2c9a\">近战</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8c1a8e66a1e8108f3e5bf4e77512d3636d09ffab5845221e51c876bbaa85bef5"
+    },
+    {
+      "Name": "同伴的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["MinionAreaOfEffect"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>的效果区域提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a355ab4566ac07d870ef7a3b874682f22bcf1e2237d5172ba2cbc15b547718a7"
+    },
+    {
+      "Name": "运势的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["MinionLife"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>的生命上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["resource", "life", "minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/01aa731ae71882dd8b3f3474dd234b28160cda358673234da5e3f4116b539acd"
+    },
+    {
+      "Name": "信心之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["MinionPhysicalDamageReduction"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>有 <span class='mod-value'>(6<span class=\"ndash\">—</span>16)</span>% 额外<a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害减免",
+      "fossil_no": ["physical", "minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4c251b5232c8c868efcbb87f0a1ac4cdabf5dec8a48d435476cc6ad036d6434c"
+    },
+    {
+      "Name": "锐利的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamagePercent"],
+      "DropChance": 1,
+      "str": "全局<a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["physical_damage", "damage", "physical"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b31f1a76acccf43c374cb66f91b8eae623b457be991fc11d94cf5ac341d4b830"
+    },
+    {
+      "Name": "激怒之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["RageOnHit"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Melee\" href=\"Melee\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fd6107b1087639d11934afc1eae81767a9450b64a72641660c6b43a0a46e2c9a\">近战</a><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6a2d9c84b1c19f6b9caca6754d3ffd28998315c8b6dacd3c6759edc0acbb729c\">击中</a>时获得 <span class='mod-value'>1</span> <a data-keyword=\"Rage\" href=\"Rage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2415ac23421a84154c3f83d20594b6f832b0e3b8fb73731432d09dd6b3914da5\">怒火</a>",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/753109ebdeccd29a9e3331bb64165d8465272d64f868a661f73778827c56ef3b"
+    },
+    {
+      "Name": "惩戒之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["GainRage"],
+      "DropChance": 1,
+      "str": "被敌人<a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6a2d9c84b1c19f6b9caca6754d3ffd28998315c8b6dacd3c6759edc0acbb729c\">击中</a>时获得 <span class='mod-value'>(1<span class=\"ndash\">—</span>3)</span> 点<a data-keyword=\"Rage\" href=\"Rage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2415ac23421a84154c3f83d20594b6f832b0e3b8fb73731432d09dd6b3914da5\">怒火</a>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c723df96e89cd6f107e00df967f1d4ca00c0440d222f9ffe1c7f1598d3bd61e3"
+    },
+    {
+      "Name": "防护的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ShieldArmourIncrease"],
+      "DropChance": 1,
+      "str": "已装备<a data-keyword=\"Shield\" href=\"Shields\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/78fe4c13534e405c6a5e940dfcfa66d2a2777096ea92f76326fcfcb25308174e\">盾牌</a>获得的<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>，<a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/199e456dad5f96959d50961feebde4caa71bd71f565bcd98ed9377e965e5eb07\">闪避</a>与<a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/99e5d2c8ec649361f8bed942d1fdb845d906ee7e7020a5455dc3596f70fea974\">能量护盾</a>提高 <span class='mod-value'>(18<span class=\"ndash\">—</span>32)</span>%",
+      "fossil_no": ["defences"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/adc7bece5206765604b8fd1be561a8898dccb6a1640b9920f2d1cb2f133bf500"
+    },
+    {
+      "Name": "击晕之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["StunDamageIncrease"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Stun\" href=\"Stun\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/69f4ddffb1d87e28017bdc83b30411506b01f874051828bd654cab2a0475965b\">晕眩</a>积蓄值提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/37ca1d435d52680b1bbd37cf393b0cda3255fbbb5dd8f47085dcb3588ccedfd9"
+    },
+    {
+      "Name": "坚守之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IncreasedStunThreshold"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"StunThreshold\" href=\"Player_Stun_Threshold\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e4e4920f10edb931688f3e6d35bf8f022d91c1d108d8c899bf129f57e8df0478\">晕眩阈值</a>提高 <span class='mod-value'>(6<span class=\"ndash\">—</span>16)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/2000664bc89969d4a66004fe50ab1903152ad8c44e77c802942593860d0d8f20"
+    },
+    {
+      "Name": "血涌的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["BleedingDamage"],
+      "DropChance": 1,
+      "str": "你造成的<a data-keyword=\"Bleeding\" href=\"Bleeding\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/8bc654524b01cfc8b3e912f8194905c5beb6df39c0704c50520ef0dba54ba0e3\">流血</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["bleed", "physical_damage", "damage", "physical", "attack", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3418046a9eaaa0d915e5889597830abdcc3cbe11d05a53dd787d5bf72b0f3300"
+    },
+    {
+      "Name": "报复的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["Thorns"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Thorns\" href=\"Thorns\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c0f8112bce9474bafbaf745c4cb48f4cb825e1d2fd5bef17535e690f79cf4d64\">荆棘</a>伤害提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8259d0ea3f7fdfc43a5518d74edc531ebf9a6e5b6ba04e28d0d9e2a7b197d0b6"
+    },
+    {
+      "Name": "萨满的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["TotemDamage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Totem\" href=\"Totems\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a9f0a2464016cbd2366aea762a5c5c939f547d99c60325602691e03fffd158b1\">图腾</a>伤害提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>18)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/46d418ea2297cd8e970bd72862ee52a12475415d0364b077ec620625412de7c2"
+    },
+    {
+      "Name": "雕刻的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedTotemLife"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Totem\" href=\"Totems\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a9f0a2464016cbd2366aea762a5c5c939f547d99c60325602691e03fffd158b1\">图腾</a>的生命提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b4e345a5ab866991721a0d0b5820f7d602237467aab7be47a8768c8ab2d065b1"
+    },
+    {
+      "Name": "先祖之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["SummonTotemCastSpeed"],
+      "DropChance": 1,
+      "str": "你的<a data-keyword=\"Totem\" href=\"Totems\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a9f0a2464016cbd2366aea762a5c5c939f547d99c60325602691e03fffd158b1\">图腾</a>放置速度提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c01b7c87f0089f5fb1d4405976b68455bff7fc3b6a1bc036cd5f92f539f29298"
+    },
+    {
+      "Name": "重整之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["WarcryCooldownSpeed"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Warcry\" href=\"Warcries\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bf80517460b51306b009fde1edd079da89e2691a4346ef76027518eb115b472b\">战吼</a>冷却回复速度提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b8ef479a4b8884ec57330975dc187ad00c57529c90649ca9d367c78212f85bad"
+    },
+    {
+      "Name": "嚎叫的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["WarcryDamage"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Warcry\" href=\"Warcries\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bf80517460b51306b009fde1edd079da89e2691a4346ef76027518eb115b472b\">战吼</a>的伤害提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c60053cd63b81698ad02b2285ba190509a74badc3c99ca00688cb7dadd073b17"
+    },
+    {
+      "Name": "铁肺之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["WarcrySpeed"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Warcry\" href=\"Warcries\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bf80517460b51306b009fde1edd079da89e2691a4346ef76027518eb115b472b\">战吼</a>速度提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e1ecd28f777fab8317c1fded03d0f3415a9faa200975ce1fbc7762e301e014ec"
+    },
+    {
+      "Name": "创口的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncisionChance"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6a2d9c84b1c19f6b9caca6754d3ffd28998315c8b6dacd3c6759edc0acbb729c\">击中</a>有 <span class='mod-value'>(15<span class=\"ndash\">—</span>25)</span>% 的几率施加<a data-keyword=\"Incision\" href=\"Incision\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/656d2e2f0e5a3a190930a6b21fff4d326410a4e87e555132689bbba90928fc31\">创口</a>",
+      "fossil_no": ["bleed", "physical", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/5dd8463500c034d5f647a30af380d9898105fd41a0be75ceeee9383e831df350"
+    },
+    {
+      "Name": "勇气之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["BannerValourGained"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Banner\" href=\"Banner_Skills\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ea37223a7bde11de0d485143aba31621d25df0e5353122f2fb317d9580b508d\">旗帜</a>技能的<a data-keyword=\"Glory\" href=\"Glory\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3360ecc380d773e26a5895006e584640f5b320e2f6af3ae6f93a8e8a3b1a9d6b\">荣耀</a>产生速度提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/881903b12143beba28ce01c779331e79c7899627ede8e3a9f1ef7965f5aadad0"
+    },
+    {
+      "Name": "守卫者的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["BannerArea"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Banner\" href=\"Banner_Skills\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ea37223a7bde11de0d485143aba31621d25df0e5353122f2fb317d9580b508d\">旗帜</a>技能的效果范围提高 <span class='mod-value'>(6<span class=\"ndash\">—</span>16)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/1a066ad286c5351df4caa0687345217c91b85f83fde0535617c97e9001577b53"
+    },
+    {
+      "Name": "鼓舞之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["BannerDuration"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Banner\" href=\"Banner_Skills\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ea37223a7bde11de0d485143aba31621d25df0e5353122f2fb317d9580b508d\">旗帜</a>技能的持续时间提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>25)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/164c199a81c7940381727c49d9ae287d86f9b64c6a0f03355a1887f2e274ac38"
+    },
+    {
+      "Name": "象征的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PresenceRadius"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Presence\" href=\"Presence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5f1abaa27bfa2129f763e42d3a9f3faf37afa8f91e05bd9f7f660a40bb1ab238\">在场</a>范围提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>25)</span>%",
+      "fossil_no": ["aura"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingaura\" data-tag=\"aura\">光环</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/fb262e6e8edaf91d96c1d10211b99d3ec7531d12d11d07989e87936efb7f98d1"
+    },
+    {
+      "Name": "荒野之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["SpecificWeaponSpeed"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Shapeshift\" href=\"Shapeshifting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3dce2bdfbafbf0a3880de6839ad3a6184e16819425569b3d24d4dc5652fc964e\">变形</a>时，<a data-keyword=\"SkillSpeed\" href=\"Skill_Speed\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/14e3b962a8e3ac66be0d9374fb251e82bea8b35c34b54e01f86e1c3e9d166d9f\">技能速度</a>提高 <span class='mod-value'>(2<span class=\"ndash\">—</span>4)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["intjewel", "strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e4542982588c5d4759fc51b612a48d0f52edd357a837dbd1d098ffd71e5d7fa6"
+    },
+    {
+      "Name": "兽性",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageForm"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Shapeshift\" href=\"Shapeshifting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3dce2bdfbafbf0a3880de6839ad3a6184e16819425569b3d24d4dc5652fc964e\">变形</a>时伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["intjewel", "strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/90e05a1b41cbdf75ec1466a9b5dee28a2eabeabbfb0c1067c43d082e5e7caa22"
+    },
+    {
+      "Name": "蔓生",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageForm"],
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Plant\" href=\"Plant_Skills_and_Overgrowth\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/320f46fa28cffa708e941a6c296899a954697f428c932cbab55104fc1cfb23a3\">植物</a>技能的伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["intjewel", "strjewel", "dexjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/1f2c243c3c5390595931789b679f973bad2484ffc3fac518d24ea0ed87befed8"
+    }
+  ],
+  "corrupted": [
+    {
+      "ModFamilyList": ["Strength"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionJewelStrength1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4c7ae5574ddd8c9010325ea7de820bea9fd2b9503be7c5434cda6ed7683ad16e"
+    },
+    {
+      "ModFamilyList": ["Dexterity"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionJewelDexterity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7ae64c77d832e0b984c9c7ef444bd434f387081424ce038b929548d2cf80a832"
+    },
+    {
+      "ModFamilyList": ["Intelligence"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionJewelIntelligence1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/59e8db1bd3bc777026c5d5d54cfa19f489d72330140602d52b50a98a51e1949b"
+    },
+    {
+      "ModFamilyList": ["FireResistance"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">火焰抗性</a> <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionJewelFireResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3e033190ef16e440e8d38453efa9ee4591bed431ef59ff0d55efde7d3cfcd80f"
+    },
+    {
+      "ModFamilyList": ["ColdResistance"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">冰霜抗性</a> <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionJewelColdResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/2c29e6520d5c396c3bd9adb952fc8fb02e099ee5f010654bb7bcf688af103623"
+    },
+    {
+      "ModFamilyList": ["LightningResistance"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">闪电抗性</a> <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionJewelLightningResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/fb28cb200fbbc633d52036557fe9aba1a10366eae1fd6849237137ffeddd6461"
+    },
+    {
+      "ModFamilyList": ["ChaosResistance"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">混沌抗性</a> <span class='mod-value'>+(3<span class=\"ndash\">—</span>7)</span>%",
+      "fossil_no": ["chaos_resistance", "chaos", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">混沌</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionJewelChaosResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/ffc312c311a69f1e70a7657dd08f32f33ea9e54f4d7e61563e03c043d83835c3"
+    },
+    {
+      "ModFamilyList": ["ImmuneToMaim"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "免疫<a data-keyword=\"Maim\" href=\"Maim\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/73ff5e2920400cdbe9e5c8ea4f7c7933200c484433f8dd7263d7295a4d0aa586\">瘫痪</a>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "Name": "CorruptionJewelMaimImmunity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/069e328b7f8f57c08a5429fc4ec88af6c6acdfbd220610d610153334037dad63"
+    },
+    {
+      "ModFamilyList": ["YouCannotBeHindered"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "你无法被缓速",
+      "fossil_no": ["blue_herring"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "Name": "CorruptionJewelHinderImmunity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b17f01e6c75a76c68f38f8329eb04d14dd1835141c70475cb2981dbae017b34c"
+    },
+    {
+      "ModFamilyList": ["CorruptedBlood"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"CorruptedBlood\" href=\"Corrupted_Blood\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ebf5a0a801c9de6643cb6c20e148aaf37c2c0c7ac828123712ecfea0e84f6ce8\">腐化之血</a>无法施加于你",
+      "fossil_no": ["bleed", "physical", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "Name": "CorruptionJewelCorruptedBloodImmunity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d75b2f0ad2335ab4412c0a8101748a92e25c7348a08c09d54a7c336472b0e441"
+    },
+    {
+      "ModFamilyList": ["ImmunityToBlind"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "免疫<a data-keyword=\"Blind\" href=\"Blind\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3512247b4c6f59ba1ba50145443859a9a49a70433bcebb5f34955310543334a0\">致盲</a>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "Name": "CorruptionJewelBlindImmunity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a1df2fc9904fcd3322117c3436108d4791b5d90f618739705d5c6ce4a7c59b29"
+    }
+  ],
+  "desecrated": [
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "中毒几率提高 <span class='mod-value'>15</span>%<br>你造成的<a data-keyword=\"Poison\" href=\"Poison\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3f0a3aea53e056ca2d56d4c9b2bace74a913face8bfdac73955254f51771ad0e\">中毒</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["poison", "unveiled_mod", "damage", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/aefeea12df45be69d61abaf9ca5603fa8f5e16dc83aba1d712bd2cf6a2897d93"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Thorns\" href=\"Thorns\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c0f8112bce9474bafbaf745c4cb48f4cb825e1d2fd5bef17535e690f79cf4d64\">荆棘</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "armour", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f9566557164e22c2823d6ca619f4bcc4f9358cde4fd110da13ffc34cc513bd2f"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "该装备的<a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/199e456dad5f96959d50961feebde4caa71bd71f565bcd98ed9377e965e5eb07\">闪避值</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Thorns\" href=\"Thorns\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c0f8112bce9474bafbaf745c4cb48f4cb825e1d2fd5bef17535e690f79cf4d64\">荆棘</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "evasion", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingevasion\" data-tag=\"evasion\">闪避</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f1b5eff1265a2e7e502c922bbdf7a4a77ae69f06d38f9159cdad0f4ee1a5c31d"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/99e5d2c8ec649361f8bed942d1fdb845d906ee7e7020a5455dc3596f70fea974\">能量护盾</a>上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Thorns\" href=\"Thorns\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c0f8112bce9474bafbaf745c4cb48f4cb825e1d2fd5bef17535e690f79cf4d64\">荆棘</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "energy_shield", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingenergy_shield\" data-tag=\"energy_shield\">能量护盾</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7b65f5d0208cc426884b6f3d3059a11aeb4d84538d0fad044fe09aedbc892a36"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Totem\" href=\"Totems\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a9f0a2464016cbd2366aea762a5c5c939f547d99c60325602691e03fffd158b1\">图腾</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "armour", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c3825519ec1866ba52e36e5c5bd0b3b5dd377f7989f8bf770ce82f81de69c548"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "该装备的<a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/199e456dad5f96959d50961feebde4caa71bd71f565bcd98ed9377e965e5eb07\">闪避值</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Totem\" href=\"Totems\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a9f0a2464016cbd2366aea762a5c5c939f547d99c60325602691e03fffd158b1\">图腾</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "evasion", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingevasion\" data-tag=\"evasion\">闪避</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a6535b0e07bd62880d9524400856e345aaeb491f9d1a04408ae93a8b1b6282be"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/99e5d2c8ec649361f8bed942d1fdb845d906ee7e7020a5455dc3596f70fea974\">能量护盾</a>上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Totem\" href=\"Totems\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a9f0a2464016cbd2366aea762a5c5c939f547d99c60325602691e03fffd158b1\">图腾</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "energy_shield", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingenergy_shield\" data-tag=\"energy_shield\">能量护盾</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c753fe4b12b9a7632a1327ddf05ad88e9920ad55166b9c49feead9c63e816a68"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br>伤害<a data-keyword=\"Penetration\" href=\"Resistance_Penetration\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c28f4bc22fcf51cf6d02e12e951b54fbfddeef4efeee259d0d29231482520eb4\">穿透</a> <span class='mod-value'>(4<span class=\"ndash\">—</span>7)</span>% <a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">火焰抗性</a>",
+      "fossil_no": ["elemental_damage", "unveiled_mod", "damage", "elemental", "fire"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/05cf61a3cbb5def5da9a32f5ed556a2f1ba8a0ed30139f07c012c6cffcf18760"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br>伤害<a data-keyword=\"Penetration\" href=\"Resistance_Penetration\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c28f4bc22fcf51cf6d02e12e951b54fbfddeef4efeee259d0d29231482520eb4\">穿透</a> <span class='mod-value'>(4<span class=\"ndash\">—</span>7)</span>% 的<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">闪电抗性</a>",
+      "fossil_no": ["elemental_damage", "unveiled_mod", "damage", "elemental", "lightning"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/fb645fd9831b1f8c4e0eb6dc37b7711fbd57d41e1e3277b12938417cdfb55b59"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br>伤害<a data-keyword=\"Penetration\" href=\"Resistance_Penetration\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/c28f4bc22fcf51cf6d02e12e951b54fbfddeef4efeee259d0d29231482520eb4\">穿透</a> <span class='mod-value'>(4<span class=\"ndash\">—</span>7)</span>% <a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">冰霜抗性</a>",
+      "fossil_no": ["elemental_damage", "unveiled_mod", "damage", "elemental", "cold"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/842c292a834a8dd7c942202b813c1ad14cc48c1f06cee4da47d809fbefa6ba32"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "你造成的<a data-keyword=\"Bleeding\" href=\"Bleeding\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/8bc654524b01cfc8b3e912f8194905c5beb6df39c0704c50520ef0dba54ba0e3\">流血</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br>造成流血的几率提高 <span class='mod-value'>15</span>%",
+      "fossil_no": ["bleed", "physical_damage", "unveiled_mod", "damage", "physical", "ailment"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d6abd21292d192f7ac5df627bdd5afc08b3b8c0fadad7ab1ed4d0ba6c01f297e"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Warcry\" href=\"Warcries\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bf80517460b51306b009fde1edd079da89e2691a4346ef76027518eb115b472b\">战吼</a>的增益效果提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br><a data-keyword=\"Warcry\" href=\"Warcries\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bf80517460b51306b009fde1edd079da89e2691a4346ef76027518eb115b472b\">战吼</a>的伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["unveiled_mod", "damage"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7e6d8f8ece3ae30f075460a58f21bbbbdc759d4e0dcc1762e6cc9d30748c197e"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Companion\" href=\"Companions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfca10587ad4ec94f163650e4e984dff8d70e9c8e0404aa97ed8297cb49368ef\">伙伴</a>的伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Companion\" href=\"Companions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfca10587ad4ec94f163650e4e984dff8d70e9c8e0404aa97ed8297cb49368ef\">伙伴</a>的生命上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["minion_damage", "resource", "unveiled_mod", "life", "damage", "minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/aadd9b4624e712282d32069e38718bad865b63b73cc4c9125652624d02278e3e"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "全局<a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br><a data-keyword=\"ArmourBreak\" href=\"Armour_Break\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/ff529b27272f1cf66af90bf7e86f84fdcbf2e3045bb113b4cef0938225054427\">粉碎</a>的<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "physical_damage", "unveiled_mod", "armour", "damage", "physical"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/62daf6129461c933b4d6062b91b7744839bdf4f9b846fdd311c4b3aa97ee549f"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"ElementalDamage\" href=\"Elemental_Damage_Types\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/92a0617dad74a1da4b55b8f3c7dbe4df83da5f113007af4f307a87271d7d5a29\">元素伤害</a>提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br>你造成的<a data-keyword=\"Ailments\" href=\"Ailments\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5827fe0796b9556d38580af15b63edff368db609afc236f864675690087edbeb\">异常状态</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": [
+        "elemental_damage",
+        "unveiled_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "ailment"
+      ],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">异常状态</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b2a58bd4d28d3e9dbc08221ed294e70ef683f9e31e99345943756347f49d82d6"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Chaos\" href=\"Chaos_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/9e5527e6c18af5d0d568ca874e35f6313dfdd8cd73d55c1cb6595a59ac6265dc\">混沌</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br><a data-keyword=\"Withered\" href=\"Withered\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/b51a0e34bf5efa40ba2313662e27132b6630d62bea8d570b9ffed1da0399e703\">死亡凋零</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(3<span class=\"ndash\">—</span>6)</span>%",
+      "fossil_no": ["chaos_damage", "unveiled_mod", "damage", "chaos"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">混沌</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a3ac2e4a5b41507fc469f5ab0ad0245576f8603fe8654c6f3f528b8548b90e3c"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>的生命上限提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br><span class=\"secondary\">minion area of effect +% [3,6]</span>",
+      "fossil_no": ["resource", "unveiled_mod", "life", "minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/36a797e74f9b84ba7792497d485d06a3536274531f1343aabfd9a63a4d6ab56e"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Presence\" href=\"Presence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5f1abaa27bfa2129f763e42d3a9f3faf37afa8f91e05bd9f7f660a40bb1ab238\">在场</a>范围提高 <span class='mod-value'>(8<span class=\"ndash\">—</span>15)</span>%<br><a data-keyword=\"Aura\" href=\"Auras\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0d9a4737d86a0b7a4f9d2cc6d2ca541f7156671f5447a311ca722b6617c223a4\">光环</a>技能的<a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(2<span class=\"ndash\">—</span>4)</span>%",
+      "fossil_no": ["unveiled_mod", "aura"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingaura\" data-tag=\"aura\">光环</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/36fb3b00bbbd66095fb26fca2675ce573c20327813b77f4a6ac61f36ee553806"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Exposure\" href=\"Exposure\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/dc0406dc2c75ae85e917d3e5ab927a44f6fdca31f8e241514f6fd569c6b108b5\">曝露</a>效果提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["unveiled_mod", "elemental", "fire", "cold", "lightning"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c161d13b246d7f5c0fdb593ac8fc596d984ada74a234b24de82483422adc7459"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "你施加的<a data-keyword=\"AbyssalWasting\" href=\"Abyssal_Wasting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0557e69f63381dd91f78591be02eab96db8573f28fce372b0329fbed933530af\">深渊损耗</a><a data-keyword=\"BuffMagnitude\" href=\"Buff_Debuff_Magnitude\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2ba9dac6fc4e0c71d2769131d475efc415399f55591f3d37afc2e614c04be438\">强度</a>提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["unveiled_mod"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8e482ecc00a845c3f1e5612b0a88119d7086cccfab076453272c5e72fe900f4c"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "该装备的<a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/199e456dad5f96959d50961feebde4caa71bd71f565bcd98ed9377e965e5eb07\">闪避值</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>的伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "minion_damage", "unveiled_mod", "evasion", "damage", "minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingevasion\" data-tag=\"evasion\">闪避</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d74f2e0109790fe57aa31a7e2f0303e92afff47d5a0f49f78d58c271a409065d"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Spell\" href=\"Spells\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3271ae7f4f681b03436a70a74743b27e87d39cf8a00562d7d5c129fc40d2da14\">法术</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["caster_damage", "defences", "unveiled_mod", "armour", "damage", "caster"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingcaster\" data-tag=\"caster\">施法</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c52eb4e5adf58befc02a33073a20b248b89ce5bd50c324610cb6fb4242620f6d"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Spell\" href=\"Spells\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3271ae7f4f681b03436a70a74743b27e87d39cf8a00562d7d5c129fc40d2da14\">法术</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br>该装备的<a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/199e456dad5f96959d50961feebde4caa71bd71f565bcd98ed9377e965e5eb07\">闪避值</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["caster_damage", "defences", "unveiled_mod", "evasion", "damage", "caster"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingevasion\" data-tag=\"evasion\">闪避</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingcaster\" data-tag=\"caster\">施法</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/780cef3e8edf3e1deb9ea5edbadc6c9d2326db090fd9d9e1fb6d386364080893"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Spell\" href=\"Spells\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/3271ae7f4f681b03436a70a74743b27e87d39cf8a00562d7d5c129fc40d2da14\">法术</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%<br><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/99e5d2c8ec649361f8bed942d1fdb845d906ee7e7020a5455dc3596f70fea974\">能量护盾</a>上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": [
+        "caster_damage",
+        "defences",
+        "unveiled_mod",
+        "energy_shield",
+        "damage",
+        "caster"
+      ],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingenergy_shield\" data-tag=\"energy_shield\">能量护盾</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingcaster\" data-tag=\"caster\">施法</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/76dca0c494f70ab0589bdde1d362d10a765fd033902a14b0dc4f015d7c6a3504"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "armour", "damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/399dff1de550ab5805cfaabac420049223803718d951f80f7e90b02e0412aacd"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "该装备的<a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/199e456dad5f96959d50961feebde4caa71bd71f565bcd98ed9377e965e5eb07\">闪避值</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "evasion", "damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingevasion\" data-tag=\"evasion\">闪避</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b3f927834191d28defa6ce4cf2cec2f4acde35b7f4715baad6ba305d66c7e92c"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/99e5d2c8ec649361f8bed942d1fdb845d906ee7e7020a5455dc3596f70fea974\">能量护盾</a>上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "unveiled_mod", "energy_shield", "damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingenergy_shield\" data-tag=\"energy_shield\">能量护盾</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/1f64ebf5edc0ba8f991783046f049f47cf3eafeac872303974828d694fb77037"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>的伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": ["defences", "minion_damage", "unveiled_mod", "armour", "damage", "minion"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4af37b5f667cb9cc6fccf5cb87899b1b074a9a937b8e8a43c9985dd414382f46"
+    },
+    {
+      "Name": "暗光",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/99e5d2c8ec649361f8bed942d1fdb845d906ee7e7020a5455dc3596f70fea974\">能量护盾</a>上限提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%<br><a data-keyword=\"Minion\" href=\"Minions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/f620f25db91c09ff35ee8260073c036e02f6c25b4e0d13578f3d65f8e8f92199\">召唤生物</a>的伤害提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>8)</span>%",
+      "fossil_no": [
+        "defences",
+        "minion_damage",
+        "unveiled_mod",
+        "energy_shield",
+        "damage",
+        "minion"
+      ],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingenergy_shield\" data-tag=\"energy_shield\">能量护盾</span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingminion\" data-tag=\"minion\">召唤生物</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f77653610af232dee2e16939fdbd6edae61aca2c30eed9f35ab0d82d8e51aa06"
+    },
+    {
+      "Name": "深渊之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>提高 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span>%",
+      "fossil_no": ["unveiled_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/54a29651b04154fe89c018ea364bcca2bef6296a45f717fcf07f534724098b66"
+    },
+    {
+      "Name": "深渊之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>提高 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span>%",
+      "fossil_no": ["unveiled_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/41c60488fccfb1d45ced61cd04493defce7a23cbc69786e8c743dbd5b2d83336"
+    },
+    {
+      "Name": "深渊之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["AbyssJewelMod"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a>提高 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span>%",
+      "fossil_no": ["unveiled_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "intjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a526d6565024efaf0a4510d40e1ecefbddb31ba14ec22209318e9ba1b4174352"
+    }
+  ],
+  "breach_otherworldly": [],
+  "breach_minion": [],
+  "breach_caster": [],
+  "corruption_upgrade": [
+    {
+      "Level": "1",
+      "ModFamilyList": ["ChaosResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">混沌抗性</a> <span class='mod-value'>+(10<span class=\"ndash\">—</span>13)</span>%",
+      "fossil_no": ["chaos_resistance", "upgraded_corruption_mod", "chaos", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">混沌</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelChaosResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b631916b7125818346eb45a503413c16e3a944ca76ab80779b2d375cb6184b78"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["ColdResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">冰霜抗性</a> <span class='mod-value'>+(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [
+        "cold_resistance",
+        "elemental_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelColdResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6319fb9b9d0d0b404bf763465a9b47b4ee08d04961a69a5853e2dcbb37ef0572"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["Dexterity"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(14<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["upgraded_corruption_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelDexterity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/46da2727c510414f48883be84f9d6fe5e1dd33aa2f02713b7134d10b5d5c2687"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["FireResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">火焰抗性</a> <span class='mod-value'>+(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [
+        "elemental_resistance",
+        "fire_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelFireResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7ef722ced6bfb0da990598b51076deae3491295c48e78ee065bcd138bac01b22"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["Intelligence"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(14<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a>",
+      "fossil_no": ["upgraded_corruption_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelIntelligence1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/09888f672b51b7a3e47a20dfd980c0cc6deb8d8f056f5d454501e79d7a951649"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["LightningResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">闪电抗性</a> <span class='mod-value'>+(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelLightningResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/95a1d19e97b46e4b8b30f6c5e81813068f1f325e7ad80c4f27e814348a9b0487"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["Strength"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(14<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>",
+      "fossil_no": ["upgraded_corruption_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelStrength1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/66e0ea334c296a18d0af5e74eb36228d568cc6371772e76b8e8b5dac6081f5ce"
+    }
+  ],
+  "master": [],
+  "essence": [],
+  "delve": [],
+  "incursion": [],
+  "elder": [],
+  "shaper": [],
+  "crusader": [],
+  "redeemer": [],
+  "hunter": [],
+  "warlord": [],
+  "veiled": [],
+  "scourgeup": [],
+  "scourgedown": [],
+  "bestiary": [],
+  "haunted": [],
+  "sentinel": [],
+  "synthesis": [],
+  "synthesis_corrupted": [],
+  "infamous": [],
+  "searing": [],
+  "eater": [],
+  "enchant": [],
+  "warbands": [],
+  "graft_corrupted": [],
+  "perfect_essence": [],
+  "liquid": [
+    {
+      "Code": "JewelArmour",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedPhysicalDamageReductionRatingPercent"],
+      "str": "<a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fa8b3146b35c3cf2ea9ab2ab6259f00c7db2705762e6566da782a8db9a42dff2\">护甲</a>提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["defences", "armour"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingarmour\" data-tag=\"armour\">护甲</span>"],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/2b6409cf7ef15c002c94becf1dc5e613aa1372dc990555ca720e581f95ea19d8\" href=\"Diluted_Liquid_Ire\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" height=\"16\" />稀释的液化愤怒</a>"
+    },
+    {
+      "Code": "JewelFireDamage",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamagePercentage"],
+      "str": "<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>"
+      ],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/8826b394f9a6a5ffb9259e7e157c7599a9ff313933f78bd467f0825a65236c15\" href=\"Diluted_Liquid_Guilt\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGuilt.webp\" alt=\"DilutedDistilledGuilt\" height=\"16\" />稀释的液化内疚</a>"
+    },
+    {
+      "Code": "JewelPhysicalDamage",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamagePercent"],
+      "str": "全局<a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["physical_damage", "damage", "physical"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>"
+      ],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/0bf3d676d7095ab4b6f667b68b7c917e65c897590b001906c6e4a33be758a1b5\" href=\"Diluted_Liquid_Greed\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGreed.webp\" alt=\"DilutedDistilledGreed\" height=\"16\" />稀释的液化贪婪</a>"
+    },
+    {
+      "Code": "JewelAttackDamage",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["AttackDamage"],
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>15)</span>%",
+      "fossil_no": ["damage", "attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "dexjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/f471eb391a48e81fb12485967ba048fca242e3efb7df88276cf19771936af76c\" href=\"Liquid_Paranoia\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledParanoia.webp\" alt=\"DistilledParanoia\" height=\"16\" />液化偏执</a>"
+    },
+    {
+      "Code": "JewelLifeCost",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeCost"],
+      "str": "技能的魔力消耗的 <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span>% <a data-keyword=\"StatConversion\" href=\"Stat_Conversion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/242068987f83ff32aef55f86d50707c4f5e74357dbf8691598bc76bb17e8b7fd\">转化</a>为生命消耗",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/dfc20a466decf2c2701d69dfc77c81be2ec499b3f6b8718bddb53294f1dd4b6a\" href=\"Liquid_Envy\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledEnvy.webp\" alt=\"DistilledEnvy\" height=\"16\" />液化嫉妒</a>"
+    },
+    {
+      "Code": "JewelLifeRegeneration",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeRegenerationRate"],
+      "str": "生命再生率提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/92df969b656750f1633e0d387c9287e0acb2647f2a426e9f24210b6c0aeb36c2\" href=\"Liquid_Disgust\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledDisgust.webp\" alt=\"DistilledDisgust\" height=\"16\" />液化憎恶</a>"
+    },
+    {
+      "Code": "JewelRageonHit",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["RageOnHit"],
+      "str": "<a data-keyword=\"Melee\" href=\"Melee\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fd6107b1087639d11934afc1eae81767a9450b64a72641660c6b43a0a46e2c9a\">近战</a><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6a2d9c84b1c19f6b9caca6754d3ffd28998315c8b6dacd3c6759edc0acbb729c\">击中</a>时获得 <span class='mod-value'>1</span> <a data-keyword=\"Rage\" href=\"Rage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2415ac23421a84154c3f83d20594b6f832b0e3b8fb73731432d09dd6b3914da5\">怒火</a>",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/801f7b41b55d1c66acb0b231fb4c9b0ebf213b769a10dc14402ace74d14e6358\" href=\"Liquid_Despair\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledDespair.webp\" alt=\"DistilledDespair\" height=\"16\" />液化绝望</a>"
+    },
+    {
+      "Code": "JewelWarcrySpeed",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["WarcrySpeed"],
+      "str": "<a data-keyword=\"Warcry\" href=\"Warcries\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bf80517460b51306b009fde1edd079da89e2691a4346ef76027518eb115b472b\">战吼</a>速度提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/313efc29fe226d8ac8ff32d548b61249a2ea83b4f22f219c9756e82d6908976c\" href=\"Concentrated_Liquid_Fear\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledFear.webp\" alt=\"ConcentratedDistilledFear\" height=\"16\" />浓缩的液化恐惧</a>"
+    },
+    {
+      "Code": "JewelMaximumRage",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["MaximumRage"],
+      "str": "<span class='mod-value'>+(1<span class=\"ndash\">—</span>2)</span> <a data-keyword=\"Rage\" href=\"Rage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/2415ac23421a84154c3f83d20594b6f832b0e3b8fb73731432d09dd6b3914da5\">怒火</a>上限",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/8c06be523ee9fd75982417a5bf7244db5f2c67fabde920cb98ccad9c9333803f\" href=\"Concentrated_Liquid_Suffering\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledSuffering.webp\" alt=\"ConcentratedDistilledSuffering\" height=\"16\" />浓缩的液化痛苦</a>"
+    },
+    {
+      "Code": "JewelMaximumFireResistance",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["MaximumFireResist"],
+      "str": "<span class='mod-value'>+1</span>% <a data-keyword=\"MaximumResistances\" href=\"Maximum_Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/81993dfc0b8d1493a60c2dced9046f4889958a8f9069628821a72ccf19a7e229\">火焰抗性上限</a>",
+      "fossil_no": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["strjewel", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/88ed09446fa78eaa8982ce193dc0feb53e7176dc4149b30f2136e1b143e0cc2c\" href=\"Concentrated_Liquid_Isolation\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledIsolation.webp\" alt=\"ConcentratedDistilledIsolation\" height=\"16\" />浓缩的液化孤独</a>"
+    },
+    {
+      "Code": "CraftedJewelDebilitateOnHitWhileEmeraldSapphireSocketed",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["JewelStatusOnHitWhileSocketed"],
+      "str": "当你镶嵌有一颗翡翠和一颗蓝玉时，<a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6a2d9c84b1c19f6b9caca6754d3ffd28998315c8b6dacd3c6759edc0acbb729c\">击中</a>会使敌人<a data-keyword=\"Debilitate\" href=\"Debilitate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/1361e9c4fb03058ba53b8ce957e57612be2f1a53ba48939c414301f10062bca5\">疲惫</a>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/26391c359a066918b3ff6b6e2248cd45a03aac0a1493462495e2cb124564113d\" href=\"Potent_Liquid_Melancholy\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueHumansEmotion.webp\" alt=\"UniqueHumansEmotion\" height=\"16\" />强效的液化悲哀</a>"
+    },
+    {
+      "Code": "CraftedJewelSuffixEffect",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LocalPrefixSuffixEffect"],
+      "str": "后缀效果提高 <span class='mod-value'>(40<span class=\"ndash\">—</span>60)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/04a84497c58a10bddd6ea325a6408319d1a1ae0c4802e4b4a87133c7b105cbc0\" href=\"Potent_Liquid_Ferocity\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueConstructsEmotion.webp\" alt=\"UniqueConstructsEmotion\" height=\"16\" />强效的液化凶残</a>"
+    },
+    {
+      "Code": "CraftedJewelPrefixEffect",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LocalPrefixSuffixEffect"],
+      "str": "前缀效果提高 <span class='mod-value'>(40<span class=\"ndash\">—</span>60)</span>%",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/04a84497c58a10bddd6ea325a6408319d1a1ae0c4802e4b4a87133c7b105cbc0\" href=\"Potent_Liquid_Ferocity\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueConstructsEmotion.webp\" alt=\"UniqueConstructsEmotion\" height=\"16\" />强效的液化凶残</a>"
+    },
+    {
+      "Code": "CraftedJewelAdditionalSuffixAllowed",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["MaxPrefixMaxSuffix"],
+      "str": "允许的后缀 <span class='mod-value'>+1</span>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/aa497bd8c3883962d0d4180a342ee9cd1c84e1e3d8858d33db921c45ac9bf88e\" href=\"Potent_Liquid_Contempt\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueBeastEmotion.webp\" alt=\"UniqueBeastEmotion\" height=\"16\" />强效的液化轻蔑</a>"
+    },
+    {
+      "Code": "CraftedJewelAdditionalPrefixAllowed",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["MaxPrefixMaxSuffix"],
+      "str": "允许的前缀 <span class='mod-value'>+1</span>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [],
+      "reqlvl": 0,
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/aa497bd8c3883962d0d4180a342ee9cd1c84e1e3d8858d33db921c45ac9bf88e\" href=\"Potent_Liquid_Contempt\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueBeastEmotion.webp\" alt=\"UniqueBeastEmotion\" height=\"16\" />强效的液化轻蔑</a>"
+    }
+  ],
+  "chronomancy": [],
+  "marksman": [],
+  "decay": [],
+  "soul": [],
+  "destruction": [],
+  "berserking": [],
+  "rotmother": [],
+  "socketable": [],
+  "bonded": []
+}
