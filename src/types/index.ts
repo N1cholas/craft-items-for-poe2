@@ -55,6 +55,9 @@ export type RawDataFile = {
   destruction: RawAdditionalAffix[]
   marksman: RawAdditionalAffix[]
   decay: RawAdditionalAffix[]
+  chronomancy: RawAdditionalAffix[]
+  soul: RawAdditionalAffix[]
+  berserking: RawAdditionalAffix[]
 }
 
 export type AffixType = keyof DataFile
@@ -67,6 +70,9 @@ export type DataFile = {
   destruction: Affix[]
   marksman: Affix[]
   decay: Affix[]
+  chronomancy: Affix[]
+  soul: Affix[]
+  berserking: Affix[]
 }
 
 export type Affix = {
@@ -82,7 +88,7 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType = 'bow' | 'gloves'
+export type ItemType = 'bow' | 'gloves' | 'boots' | 'armours' | 'helmets'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {

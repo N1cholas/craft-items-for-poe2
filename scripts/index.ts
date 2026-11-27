@@ -48,6 +48,9 @@ async function transformAllRawDataFiles() {
         destruction: rawDataFile.destruction.map((a) => createAdditionalAffix(a, 'destruction')),
         marksman: rawDataFile.marksman.map((a) => createAdditionalAffix(a, 'marksman')),
         decay: rawDataFile.decay.map((a) => createAdditionalAffix(a, 'decay')),
+        chronomancy: rawDataFile.chronomancy.map((a) => createAdditionalAffix(a, 'chronomancy')),
+        soul: rawDataFile.soul.map((a) => createAdditionalAffix(a, 'soul')),
+        berserking: rawDataFile.berserking.map((a) => createAdditionalAffix(a, 'berserking')),
       }
 
       await jsonfile.writeFile(outputPath, fileContent, { spaces: 2 })

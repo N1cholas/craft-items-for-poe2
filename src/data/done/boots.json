@@ -1,0 +1,3005 @@
+{
+  "normal": [
+    {
+      "type": "normal",
+      "name": "+(5—8) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(9—12) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 11,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(13—16) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 22,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(17—20) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 33,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(21—24) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 44,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(25—27) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 55,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(28—30) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 66,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(31—33) 力量",
+      "id": "normal-Strength-attribute",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 1000,
+      "level": 74,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(6—10)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(11—15)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 12,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(16—20)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 24,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(21—25)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 36,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(26—30)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 48,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(31—35)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(36—40)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 71,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "火焰抗性 +(41—45)%",
+      "id": "normal-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 82,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(6—10)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(11—15)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 14,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(16—20)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 26,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(21—25)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 38,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(26—30)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 50,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(31—35)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(36—40)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 71,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "冰霜抗性 +(41—45)%",
+      "id": "normal-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 82,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(6—10)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(11—15)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 13,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(16—20)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 25,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(21—25)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 37,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(26—30)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 49,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(31—35)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(36—40)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 71,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "闪电抗性 +(41—45)%",
+      "id": "normal-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 1000,
+      "level": 82,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "混沌抗性 +(4—7)%",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 250,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "混沌抗性 +(8—11)%",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 250,
+      "level": 30,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "混沌抗性 +(12—15)%",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 250,
+      "level": 44,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "混沌抗性 +(16—19)%",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 250,
+      "level": 56,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "混沌抗性 +(20—23)%",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 250,
+      "level": 68,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "混沌抗性 +(24—27)%",
+      "id": "normal-ChaosResistance-chaos_resistance-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 250,
+      "level": 81,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(10—19) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(20—29) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 6,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(30—39) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(40—59) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 24,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(60—69) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 33,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(70—84) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 38,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(85—99) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 46,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(100—119) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 54,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(120—149) 生命上限",
+      "id": "normal-IncreasedLife-resource-life",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(10—14) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(15—24) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 6,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(25—34) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(35—54) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 25,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(55—64) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 33,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(65—79) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 38,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(80—89) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 46,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(90—104) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 54,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(105—124) 魔力上限",
+      "id": "normal-IncreasedMana-resource-mana",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 1000,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(16—27) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(28—56) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 8,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(57—77) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(78—98) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 25,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(99—127) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 33,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(128—159) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 46,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(160—190) 护甲",
+      "id": "normal-BaseLocalDefences-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 54,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (15—26)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 2,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (27—42)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (43—55)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 35,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (56—67)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 46,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (68—79)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 54,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (80—91)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (92—100)%",
+      "id": "normal-DefencesPercent-defences-armour",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 1000,
+      "level": 65,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (6—13)%+(8—13) 晕眩阈值",
+      "id": "normal-DefencesPercentAndStunThreshold-",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1000,
+      "level": 10,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (14—20)%+(14—24) 晕眩阈值",
+      "id": "normal-DefencesPercentAndStunThreshold-",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1000,
+      "level": 19,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (21—26)%+(25—40) 晕眩阈值",
+      "id": "normal-DefencesPercentAndStunThreshold-",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1000,
+      "level": 38,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (27—32)%+(41—63) 晕眩阈值",
+      "id": "normal-DefencesPercentAndStunThreshold-",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1000,
+      "level": 48,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (33—38)%+(64—94) 晕眩阈值",
+      "id": "normal-DefencesPercentAndStunThreshold-",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1000,
+      "level": 63,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "护甲提高 (39—42)%+(95—136) 晕眩阈值",
+      "id": "normal-DefencesPercentAndStunThreshold-",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1000,
+      "level": 74,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "属性需求降低 15%",
+      "id": "normal-LocalAttributeRequirements-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 750,
+      "level": 24,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "属性需求降低 20%",
+      "id": "normal-LocalAttributeRequirements-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 750,
+      "level": 32,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "属性需求降低 25%",
+      "id": "normal-LocalAttributeRequirements-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 750,
+      "level": 40,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "属性需求降低 30%",
+      "id": "normal-LocalAttributeRequirements-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 750,
+      "level": 52,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "属性需求降低 35%",
+      "id": "normal-LocalAttributeRequirements-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 750,
+      "level": 60,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(6—11) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(12—29) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 8,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(30—49) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 15,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(50—72) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 22,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(73—97) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 29,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(98—124) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 36,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(125—163) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 45,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(164—206) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 54,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(207—253) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 63,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(254—304) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 72,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(305—352) 晕眩阈值",
+      "id": "normal-StunThreshold-",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 800,
+      "level": 80,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "移动速度提高 10%",
+      "id": "normal-MovementVelocity-speed",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "移动速度提高 15%",
+      "id": "normal-MovementVelocity-speed",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1000,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "移动速度提高 20%",
+      "id": "normal-MovementVelocity-speed",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1000,
+      "level": 33,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "移动速度提高 25%",
+      "id": "normal-MovementVelocity-speed",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1000,
+      "level": 46,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "移动速度提高 30%",
+      "id": "normal-MovementVelocity-speed",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1000,
+      "level": 65,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "移动速度提高 35%",
+      "id": "normal-MovementVelocity-speed",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1000,
+      "level": 82,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (1—2)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (2.1—3)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 5,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (3.1—4)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 11,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (4.1—6)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 17,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (6.1—9)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 26,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (9.1—13)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 35,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (13.1—18)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 47,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "生命每秒再生 (18.1—23)",
+      "id": "normal-LifeRegeneration-flat_life_regen-resource-life",
+      "isPrefix": false,
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "dropChance": 1000,
+      "level": 58,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "物品稀有度提高 (6—10)%",
+      "id": "normal-ItemFoundRarityIncrease-drop",
+      "isPrefix": false,
+      "tags": [
+        "drop"
+      ],
+      "dropChance": 1000,
+      "level": 3,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "物品稀有度提高 (11—14)%",
+      "id": "normal-ItemFoundRarityIncrease-drop",
+      "isPrefix": false,
+      "tags": [
+        "drop"
+      ],
+      "dropChance": 1000,
+      "level": 24,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "物品稀有度提高 (15—18)%",
+      "id": "normal-ItemFoundRarityIncrease-drop",
+      "isPrefix": false,
+      "tags": [
+        "drop"
+      ],
+      "dropChance": 1000,
+      "level": 40,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被感电的持续时间降低 (36—40)%",
+      "id": "normal-ReducedAilmentDuration-elemental-lightning-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 20,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被感电的持续时间降低 (41—45)%",
+      "id": "normal-ReducedAilmentDuration-elemental-lightning-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 36,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被感电的持续时间降低 (46—50)%",
+      "id": "normal-ReducedAilmentDuration-elemental-lightning-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 49,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被感电的持续时间降低 (51—55)%",
+      "id": "normal-ReducedAilmentDuration-elemental-lightning-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 63,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被感电的持续时间降低 (56—60)%",
+      "id": "normal-ReducedAilmentDuration-elemental-lightning-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 75,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冰缓的持续时间降低 (36—40)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 20,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冰缓的持续时间降低 (41—45)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 36,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冰缓的持续时间降低 (46—50)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 49,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冰缓的持续时间降低 (51—55)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 63,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冰缓的持续时间降低 (56—60)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 75,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冻结的持续时间降低 (36—40)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 20,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冻结的持续时间降低 (41—45)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 36,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冻结的持续时间降低 (46—50)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 49,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冻结的持续时间降低 (51—55)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 63,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "你被冻结的持续时间降低 (56—60)%",
+      "id": "normal-ReducedAilmentDuration-elemental-cold-ailment",
+      "isPrefix": false,
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "dropChance": 500,
+      "level": 75,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(14—19)% 的护甲同样作用于元素伤害",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "isPrefix": false,
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "dropChance": 1000,
+      "level": 1,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(20—25)% 的护甲同样作用于元素伤害",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "isPrefix": false,
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "dropChance": 1000,
+      "level": 16,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(26—31)% 的护甲同样作用于元素伤害",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "isPrefix": false,
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "dropChance": 1000,
+      "level": 36,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(32—37)% 的护甲同样作用于元素伤害",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "isPrefix": false,
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "dropChance": 1000,
+      "level": 48,
+      "currency": ""
+    },
+    {
+      "type": "normal",
+      "name": "+(38—43)% 的护甲同样作用于元素伤害",
+      "id": "normal-ArmourAppliesToElementalDamage-defences-armour-elemental",
+      "isPrefix": false,
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "dropChance": 1000,
+      "level": 66,
+      "currency": ""
+    }
+  ],
+  "desecrated": [
+    {
+      "type": "desecrated",
+      "name": "你被点燃的持续时间降低 (20—30)%",
+      "id": "desecrated-ReducedSelfIgniteDuration-unveiled_mod-amanamu_mod-elemental-fire-ailment",
+      "isPrefix": false,
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "阿曼娜姆之"
+    },
+    {
+      "type": "desecrated",
+      "name": "+(9—15) 力量和智慧",
+      "id": "desecrated-Strength-unveiled_mod-amanamu_mod-attribute",
+      "isPrefix": false,
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "attribute"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "阿曼娜姆之"
+    },
+    {
+      "type": "desecrated",
+      "name": "闪避翻滚距离 +(0.1—0.2) 米",
+      "id": "desecrated-DodgeRoll-unveiled_mod-amanamu_mod",
+      "isPrefix": false,
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "阿曼娜姆之"
+    },
+    {
+      "type": "desecrated",
+      "name": "你受到的异常状态的减速强度降低 (12—20)%",
+      "id": "desecrated-SlowPotency-unveiled_mod-amanamu_mod",
+      "isPrefix": false,
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "阿曼娜姆之"
+    },
+    {
+      "type": "desecrated",
+      "name": "+(13—17)% 火焰与混沌抗性",
+      "id": "desecrated-FireAndChaosDamageResistance-chaos_resistance-elemental_resistance-fire_resistance-unveiled_mod-amanamu_mod-elemental-fire-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "unveiled_mod",
+        "amanamu_mod",
+        "elemental",
+        "fire",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "阿曼娜姆之"
+    },
+    {
+      "type": "desecrated",
+      "name": "+(13—17)% 冰霜与混沌抗性",
+      "id": "desecrated-ColdAndChaosDamageResistance-chaos_resistance-cold_resistance-elemental_resistance-unveiled_mod-kurgal_mod-elemental-cold-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "cold_resistance",
+        "elemental_resistance",
+        "unveiled_mod",
+        "kurgal_mod",
+        "elemental",
+        "cold",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "古加尔之"
+    },
+    {
+      "type": "desecrated",
+      "name": "+(9—15) 敏捷和智慧",
+      "id": "desecrated-Dexterity-unveiled_mod-kurgal_mod-attribute",
+      "isPrefix": false,
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "attribute"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "古加尔之"
+    },
+    {
+      "type": "desecrated",
+      "name": "静止时魔力回复速度提高 (40—50)%",
+      "id": "desecrated-ManaRegeneration-resource-unveiled_mod-kurgal_mod-mana",
+      "isPrefix": false,
+      "tags": [
+        "resource",
+        "unveiled_mod",
+        "kurgal_mod",
+        "mana"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "古加尔之"
+    },
+    {
+      "type": "desecrated",
+      "name": "若你近期使用过闪避翻滚，魔力消耗效能提高 (8—12)%",
+      "id": "desecrated-ManaCostEfficiency-resource-unveiled_mod-kurgal_mod-mana",
+      "isPrefix": false,
+      "tags": [
+        "resource",
+        "unveiled_mod",
+        "kurgal_mod",
+        "mana"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "古加尔之"
+    },
+    {
+      "type": "desecrated",
+      "name": "受到流血的持续时间降低 (20—30)%",
+      "id": "desecrated-ReducedAilmentDuration-bleed-unveiled_mod-kurgal_mod-physical-ailment",
+      "isPrefix": false,
+      "tags": [
+        "bleed",
+        "unveiled_mod",
+        "kurgal_mod",
+        "physical",
+        "ailment"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "古加尔之"
+    },
+    {
+      "type": "desecrated",
+      "name": "移动时生命再生速度提高 (40—50)%",
+      "id": "desecrated-LifeRegenerationPlusPercentWhileMoving-resource-unveiled_mod-ulaman_mod-life",
+      "isPrefix": false,
+      "tags": [
+        "resource",
+        "unveiled_mod",
+        "ulaman_mod",
+        "life"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "乌拉曼之"
+    },
+    {
+      "type": "desecrated",
+      "name": "+(9—15) 力量和敏捷",
+      "id": "desecrated-Strength-unveiled_mod-ulaman_mod-attribute",
+      "isPrefix": false,
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "attribute"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "乌拉曼之"
+    },
+    {
+      "type": "desecrated",
+      "name": "腐化之血无法施加于你",
+      "id": "desecrated-CorruptedBlood-bleed-unveiled_mod-ulaman_mod-physical-ailment",
+      "isPrefix": false,
+      "tags": [
+        "bleed",
+        "unveiled_mod",
+        "ulaman_mod",
+        "physical",
+        "ailment"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "乌拉曼之"
+    },
+    {
+      "type": "desecrated",
+      "name": "你受到的中毒持续时间降低 (20—30)%",
+      "id": "desecrated-ReducedAilmentDuration-poison-unveiled_mod-ulaman_mod-chaos-ailment",
+      "isPrefix": false,
+      "tags": [
+        "poison",
+        "unveiled_mod",
+        "ulaman_mod",
+        "chaos",
+        "ailment"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "乌拉曼之"
+    },
+    {
+      "type": "desecrated",
+      "name": "+(13—17)% 闪电与混沌抗性",
+      "id": "desecrated-LightningAndChaosDamageResistance-chaos_resistance-elemental_resistance-lightning_resistance-unveiled_mod-ulaman_mod-elemental-lightning-chaos-resistance",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "elemental_resistance",
+        "lightning_resistance",
+        "unveiled_mod",
+        "ulaman_mod",
+        "elemental",
+        "lightning",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 1,
+      "level": 65,
+      "currency": "乌拉曼之"
+    },
+    {
+      "type": "desecrated",
+      "name": "亵渎词条未解密",
+      "id": "placeholder-1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": false,
+      "currency": ""
+    },
+    {
+      "type": "desecrated",
+      "name": "亵渎词条未解密",
+      "id": "placeholder-2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": false,
+      "currency": ""
+    }
+  ],
+  "essence": [
+    {
+      "type": "essence",
+      "name": "+(30—39) 生命上限",
+      "id": "essence-IncreasedLife-resource-life-1",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级身躯精华"
+    },
+    {
+      "type": "essence",
+      "name": "+(25—34) 魔力上限",
+      "id": "essence-IncreasedMana-resource-mana-1",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级心灵精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (27—42)%",
+      "id": "essence-DefencesPercent-defences-armour-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (27—42)%",
+      "id": "essence-DefencesPercent-defences-evasion-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "evasion"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (27—42)%",
+      "id": "essence-DefencesPercent-defences-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (27—42)%",
+      "id": "essence-DefencesPercent-defences-armour-evasion-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour",
+        "evasion"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (27—42)%",
+      "id": "essence-DefencesPercent-defences-armour-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (27—42)%",
+      "id": "essence-DefencesPercent-defences-evasion-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "evasion",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "混沌抗性 +(4—7)%",
+      "id": "essence-ChaosResistance-chaos_resistance-chaos-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 12,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级摧灭精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Strength-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Dexterity-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(9—12)",
+      "id": "essence-Intelligence-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 8,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "+(70—84) 生命上限",
+      "id": "essence-IncreasedLife-resource-life-1",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 0,
+      "level": 30,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "身躯精华"
+    },
+    {
+      "type": "essence",
+      "name": "+(65—79) 魔力上限",
+      "id": "essence-IncreasedMana-resource-mana-1",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 0,
+      "level": 30,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "心灵精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (56—67)%",
+      "id": "essence-DefencesPercent-defences-armour-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (56—67)%",
+      "id": "essence-DefencesPercent-defences-evasion-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "evasion"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (56—67)%",
+      "id": "essence-DefencesPercent-defences-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (56—67)%",
+      "id": "essence-DefencesPercent-defences-armour-evasion-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour",
+        "evasion"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (56—67)%",
+      "id": "essence-DefencesPercent-defences-armour-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (56—67)%",
+      "id": "essence-DefencesPercent-defences-evasion-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "evasion",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强化精华"
+    },
+    {
+      "type": "essence",
+      "name": "混沌抗性 +(8—11)%",
+      "id": "essence-ChaosResistance-chaos_resistance-chaos-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 24,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "摧灭精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Strength-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Dexterity-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(17—20)",
+      "id": "essence-Intelligence-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 26,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "+(85—99) 生命上限",
+      "id": "essence-IncreasedLife-resource-life-1",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效身躯精华"
+    },
+    {
+      "type": "essence",
+      "name": "+(80—89) 魔力上限",
+      "id": "essence-IncreasedMana-resource-mana-1",
+      "isPrefix": true,
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效心灵精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (68—79)%",
+      "id": "essence-DefencesPercent-defences-armour-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour"
+      ],
+      "dropChance": 0,
+      "level": 43,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效增强精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (68—79)%",
+      "id": "essence-DefencesPercent-defences-evasion-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "evasion"
+      ],
+      "dropChance": 0,
+      "level": 43,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效增强精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (68—79)%",
+      "id": "essence-DefencesPercent-defences-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 43,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效增强精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (68—79)%",
+      "id": "essence-DefencesPercent-defences-armour-evasion-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour",
+        "evasion"
+      ],
+      "dropChance": 0,
+      "level": 43,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效增强精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (68—79)%",
+      "id": "essence-DefencesPercent-defences-armour-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 43,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效增强精华"
+    },
+    {
+      "type": "essence",
+      "name": "护甲，闪避与能量护盾提高 (68—79)%",
+      "id": "essence-DefencesPercent-defences-evasion-energy_shield-1",
+      "isPrefix": true,
+      "tags": [
+        "defences",
+        "evasion",
+        "energy_shield"
+      ],
+      "dropChance": 0,
+      "level": 43,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效增强精华"
+    },
+    {
+      "type": "essence",
+      "name": "混沌抗性 +(16—19)%",
+      "id": "essence-ChaosResistance-chaos_resistance-chaos-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效摧灭精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Strength-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Dexterity-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "力量、敏捷或智慧 +(25—27)",
+      "id": "essence-Intelligence-attribute-2",
+      "isPrefix": false,
+      "tags": [
+        "attribute"
+      ],
+      "dropChance": 0,
+      "level": 44,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效永恒精华"
+    },
+    {
+      "type": "essence",
+      "name": "火焰抗性 +(11—15)%",
+      "id": "essence-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 9,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级绝缘精华"
+    },
+    {
+      "type": "essence",
+      "name": "火焰抗性 +(21—25)%",
+      "id": "essence-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 28,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "绝缘精华"
+    },
+    {
+      "type": "essence",
+      "name": "火焰抗性 +(31—35)%",
+      "id": "essence-FireResistance-elemental_resistance-fire_resistance-elemental-fire-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效绝缘精华"
+    },
+    {
+      "type": "essence",
+      "name": "冰霜抗性 +(11—15)%",
+      "id": "essence-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 11,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级熔解精华"
+    },
+    {
+      "type": "essence",
+      "name": "冰霜抗性 +(21—25)%",
+      "id": "essence-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 30,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "熔解精华"
+    },
+    {
+      "type": "essence",
+      "name": "冰霜抗性 +(31—35)%",
+      "id": "essence-ColdResistance-cold_resistance-elemental_resistance-elemental-cold-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效熔解精华"
+    },
+    {
+      "type": "essence",
+      "name": "闪电抗性 +(11—15)%",
+      "id": "essence-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 10,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级接地精华"
+    },
+    {
+      "type": "essence",
+      "name": "闪电抗性 +(21—25)%",
+      "id": "essence-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 29,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "接地精华"
+    },
+    {
+      "type": "essence",
+      "name": "闪电抗性 +(31—35)%",
+      "id": "essence-LightningResistance-elemental_resistance-lightning_resistance-elemental-lightning-resistance-2",
+      "isPrefix": false,
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "dropChance": 0,
+      "level": 48,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效接地精华"
+    },
+    {
+      "type": "essence",
+      "name": "物品稀有度提高 (6—10)%",
+      "id": "essence-ItemFoundRarityIncrease-drop-2",
+      "isPrefix": false,
+      "tags": [
+        "drop"
+      ],
+      "dropChance": 0,
+      "level": 2,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "次级丰裕精华"
+    },
+    {
+      "type": "essence",
+      "name": "物品稀有度提高 (11—14)%",
+      "id": "essence-ItemFoundRarityIncrease-drop-2",
+      "isPrefix": false,
+      "tags": [
+        "drop"
+      ],
+      "dropChance": 0,
+      "level": 19,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "丰裕精华"
+    },
+    {
+      "type": "essence",
+      "name": "物品稀有度提高 (15—18)%",
+      "id": "essence-ItemFoundRarityIncrease-drop-2",
+      "isPrefix": false,
+      "tags": [
+        "drop"
+      ],
+      "dropChance": 0,
+      "level": 32,
+      "isAlloy": false,
+      "removes": false,
+      "currency": "强效丰裕精华"
+    },
+    {
+      "type": "essence",
+      "name": "移动速度提高 30%",
+      "id": "essence-MovementVelocity-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 0,
+      "level": 52,
+      "isAlloy": false,
+      "removes": true,
+      "currency": "浮夸精华"
+    },
+    {
+      "type": "essence",
+      "name": "镶嵌的增幅器物品效果提高 60%",
+      "id": "essence-SoulCore--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true,
+      "currency": "极恐精华"
+    },
+    {
+      "type": "essence",
+      "name": "深渊领主的印记",
+      "id": "essence-EssenceAbyss--1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true,
+      "currency": "深渊精华"
+    },
+    {
+      "type": "essence",
+      "name": "深渊领主的印记",
+      "id": "essence-EssenceAbyss--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 0,
+      "isAlloy": false,
+      "removes": true,
+      "currency": "深渊精华"
+    }
+  ],
+  "alloy": [
+    {
+      "type": "alloy",
+      "name": "临时召唤生物技能的召唤生物上限 +(1—2)",
+      "id": "essence-TemporaryMinionLimit-minion-2",
+      "isPrefix": false,
+      "tags": [
+        "minion"
+      ],
+      "dropChance": 0,
+      "level": 20,
+      "isAlloy": true,
+      "removes": true,
+      "currency": "扩展合金"
+    },
+    {
+      "type": "alloy",
+      "name": "技能效果持续时间提高 (15—19)%",
+      "id": "essence-SkillEffectDuration--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": true,
+      "removes": true,
+      "currency": "飓风合金"
+    },
+    {
+      "type": "alloy",
+      "name": "+(10—15) 精魂",
+      "id": "essence-BaseSpirit--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 0,
+      "level": 36,
+      "isAlloy": true,
+      "removes": true,
+      "currency": "神秘合金"
+    },
+    {
+      "type": "alloy",
+      "name": "符文结界提高 (24—30)%",
+      "id": "essence-LocalRunicWardPercent--1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 0,
+      "level": 20,
+      "isAlloy": true,
+      "removes": true,
+      "currency": "君王合金"
+    }
+  ],
+  "destruction": [],
+  "marksman": [],
+  "decay": [],
+  "chronomancy": [
+    {
+      "type": "chronomancy",
+      "name": "技能效果持续时间提高 (15—19)%",
+      "id": "misc-SkillEffectDuration--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 36,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "技能效果持续时间提高 (20—29)%",
+      "id": "misc-SkillEffectDuration--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 44,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "技能效果持续时间提高 (30—40)%",
+      "id": "misc-SkillEffectDuration--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "冷却回复速度提高 (12—17)%",
+      "id": "misc-CooldownRecovery--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 36,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "冷却回复速度提高 (18—23)%",
+      "id": "misc-CooldownRecovery--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 44,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "冷却回复速度提高 (24—30)%",
+      "id": "misc-CooldownRecovery--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "移动速度提高 (24—26)%你受到的异常状态的减速强度降低 (10—15)%",
+      "id": "misc-MovementVelocity-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1,
+      "level": 52,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "移动速度提高 (27—29)%你受到的异常状态的减速强度降低 (16—20)%",
+      "id": "misc-MovementVelocity-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1,
+      "level": 56,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "移动速度提高 (30—32)%你受到的异常状态的减速强度降低 (21—25)%",
+      "id": "misc-MovementVelocity-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "奔跑时移动速度提高 (10—14)%",
+      "id": "misc-MovementVelocityWhileSprinting-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1,
+      "level": 36,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "奔跑时移动速度提高 (17—23)%",
+      "id": "misc-MovementVelocityWhileSprinting-speed-1",
+      "isPrefix": true,
+      "tags": [
+        "speed"
+      ],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "闪避翻滚距离 +(0.3—0.4) 米",
+      "id": "misc-DodgeRoll--1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1,
+      "level": 36,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "闪避翻滚距离 +(0.4—0.5) 米",
+      "id": "misc-DodgeRoll--1",
+      "isPrefix": true,
+      "tags": [],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "Uhtred's"
+    },
+    {
+      "type": "chronomancy",
+      "name": "技能有 (7—10)% 的几率不移除能量球，但仍视作消耗了它们",
+      "id": "misc-ChargeChanceToNotConsume--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 36,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "技能有 (11—15)% 的几率不移除能量球，但仍视作消耗了它们",
+      "id": "misc-ChargeChanceToNotConsume--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "你身上的减益消失速度加快 (50—69)%",
+      "id": "misc-DebuffTime--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 36,
+      "currency": "of Chronomancy"
+    },
+    {
+      "type": "chronomancy",
+      "name": "你身上的减益消失速度加快 (70—89)%",
+      "id": "misc-DebuffTime--2",
+      "isPrefix": false,
+      "tags": [],
+      "dropChance": 1,
+      "level": 62,
+      "currency": "of Chronomancy"
+    }
+  ],
+  "soul": [],
+  "berserking": []
+}

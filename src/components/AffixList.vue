@@ -97,7 +97,14 @@ const textPrefix = (affix: Affix) => {
   if (affix.type === 'desecrated') return '深渊'
   if (affix.type === 'essence') return '精华'
   if (affix.type === 'alloy') return '合金'
-  if (affix.type === 'destruction' || affix.type === 'marksman' || affix.type === 'decay')
+  if (
+    affix.type === 'destruction' ||
+    affix.type === 'marksman' ||
+    affix.type === 'decay' ||
+    affix.type === 'chronomancy' ||
+    affix.type === 'soul' ||
+    affix.type === 'berserking'
+  )
     return '增幅'
   return 'T' + getTier(affix)
 }

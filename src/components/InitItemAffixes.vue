@@ -35,7 +35,7 @@
       v-if="itemStore.itemAffixesPools.marksman.length"
       class="collapse-wrapper"
       :value="5"
-      label="射手词条"
+      label="神射手词条"
       :destroy-on-hide="false"
     >
       <template #panel>
@@ -51,6 +51,39 @@
     >
       <template #panel>
         <AffixesPool type="decay" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel
+      v-if="itemStore.itemAffixesPools.chronomancy.length"
+      class="collapse-wrapper"
+      :value="7"
+      label="塑时术师词条"
+      :destroy-on-hide="false"
+    >
+      <template #panel>
+        <AffixesPool type="chronomancy" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel
+      v-if="itemStore.itemAffixesPools.soul.length"
+      class="collapse-wrapper"
+      :value="8"
+      label="灵魂词条"
+      :destroy-on-hide="false"
+    >
+      <template #panel>
+        <AffixesPool type="soul" />
+      </template>
+    </t-tab-panel>
+    <t-tab-panel
+      v-if="itemStore.itemAffixesPools.berserking.length"
+      class="collapse-wrapper"
+      :value="9"
+      label="盛怒词条"
+      :destroy-on-hide="false"
+    >
+      <template #panel>
+        <AffixesPool type="berserking" />
       </template>
     </t-tab-panel>
   </t-tabs>

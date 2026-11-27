@@ -46,7 +46,10 @@ const handleSelect = (affix: Affix) => {
     affix.type === 'normal' ||
     affix.type === 'destruction' ||
     affix.type === 'marksman' ||
-    affix.type === 'decay'
+    affix.type === 'decay' ||
+    affix.type === 'chronomancy' ||
+    affix.type === 'soul' ||
+    affix.type === 'berserking'
   ) {
     const target = itemStore.statusOf(affix)
 

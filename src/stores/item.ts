@@ -23,6 +23,9 @@ const createInitItem = (type: ItemType = 'bow'): Item => ({
 export const ITEM_TYPE_MAP: Record<ItemType, string> = {
   bow: '弓',
   gloves: '手套',
+  boots: '鞋子',
+  armours: '衣服',
+  helmets: '头盔',
 }
 
 export const ITEM_RARITY_MAP: Record<ItemRarity, string> = {
@@ -66,6 +69,9 @@ export const useItemStore = defineStore('item', () => {
         destruction: [],
         marksman: [],
         decay: [],
+        chronomancy: [],
+        soul: [],
+        berserking: [],
       } as DataFile)
 
     const normal = pools.normal.filter((a) => a.level <= item.value.level)
@@ -75,6 +81,9 @@ export const useItemStore = defineStore('item', () => {
     const destruction = pools.destruction.filter((a) => a.level <= item.value.level)
     const marksman = pools.marksman.filter((a) => a.level <= item.value.level)
     const decay = pools.decay.filter((a) => a.level <= item.value.level)
+    const chronomancy = pools.chronomancy.filter((a) => a.level <= item.value.level)
+    const soul = pools.soul.filter((a) => a.level <= item.value.level)
+    const berserking = pools.berserking.filter((a) => a.level <= item.value.level)
 
     return {
       normal,
@@ -84,7 +93,21 @@ export const useItemStore = defineStore('item', () => {
       destruction,
       marksman,
       decay,
-      all: [...normal, ...desecrated, ...essence, ...alloy, ...destruction, ...marksman, ...decay],
+      chronomancy,
+      soul,
+      berserking,
+      all: [
+        ...normal,
+        ...desecrated,
+        ...essence,
+        ...alloy,
+        ...destruction,
+        ...marksman,
+        ...decay,
+        ...chronomancy,
+        ...soul,
+        ...berserking,
+      ],
     }
   })
 
