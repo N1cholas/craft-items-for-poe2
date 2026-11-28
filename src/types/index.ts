@@ -129,7 +129,7 @@ export type Affix = {
 }
 
 export type ItemType =
-  'bow' | 'gloves' | 'boots' | 'armours' | 'helmets' | 'rings' | 'amulets' | 'ruby'
+  'bow' | 'gloves' | 'boots' | 'armours' | 'helmets' | 'rings' | 'amulets' | 'ruby' | 'belts'
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {
@@ -180,6 +180,7 @@ export const ITEM_TYPE_OPTIONS: Record<ItemType, { value: ItemType; label: strin
   rings: { value: 'rings', label: '戒指' },
   amulets: { value: 'amulets', label: '项链' },
   ruby: { value: 'ruby', label: '红玉' },
+  belts: { value: 'belts', label: '腰带' },
 }
 
 export const ITEM_RARITY_OPTIONS: Record<ItemRarity, { value: ItemRarity; label: string }> = {
@@ -206,5 +207,5 @@ export const TYPE_TEXT: Record<AffixType, string> = {
 }
 
 export const isRingAmuletsBelt = (type: ItemType) => {
-  return type === 'rings' || type === 'amulets'
+  return type === 'rings' || type === 'amulets' || type === 'belts'
 }

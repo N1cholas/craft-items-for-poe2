@@ -7,6 +7,7 @@ import helmetsJSON from '@/data/done/helmets.json'
 import ringsJSON from '@/data/done/rings.json'
 import amuletsJSON from '@/data/done/amulets.json'
 import rubyJSON from '@/data/done/ruby.json'
+import beltsJSON from '@/data/done/belts.json'
 import type { DataFile, ItemType } from '@/types'
 
 export const useDataStore = defineStore('data', () => {
@@ -20,6 +21,7 @@ export const useDataStore = defineStore('data', () => {
       rings: ringsJSON as DataFile,
       amulets: amuletsJSON as DataFile,
       ruby: rubyJSON as DataFile,
+      belts: beltsJSON as DataFile,
     }) as [ItemType, DataFile][],
   )
 
