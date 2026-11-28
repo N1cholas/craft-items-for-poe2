@@ -22,9 +22,11 @@ const disabled = computed(
 
 // 富豪石
 const handleClick = () => {
-  let pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
-  const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
+  let pool = itemStore.itemAffixesPools.normal
+    .filter((a) => a.level >= affixMinLevel)
+    .concat(itemStore.additionalAffixes)
 
+  const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
   pool = pool.filter((a) => !existIds.has(a.id))
 
   const picked = randomByWeight(pool, (a) => a.dropChance)

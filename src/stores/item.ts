@@ -1,14 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import {
-  type Affix,
-  type AffixStatus,
-  type DataFile,
-  type Item,
-  type ItemType,
-  type Socket,
-} from '@/types'
+import { type Affix, type AffixStatus, type DataFile, type Item, type ItemType } from '@/types'
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
   type,
@@ -251,18 +244,28 @@ export const useItemStore = defineStore('item', () => {
   const statusOf = (affix: Affix) => item.value.affixesMap.get(affix.id)
 
   const additionalAffixes = computed(() => {
-    const ADDITIONAL_AFFIX_KEYS: (keyof Omit<Socket, 'increaseCrafted' | 'increaseSuffix'>)[] = [
-      'destruction',
-      'marksman',
-      'decay',
-      'chronomancy',
-      'soul',
-      'berserking',
-    ]
+    const res = []
 
-    return ADDITIONAL_AFFIX_KEYS.filter((key) => item.value.socket[key]).flatMap(
-      (key) => itemAffixesPools.value[key],
-    )
+    if (item.value.socket.destruction) {
+      res.push(...itemAffixesPools.value.destruction)
+    }
+    if (item.value.socket.marksman) {
+      res.push(...itemAffixesPools.value.marksman)
+    }
+    if (item.value.socket.decay) {
+      res.push(...itemAffixesPools.value.decay)
+    }
+    if (item.value.socket.chronomancy) {
+      res.push(...itemAffixesPools.value.chronomancy)
+    }
+    if (item.value.socket.soul) {
+      res.push(...itemAffixesPools.value.soul)
+    }
+    if (item.value.socket.berserking) {
+      res.push(...itemAffixesPools.value.berserking)
+    }
+
+    return res
   })
 
   return {

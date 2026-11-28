@@ -36,7 +36,9 @@ const handleClick = () => {
 
   itemStore.removeAffix(pickedRemoveAffix)
 
-  let pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
+  let pool = itemStore.itemAffixesPools.normal
+    .filter((a) => a.level >= affixMinLevel)
+    .concat(itemStore.additionalAffixes)
 
   const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
   existIds.add(pickedRemoveAffix.id)

@@ -46,13 +46,15 @@ const pool = computed(() => {
   const placeholder = placeholderAffix.value
   if (!placeholder) return []
 
-  return itemStore.itemAffixesPools.normal.filter(
-    (a) =>
-      a.level >= itemStore.item.unrevealed.min &&
-      a.level <= itemStore.item.unrevealed.max &&
-      !existIds.has(a.id) &&
-      a.isPrefix === placeholder.isPrefix,
-  )
+  return itemStore.itemAffixesPools.normal
+    .filter(
+      (a) =>
+        a.level >= itemStore.item.unrevealed.min &&
+        a.level <= itemStore.item.unrevealed.max &&
+        a.isPrefix === placeholder.isPrefix,
+    )
+    .concat(itemStore.additionalAffixes)
+    .filter((a) => !existIds.has(a.id))
 })
 
 const handleClick = () => {

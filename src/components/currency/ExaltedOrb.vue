@@ -26,7 +26,9 @@ const disabled = computed(
 
 // 崇高石
 const handleClick = () => {
-  let pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
+  let pool = itemStore.itemAffixesPools.normal
+    .filter((a) => a.level >= affixMinLevel)
+    .concat(itemStore.additionalAffixes)
 
   const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
   pool = pool.filter((a) => !existIds.has(a.id))

@@ -22,9 +22,11 @@ const disabled = computed(
 
 // 增幅石
 const handleClick = () => {
-  let pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
-  const existAffix = itemStore.itemAffixes?.[0]
+  let pool = itemStore.itemAffixesPools.normal
+    .filter((a) => a.level >= affixMinLevel)
+    .concat(itemStore.additionalAffixes)
 
+  const existAffix = itemStore.itemAffixes?.[0]
   if (existAffix) {
     pool = pool.filter((a) => a.id !== existAffix.id && a.isPrefix !== existAffix.isPrefix)
   }
