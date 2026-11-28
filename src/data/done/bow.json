@@ -1097,7 +1097,7 @@
         "physical",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 65,
       "currency": ""
     },
@@ -1157,7 +1157,7 @@
         "physical",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 65,
       "currency": ""
     },
@@ -1976,7 +1976,7 @@
         "amanamu_mod",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
@@ -1989,7 +1989,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
@@ -2007,7 +2007,7 @@
         "fire",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
@@ -2020,7 +2020,7 @@
         "unveiled_mod",
         "kurgal_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔的"
     },
@@ -2038,7 +2038,7 @@
         "cold",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔的"
     },
@@ -2051,7 +2051,7 @@
         "unveiled_mod",
         "kurgal_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔的"
     },
@@ -2064,7 +2064,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2077,7 +2077,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2090,7 +2090,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2103,7 +2103,7 @@
         "unveiled_mod",
         "kurgal_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -2116,7 +2116,7 @@
         "unveiled_mod",
         "kurgal_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -2130,7 +2130,7 @@
         "kurgal_mod",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -2143,7 +2143,7 @@
         "unveiled_mod",
         "ulaman_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -2156,7 +2156,7 @@
         "unveiled_mod",
         "ulaman_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -2171,7 +2171,7 @@
         "ulaman_mod",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -2189,7 +2189,7 @@
         "lightning",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼的"
     },
@@ -2202,7 +2202,7 @@
         "unveiled_mod",
         "ulaman_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼的"
     },
@@ -2243,7 +2243,7 @@
         "physical",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 6,
       "isAlloy": false,
       "removes": false,
@@ -2261,7 +2261,7 @@
         "fire",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 6,
       "isAlloy": false,
       "removes": false,
@@ -2279,7 +2279,7 @@
         "cold",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 6,
       "isAlloy": false,
       "removes": false,
@@ -2297,7 +2297,7 @@
         "lightning",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 6,
       "isAlloy": false,
       "removes": false,
@@ -2311,7 +2311,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 14,
       "isAlloy": false,
       "removes": false,
@@ -2326,7 +2326,7 @@
         "attack",
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2340,7 +2340,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2354,7 +2354,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2368,7 +2368,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2385,7 +2385,7 @@
         "physical",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2403,7 +2403,7 @@
         "fire",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2421,7 +2421,7 @@
         "cold",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2439,7 +2439,7 @@
         "lightning",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2453,7 +2453,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 28,
       "isAlloy": false,
       "removes": false,
@@ -2468,7 +2468,7 @@
         "attack",
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 17,
       "isAlloy": false,
       "removes": false,
@@ -2482,7 +2482,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -2496,7 +2496,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -2510,7 +2510,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -2527,7 +2527,7 @@
         "physical",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2545,7 +2545,7 @@
         "fire",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2563,7 +2563,7 @@
         "cold",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2581,7 +2581,7 @@
         "lightning",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2595,7 +2595,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 46,
       "isAlloy": false,
       "removes": false,
@@ -2609,7 +2609,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 46,
       "isAlloy": false,
       "removes": false,
@@ -2624,7 +2624,7 @@
         "attack",
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 24,
       "isAlloy": false,
       "removes": false,
@@ -2638,7 +2638,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2652,7 +2652,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2666,7 +2666,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2681,7 +2681,7 @@
         "attack",
         "critical"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 16,
       "isAlloy": false,
       "removes": false,
@@ -2696,7 +2696,7 @@
         "attack",
         "critical"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 24,
       "isAlloy": false,
       "removes": false,
@@ -2711,7 +2711,7 @@
         "attack",
         "critical"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 35,
       "isAlloy": false,
       "removes": false,
@@ -2727,7 +2727,7 @@
         "damage",
         "physical"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2744,7 +2744,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2761,7 +2761,7 @@
         "elemental",
         "cold"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2778,7 +2778,7 @@
         "elemental",
         "lightning"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2792,7 +2792,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2806,7 +2806,7 @@
       "tags": [
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2818,7 +2818,7 @@
       "id": "essence-EssenceAbyss--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -2830,7 +2830,7 @@
       "id": "essence-EssenceAbyss--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -2846,7 +2846,7 @@
       "tags": [
         "runic_ward"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 20,
       "isAlloy": true,
       "removes": true,
@@ -2861,7 +2861,7 @@
         "damage",
         "ailment"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": true,
       "removes": true,
@@ -2873,7 +2873,7 @@
       "id": "alloy-SoulCore--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 52,
       "isAlloy": true,
       "removes": true,
@@ -2888,7 +2888,7 @@
         "attack",
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 52,
       "isAlloy": true,
       "removes": true,
@@ -2900,7 +2900,7 @@
       "id": "alloy-Strength--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 52,
       "isAlloy": true,
       "removes": true,
@@ -2912,7 +2912,7 @@
       "id": "alloy-CurseEffectiveness--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 52,
       "isAlloy": true,
       "removes": true,
@@ -2928,7 +2928,7 @@
       "tags": [
         "physical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -2941,7 +2941,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -2954,7 +2954,7 @@
         "elemental",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -2967,7 +2967,7 @@
         "elemental",
         "cold"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -2979,7 +2979,7 @@
       "tags": [
         "elemental"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -2991,7 +2991,7 @@
       "tags": [
         "chaos"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -3004,7 +3004,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of Destruction"
     },
@@ -3016,7 +3016,7 @@
       "tags": [
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Thrud's"
     },
@@ -3028,7 +3028,7 @@
       "tags": [
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Thrud's"
     }

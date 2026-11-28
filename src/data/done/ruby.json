@@ -6,7 +6,7 @@
       "id": "normal-AreaOfEffect--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -19,7 +19,7 @@
         "defences",
         "armour"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -29,7 +29,7 @@
       "id": "normal-ArmourBreak--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -39,7 +39,7 @@
       "id": "normal-ArmourBreakDuration--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -52,7 +52,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -66,7 +66,7 @@
         "physical",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -81,7 +81,7 @@
         "attack",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -93,7 +93,7 @@
       "tags": [
         "block"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -105,7 +105,7 @@
       "tags": [
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -122,7 +122,7 @@
         "cold",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -135,7 +135,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -150,7 +150,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -165,7 +165,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -179,7 +179,7 @@
         "fire",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -195,7 +195,7 @@
         "fire",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -205,7 +205,7 @@
       "id": "normal-SkillEffectDuration--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -215,7 +215,7 @@
       "id": "normal-Knockback--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -228,7 +228,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -241,7 +241,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -254,7 +254,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -267,7 +267,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -279,7 +279,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -295,7 +295,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -305,7 +305,7 @@
       "id": "normal-MaximumRage--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -318,7 +318,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -330,7 +330,7 @@
       "tags": [
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -344,7 +344,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -357,7 +357,7 @@
         "physical",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -371,7 +371,7 @@
         "damage",
         "physical"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -383,7 +383,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -393,7 +393,7 @@
       "id": "normal-GainRage--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -405,7 +405,7 @@
       "tags": [
         "defences"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -415,7 +415,7 @@
       "id": "normal-StunDamageIncrease--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -425,7 +425,7 @@
       "id": "normal-IncreasedStunThreshold--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -442,7 +442,7 @@
         "attack",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -454,7 +454,7 @@
       "tags": [
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -466,7 +466,7 @@
       "tags": [
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -479,7 +479,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -491,7 +491,7 @@
       "tags": [
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -501,7 +501,7 @@
       "id": "normal-WarcryCooldownSpeed--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -513,7 +513,7 @@
       "tags": [
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -525,7 +525,7 @@
       "tags": [
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -539,7 +539,7 @@
         "physical",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -549,7 +549,7 @@
       "id": "normal-BannerValourGained--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -559,7 +559,7 @@
       "id": "normal-BannerArea--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -569,7 +569,7 @@
       "id": "normal-BannerDuration--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -581,7 +581,7 @@
       "tags": [
         "aura"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -593,7 +593,7 @@
       "tags": [
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -605,7 +605,7 @@
       "tags": [
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -617,7 +617,7 @@
       "tags": [
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     }
@@ -634,7 +634,7 @@
         "damage",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -649,7 +649,7 @@
         "armour",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -664,7 +664,7 @@
         "evasion",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -679,7 +679,7 @@
         "energy_shield",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -694,7 +694,7 @@
         "armour",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -709,7 +709,7 @@
         "evasion",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -724,7 +724,7 @@
         "energy_shield",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -740,7 +740,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -756,7 +756,7 @@
         "elemental",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -772,7 +772,7 @@
         "elemental",
         "cold"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -789,7 +789,7 @@
         "physical",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -802,7 +802,7 @@
         "unveiled_mod",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -819,7 +819,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -836,7 +836,7 @@
         "damage",
         "physical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -855,7 +855,7 @@
         "lightning",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -870,7 +870,7 @@
         "damage",
         "chaos"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -885,7 +885,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -898,7 +898,7 @@
         "unveiled_mod",
         "aura"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -914,7 +914,7 @@
         "cold",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -926,7 +926,7 @@
       "tags": [
         "unveiled_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -943,7 +943,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -960,7 +960,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -977,7 +977,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -994,7 +994,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -1010,7 +1010,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -1026,7 +1026,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -1042,7 +1042,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -1059,7 +1059,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -1076,7 +1076,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "暗光"
     },
@@ -1089,7 +1089,7 @@
         "unveiled_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "深渊之"
     },
@@ -1102,7 +1102,7 @@
         "unveiled_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "深渊之"
     },
@@ -1115,7 +1115,7 @@
         "unveiled_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "深渊之"
     },
@@ -1165,7 +1165,7 @@
         "defences",
         "armour"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "稀释的液化愤怒"
     },
@@ -1180,7 +1180,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "稀释的液化内疚"
     },
@@ -1194,7 +1194,7 @@
         "damage",
         "physical"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "稀释的液化贪婪"
     },
@@ -1207,7 +1207,7 @@
         "damage",
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "液化偏执"
     },
@@ -1220,7 +1220,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "液化嫉妒"
     },
@@ -1233,7 +1233,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "液化憎恶"
     },
@@ -1245,7 +1245,7 @@
       "tags": [
         "attack"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "液化绝望"
     },
@@ -1257,7 +1257,7 @@
       "tags": [
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "浓缩的液化恐惧"
     },
@@ -1267,7 +1267,7 @@
       "id": "liquid-MaximumRage--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "浓缩的液化痛苦"
     },
@@ -1283,7 +1283,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "浓缩的液化孤独"
     },
@@ -1293,7 +1293,7 @@
       "id": "liquid-JewelStatusOnHitWhileSocketed--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "强效的液化悲哀"
     },
@@ -1303,7 +1303,7 @@
       "id": "liquid-LocalPrefixSuffixEffect--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "强效的液化凶残"
     },
@@ -1313,7 +1313,7 @@
       "id": "liquid-LocalPrefixSuffixEffect--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "强效的液化凶残"
     },
@@ -1323,7 +1323,7 @@
       "id": "liquid-MaxPrefixMaxSuffix--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "强效的液化轻蔑"
     },
@@ -1333,7 +1333,7 @@
       "id": "liquid-MaxPrefixMaxSuffix--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "currency": "强效的液化轻蔑"
     }

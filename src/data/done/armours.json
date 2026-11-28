@@ -1937,7 +1937,7 @@
         "caster",
         "curse"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -1951,7 +1951,7 @@
         "amanamu_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -1964,7 +1964,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -1984,7 +1984,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2000,7 +2000,7 @@
         "life",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -2020,7 +2020,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -2034,7 +2034,7 @@
         "kurgal_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -2048,7 +2048,7 @@
         "ulaman_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -2062,7 +2062,7 @@
         "ulaman_mod",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -2082,7 +2082,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -2121,7 +2121,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2136,7 +2136,7 @@
         "defences",
         "armour"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2151,7 +2151,7 @@
         "defences",
         "evasion"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2166,7 +2166,7 @@
         "defences",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2182,7 +2182,7 @@
         "armour",
         "evasion"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2198,7 +2198,7 @@
         "armour",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2214,7 +2214,7 @@
         "evasion",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2230,7 +2230,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -2244,7 +2244,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2258,7 +2258,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2272,7 +2272,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -2287,7 +2287,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2302,7 +2302,7 @@
         "defences",
         "armour"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2317,7 +2317,7 @@
         "defences",
         "evasion"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2332,7 +2332,7 @@
         "defences",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2348,7 +2348,7 @@
         "armour",
         "evasion"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2364,7 +2364,7 @@
         "armour",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2380,7 +2380,7 @@
         "evasion",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -2396,7 +2396,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 24,
       "isAlloy": false,
       "removes": false,
@@ -2410,7 +2410,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -2424,7 +2424,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -2438,7 +2438,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -2453,7 +2453,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2468,7 +2468,7 @@
         "defences",
         "armour"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2483,7 +2483,7 @@
         "defences",
         "evasion"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2498,7 +2498,7 @@
         "defences",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2514,7 +2514,7 @@
         "armour",
         "evasion"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2530,7 +2530,7 @@
         "armour",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2546,7 +2546,7 @@
         "evasion",
         "energy_shield"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -2562,7 +2562,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2576,7 +2576,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2590,7 +2590,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2604,7 +2604,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -2622,7 +2622,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 9,
       "isAlloy": false,
       "removes": false,
@@ -2640,7 +2640,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 28,
       "isAlloy": false,
       "removes": false,
@@ -2658,7 +2658,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2676,7 +2676,7 @@
         "cold",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 11,
       "isAlloy": false,
       "removes": false,
@@ -2694,7 +2694,7 @@
         "cold",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 30,
       "isAlloy": false,
       "removes": false,
@@ -2712,7 +2712,7 @@
         "cold",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2730,7 +2730,7 @@
         "lightning",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 10,
       "isAlloy": false,
       "removes": false,
@@ -2748,7 +2748,7 @@
         "lightning",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 29,
       "isAlloy": false,
       "removes": false,
@@ -2766,7 +2766,7 @@
         "lightning",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -2781,7 +2781,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2796,7 +2796,7 @@
         "physical",
         "chaos"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2812,7 +2812,7 @@
         "damage",
         "physical"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 50,
       "isAlloy": false,
       "removes": true,
@@ -2824,7 +2824,7 @@
       "id": "essence-EssenceGrantedPassive--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -2836,7 +2836,7 @@
       "id": "essence-ReducedCriticalStrikeDamageTaken--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -2848,7 +2848,7 @@
       "id": "essence-EssenceAbyss--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -2860,7 +2860,7 @@
       "id": "essence-EssenceAbyss--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -2876,7 +2876,7 @@
       "tags": [
         "aura"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 20,
       "isAlloy": true,
       "removes": true,
@@ -2888,7 +2888,7 @@
       "id": "alloy-SlowPotency--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": true,
       "removes": true,
@@ -2900,7 +2900,7 @@
       "id": "alloy-LocalRunicWardPercent--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 20,
       "isAlloy": true,
       "removes": true,
@@ -2921,7 +2921,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -2934,7 +2934,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -2944,7 +2944,7 @@
       "id": "soul-MaximumSpiritIncreasePercent--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -2964,7 +2964,7 @@
         "chaos",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of the Soul"
     },
@@ -2977,7 +2977,7 @@
         "damage",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of the Soul"
     },
@@ -2995,7 +2995,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of the Soul"
     },
@@ -3013,7 +3013,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of the Soul"
     },
@@ -3031,7 +3031,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "of the Soul"
     },
@@ -3045,7 +3045,7 @@
         "life",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3059,7 +3059,7 @@
         "armour",
         "evasion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3073,7 +3073,7 @@
         "armour",
         "energy_shield"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3087,7 +3087,7 @@
         "evasion",
         "energy_shield"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3100,7 +3100,7 @@
         "defences",
         "armour"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3113,7 +3113,7 @@
         "defences",
         "evasion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3126,7 +3126,7 @@
         "defences",
         "energy_shield"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3142,7 +3142,7 @@
         "armour",
         "evasion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3158,7 +3158,7 @@
         "armour",
         "energy_shield"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3174,7 +3174,7 @@
         "evasion",
         "energy_shield"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3189,7 +3189,7 @@
         "mana",
         "armour"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3204,7 +3204,7 @@
         "mana",
         "evasion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     },
@@ -3219,7 +3219,7 @@
         "mana",
         "energy_shield"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "Medved's"
     }

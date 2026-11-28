@@ -1,7 +1,14 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import { type Affix, type AffixStatus, type DataFile, type Item, type ItemType } from '@/types'
+import {
+  type Affix,
+  type AffixStatus,
+  type DataFile,
+  type Item,
+  type ItemType,
+  type Socket,
+} from '@/types'
 
 const createInitItem = (type: ItemType = 'bow'): Item => ({
   type,
@@ -243,6 +250,21 @@ export const useItemStore = defineStore('item', () => {
 
   const statusOf = (affix: Affix) => item.value.affixesMap.get(affix.id)
 
+  const additionalAffixes = computed(() => {
+    const ADDITIONAL_AFFIX_KEYS: (keyof Omit<Socket, 'increaseCrafted' | 'increaseSuffix'>)[] = [
+      'destruction',
+      'marksman',
+      'decay',
+      'chronomancy',
+      'soul',
+      'berserking',
+    ]
+
+    return ADDITIONAL_AFFIX_KEYS.filter((key) => item.value.socket[key]).flatMap(
+      (key) => itemAffixesPools.value[key],
+    )
+  })
+
   return {
     item,
     itemAffixesPools,
@@ -257,5 +279,6 @@ export const useItemStore = defineStore('item', () => {
     itemAffixes,
     affixTierMap,
     statusOf,
+    additionalAffixes,
   }
 })

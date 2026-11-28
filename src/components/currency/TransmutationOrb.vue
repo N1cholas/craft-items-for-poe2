@@ -20,7 +20,9 @@ const disabled = computed(() => itemStore.item.rarity !== 'normal')
 
 // 蜕变石
 const handleClick = () => {
-  const pool = itemStore.itemAffixesPools.normal.filter((a) => a.level >= affixMinLevel)
+  const pool = itemStore.itemAffixesPools.normal
+    .concat(itemStore.additionalAffixes)
+    .filter((a) => a.level >= affixMinLevel)
 
   const picked = randomByWeight(pool, (a) => a.dropChance)
 

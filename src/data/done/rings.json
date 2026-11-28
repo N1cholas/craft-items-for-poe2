@@ -2811,7 +2811,7 @@
         "caster",
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 1,
       "currency": ""
     },
@@ -2825,7 +2825,7 @@
         "caster",
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 18,
       "currency": ""
     },
@@ -2839,7 +2839,7 @@
         "caster",
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 35,
       "currency": ""
     },
@@ -2853,7 +2853,7 @@
         "caster",
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 51,
       "currency": ""
     },
@@ -2867,7 +2867,7 @@
         "caster",
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 500,
       "level": 60,
       "currency": ""
     }
@@ -2884,7 +2884,7 @@
         "amanamu_mod",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
@@ -2900,7 +2900,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
@@ -2913,7 +2913,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆的"
     },
@@ -2928,7 +2928,7 @@
         "kurgal_mod",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔的"
     },
@@ -2944,7 +2944,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔的"
     },
@@ -2957,7 +2957,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2970,7 +2970,7 @@
         "unveiled_mod",
         "amanamu_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2985,7 +2985,7 @@
         "amanamu_mod",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -2999,7 +2999,7 @@
         "amanamu_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -3019,7 +3019,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "阿曼娜姆之"
     },
@@ -3036,7 +3036,7 @@
         "cold",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -3049,7 +3049,7 @@
         "unveiled_mod",
         "kurgal_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -3064,7 +3064,7 @@
         "kurgal_mod",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -3079,7 +3079,7 @@
         "kurgal_mod",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -3099,7 +3099,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -3113,7 +3113,7 @@
         "kurgal_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "古加尔之"
     },
@@ -3127,7 +3127,7 @@
         "ulaman_mod",
         "attribute"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -3147,7 +3147,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -3161,7 +3161,7 @@
         "ulaman_mod",
         "speed"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -3176,7 +3176,7 @@
         "ulaman_mod",
         "life"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼之"
     },
@@ -3189,7 +3189,7 @@
         "unveiled_mod",
         "ulaman_mod"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼的"
     },
@@ -3204,7 +3204,7 @@
         "ulaman_mod",
         "ailment"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "乌拉曼的"
     },
@@ -3243,7 +3243,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 4,
       "isAlloy": false,
       "removes": false,
@@ -3258,7 +3258,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -3274,7 +3274,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 12,
       "isAlloy": false,
       "removes": false,
@@ -3288,7 +3288,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -3302,7 +3302,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -3316,7 +3316,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 8,
       "isAlloy": false,
       "removes": false,
@@ -3331,7 +3331,7 @@
         "resource",
         "life"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 30,
       "isAlloy": false,
       "removes": false,
@@ -3346,7 +3346,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": false,
       "removes": false,
@@ -3362,7 +3362,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 24,
       "isAlloy": false,
       "removes": false,
@@ -3376,7 +3376,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -3390,7 +3390,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -3404,7 +3404,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 26,
       "isAlloy": false,
       "removes": false,
@@ -3419,7 +3419,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 43,
       "isAlloy": false,
       "removes": false,
@@ -3435,7 +3435,7 @@
         "chaos",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -3449,7 +3449,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -3463,7 +3463,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -3477,7 +3477,7 @@
       "tags": [
         "attribute"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": false,
@@ -3495,7 +3495,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 9,
       "isAlloy": false,
       "removes": false,
@@ -3513,7 +3513,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 28,
       "isAlloy": false,
       "removes": false,
@@ -3531,7 +3531,7 @@
         "fire",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -3549,7 +3549,7 @@
         "cold",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 11,
       "isAlloy": false,
       "removes": false,
@@ -3567,7 +3567,7 @@
         "cold",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 30,
       "isAlloy": false,
       "removes": false,
@@ -3585,7 +3585,7 @@
         "cold",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -3603,7 +3603,7 @@
         "lightning",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 10,
       "isAlloy": false,
       "removes": false,
@@ -3621,7 +3621,7 @@
         "lightning",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 29,
       "isAlloy": false,
       "removes": false,
@@ -3639,7 +3639,7 @@
         "lightning",
         "resistance"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 48,
       "isAlloy": false,
       "removes": false,
@@ -3653,7 +3653,7 @@
       "tags": [
         "drop"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 2,
       "isAlloy": false,
       "removes": false,
@@ -3667,7 +3667,7 @@
       "tags": [
         "drop"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 19,
       "isAlloy": false,
       "removes": false,
@@ -3681,7 +3681,7 @@
       "tags": [
         "drop"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 32,
       "isAlloy": false,
       "removes": false,
@@ -3696,7 +3696,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 57,
       "isAlloy": false,
       "removes": true,
@@ -3711,7 +3711,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 44,
       "isAlloy": false,
       "removes": true,
@@ -3723,7 +3723,7 @@
       "id": "essence-EssenceAbyss--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -3735,7 +3735,7 @@
       "id": "essence-EssenceAbyss--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -3747,7 +3747,7 @@
       "id": "essence-LocalMaximumQuality--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 0,
       "isAlloy": false,
       "removes": true,
@@ -3763,7 +3763,7 @@
       "tags": [
         "runic_ward"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 10,
       "isAlloy": true,
       "removes": true,
@@ -3778,7 +3778,7 @@
         "attack",
         "speed"
       ],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 36,
       "isAlloy": true,
       "removes": true,
@@ -3790,7 +3790,7 @@
       "id": "alloy-EnchantmentHeistArmour--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 0,
+      "dropChance": 1000,
       "level": 52,
       "isAlloy": true,
       "removes": true,
@@ -3812,7 +3812,7 @@
       "tags": [
         "elemental"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "扩大之"
     },
@@ -3822,7 +3822,7 @@
       "id": "breach_otherworldly-OfferingEffect--1",
       "isPrefix": true,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "献身的"
     },
@@ -3834,7 +3834,7 @@
       "tags": [
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "巨量之"
     },
@@ -3847,7 +3847,7 @@
         "physical",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "抓挠的"
     },
@@ -3859,7 +3859,7 @@
       "tags": [
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "污染的"
     },
@@ -3873,7 +3873,7 @@
         "speed",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "守时之"
     },
@@ -3885,7 +3885,7 @@
       "tags": [
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "鼓舞之"
     },
@@ -3897,7 +3897,7 @@
       "tags": [
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "谋害之"
     },
@@ -3912,7 +3912,7 @@
         "elemental",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "风暴追逐者的"
     },
@@ -3927,7 +3927,7 @@
         "elemental",
         "fire"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "火焰吐息者的"
     },
@@ -3942,7 +3942,7 @@
         "elemental",
         "cold"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "风暴骑行者的"
     },
@@ -3955,7 +3955,7 @@
         "chaos_warband",
         "damage"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "灵魂偷窃者的"
     },
@@ -3969,7 +3969,7 @@
         "life",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "繁重的"
     },
@@ -3984,7 +3984,7 @@
         "cold",
         "lightning"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "浸湿之"
     },
@@ -3994,7 +3994,7 @@
       "id": "breach_otherworldly-InvocationMaximumEnergy--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "广漠之"
     },
@@ -4007,7 +4007,7 @@
         "physical",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "切削之"
     }
@@ -4023,7 +4023,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 13,
       "currency": "欺诈者的"
     },
@@ -4037,7 +4037,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 26,
       "currency": "共谋者的"
     },
@@ -4051,7 +4051,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 33,
       "currency": "阴谋家的"
     },
@@ -4065,7 +4065,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 46,
       "currency": "策划者的"
     },
@@ -4079,7 +4079,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 54,
       "currency": "反叛者的"
     },
@@ -4093,7 +4093,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 65,
       "currency": "剥削者的"
     },
@@ -4107,7 +4107,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 70,
       "currency": "操控者的"
     },
@@ -4121,7 +4121,7 @@
         "damage",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 82,
       "currency": "傀儡师的"
     },
@@ -4143,7 +4143,7 @@
         "resistance",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 22,
       "currency": "麻木之"
     },
@@ -4165,7 +4165,7 @@
         "resistance",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 38,
       "currency": "乏味之"
     },
@@ -4187,7 +4187,7 @@
         "resistance",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 49,
       "currency": "脱敏之"
     },
@@ -4209,7 +4209,7 @@
         "resistance",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 57,
       "currency": "调节之"
     },
@@ -4231,7 +4231,7 @@
         "resistance",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 66,
       "currency": "驯化之"
     },
@@ -4253,7 +4253,7 @@
         "resistance",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 73,
       "currency": "调试之"
     },
@@ -4270,7 +4270,7 @@
         "speed",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 31,
       "currency": "指导之"
     },
@@ -4287,7 +4287,7 @@
         "speed",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 53,
       "currency": "导向之"
     },
@@ -4304,7 +4304,7 @@
         "speed",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 69,
       "currency": "管理之"
     },
@@ -4321,7 +4321,7 @@
         "speed",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 80,
       "currency": "操控之"
     },
@@ -4334,7 +4334,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 18,
       "currency": "刺伤之"
     },
@@ -4347,7 +4347,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 32,
       "currency": "刺痛之"
     },
@@ -4360,7 +4360,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 45,
       "currency": "刨削之"
     },
@@ -4373,7 +4373,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 58,
       "currency": "穿孔之"
     },
@@ -4386,7 +4386,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 70,
       "currency": "凿锯之"
     },
@@ -4399,7 +4399,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 81,
       "currency": "刺穿之"
     },
@@ -4414,7 +4414,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 17,
       "currency": "惩戒之"
     },
@@ -4429,7 +4429,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 30,
       "currency": "灭除之"
     },
@@ -4444,7 +4444,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 44,
       "currency": "消灭之"
     },
@@ -4459,7 +4459,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 57,
       "currency": "诛灭之"
     },
@@ -4474,7 +4474,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 69,
       "currency": "抹杀之"
     },
@@ -4489,7 +4489,7 @@
         "minion",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 80,
       "currency": "绝灭之"
     },
@@ -4503,7 +4503,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 18,
       "currency": "承载的"
     },
@@ -4517,7 +4517,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 29,
       "currency": "支撑的"
     },
@@ -4531,7 +4531,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 41,
       "currency": "韧化的"
     },
@@ -4545,7 +4545,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 52,
       "currency": "增援的"
     },
@@ -4559,7 +4559,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 67,
       "currency": "激励的"
     },
@@ -4573,7 +4573,7 @@
         "life",
         "minion"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 75,
       "currency": "加固的"
     }
@@ -4588,7 +4588,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 1,
       "currency": "兴奋之"
     },
@@ -4601,7 +4601,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 18,
       "currency": "喜悦之"
     },
@@ -4614,7 +4614,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 29,
       "currency": "兴高采烈之"
     },
@@ -4627,7 +4627,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 42,
       "currency": "极乐之"
     },
@@ -4640,7 +4640,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 55,
       "currency": "幸福之"
     },
@@ -4653,7 +4653,7 @@
         "resource",
         "mana"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 79,
       "currency": "涅盘之"
     },
@@ -4667,7 +4667,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 9,
       "currency": "学徒的"
     },
@@ -4681,7 +4681,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 20,
       "currency": "娴熟的"
     },
@@ -4695,7 +4695,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 31,
       "currency": "学者的"
     },
@@ -4709,7 +4709,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 46,
       "currency": "教授的"
     },
@@ -4723,7 +4723,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 55,
       "currency": "神秘学者的"
     },
@@ -4737,7 +4737,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 63,
       "currency": "魔咒师的"
     },
@@ -4751,7 +4751,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 71,
       "currency": "雕纹的"
     },
@@ -4765,7 +4765,7 @@
         "damage",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 82,
       "currency": "锋芒的"
     },
@@ -4779,7 +4779,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 12,
       "currency": "深思的"
     },
@@ -4793,7 +4793,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 29,
       "currency": "体贴的"
     },
@@ -4807,7 +4807,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 42,
       "currency": "谨简的"
     },
@@ -4821,7 +4821,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 53,
       "currency": "机敏的"
     },
@@ -4835,7 +4835,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 64,
       "currency": "精明的"
     },
@@ -4849,7 +4849,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 77,
       "currency": "计算的"
     },
@@ -4863,7 +4863,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 24,
       "currency": "热切的"
     },
@@ -4877,7 +4877,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 47,
       "currency": "热忱的"
     },
@@ -4891,7 +4891,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 61,
       "currency": "活泛的"
     },
@@ -4905,7 +4905,7 @@
         "mana",
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 79,
       "currency": "热情的"
     },
@@ -4919,7 +4919,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 18,
       "currency": "威胁之"
     },
@@ -4933,7 +4933,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 32,
       "currency": "浩劫之"
     },
@@ -4947,7 +4947,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 45,
       "currency": "灾害之"
     },
@@ -4961,7 +4961,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 58,
       "currency": "灾难之"
     },
@@ -4975,7 +4975,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 70,
       "currency": "灭绝之"
     },
@@ -4989,7 +4989,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 81,
       "currency": "解构之"
     },
@@ -5003,7 +5003,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 17,
       "currency": "怒火之"
     },
@@ -5017,7 +5017,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 30,
       "currency": "愤怒之"
     },
@@ -5031,7 +5031,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 44,
       "currency": "震怒之"
     },
@@ -5045,7 +5045,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 57,
       "currency": "狂暴之"
     },
@@ -5059,7 +5059,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 69,
       "currency": "凶暴之"
     },
@@ -5073,7 +5073,7 @@
         "caster",
         "critical"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 80,
       "currency": "毁灭之"
     },
@@ -5086,7 +5086,7 @@
         "caster",
         "curse"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 31,
       "currency": "魔蛊的"
     },
@@ -5099,7 +5099,7 @@
         "caster",
         "curse"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 47,
       "currency": "定罪的"
     },
@@ -5112,7 +5112,7 @@
         "caster",
         "curse"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 61,
       "currency": "咒骂的"
     },
@@ -5125,7 +5125,7 @@
         "caster",
         "curse"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 77,
       "currency": "厄运的"
     },
@@ -5138,7 +5138,7 @@
         "caster",
         "gem"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 45,
       "currency": "乔丹之"
     },
@@ -5150,7 +5150,7 @@
       "tags": [
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 23,
       "currency": "分析之"
     },
@@ -5162,7 +5162,7 @@
       "tags": [
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 48,
       "currency": "实验之"
     },
@@ -5174,7 +5174,7 @@
       "tags": [
         "caster"
       ],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 69,
       "currency": "理解之"
     },
@@ -5184,7 +5184,7 @@
       "id": "breach_caster-RemnantPickupRadius--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 26,
       "currency": "接受之"
     },
@@ -5194,7 +5194,7 @@
       "id": "breach_caster-RemnantPickupRadius--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 38,
       "currency": "收集之"
     },
@@ -5204,7 +5204,7 @@
       "id": "breach_caster-RemnantPickupRadius--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 51,
       "currency": "集聚之"
     },
@@ -5214,7 +5214,7 @@
       "id": "breach_caster-RemnantPickupRadius--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 64,
       "currency": "吸纳之"
     },
@@ -5224,7 +5224,7 @@
       "id": "breach_caster-RemnantPickupRadius--2",
       "isPrefix": false,
       "tags": [],
-      "dropChance": 1,
+      "dropChance": 1000,
       "level": 76,
       "currency": "吞食之"
     }
