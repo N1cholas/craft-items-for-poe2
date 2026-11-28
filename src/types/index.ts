@@ -186,3 +186,20 @@ export const ITEM_RARITY_OPTIONS: Record<ItemRarity, { value: ItemRarity; label:
   magic: { value: 'magic', label: '魔法' },
   rare: { value: 'rare', label: '稀有' },
 }
+
+export const TYPE_TEXT: Record<AffixType, string> = {
+  normal: '物品',
+  desecrated: '深渊',
+  essence: '精华',
+  alloy: '合金',
+  destruction: '增幅',
+  marksman: '增幅',
+  decay: '增幅',
+  chronomancy: '增幅',
+  soul: '增幅',
+  berserking: '增幅',
+  breach_otherworldly: '异界',
+  breach_caster: '裂隙',
+  breach_minion: '裂隙',
+  liquid: '情感',
+}

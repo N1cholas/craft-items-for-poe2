@@ -7,7 +7,7 @@
       @click="() => handleClick(affix)"
     >
       <t-tag class="prefix" shape="round" theme="primary" variant="outline">
-        {{ detail ? detailTextPrefix(affix) : textPrefix(affix) }}
+        {{ tierWithType(affix) }}
         {{ affix.isPrefix ? '前缀' : '后缀' }}
       </t-tag>
       <span
@@ -26,7 +26,10 @@
             size="small"
             :theme="itemStore.statusOf(affix)?.desecrated ? 'primary' : 'default'"
             :variant="itemStore.statusOf(affix)?.desecrated ? 'base' : 'outline'"
-            :disabled="itemStore.itemAffixes.some((a) => a.type === 'desecrated')"
+            :disabled="
+              itemStore.itemAffixes.some((a) => a.type === 'desecrated') ||
+              itemStore.statusOf(affix)?.locked
+            "
           >
             亵渎
           </t-button>
@@ -57,7 +60,7 @@
 
 <script setup lang="ts">
 import { useItemStore } from '@/stores/item.ts'
-import type { Affix } from '@/types'
+import { type Affix, TYPE_TEXT } from '@/types'
 
 interface Props {
   affixes: Affix[]
@@ -65,17 +68,9 @@ interface Props {
   handleClick?: (affix: Affix) => void
   cursor?: boolean
   action?: boolean
-  detail?: boolean
 }
 
-const {
-  affixes,
-  handleClick = () => void 0,
-  cursor,
-  action,
-  detail,
-  selectedId,
-} = defineProps<Props>()
+const { affixes, handleClick = () => void 0, cursor, action, selectedId } = defineProps<Props>()
 const itemStore = useItemStore()
 
 const getTier = (affix: Affix): number =>
@@ -93,24 +88,9 @@ const toggleStatus = (affix: Affix, status: 'locked' | 'desecrated'): void => {
   }
 }
 
-const textPrefix = (affix: Affix) => {
-  if (affix.type === 'desecrated') return '深渊'
-  if (affix.type === 'essence') return '精华'
-  if (affix.type === 'alloy') return '合金'
-  if (
-    affix.type === 'destruction' ||
-    affix.type === 'marksman' ||
-    affix.type === 'decay' ||
-    affix.type === 'chronomancy' ||
-    affix.type === 'soul' ||
-    affix.type === 'berserking'
-  )
-    return '增幅'
-  return 'T' + getTier(affix)
+const tierWithType = (affix: Affix) => {
+  return `${TYPE_TEXT[affix.type]} T${getTier(affix)}`
 }
-
-const detailTextPrefix = (affix: Affix) =>
-  affix.type === 'normal' ? 'T' + getTier(affix) : affix.currency
 </script>
 
 <style scoped>

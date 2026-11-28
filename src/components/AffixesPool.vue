@@ -11,7 +11,6 @@
         :affixes="generateAffixesPool.filter((a) => a.id === affixFamily.id)"
         cursor
         :handleClick="handleSelect"
-        detail
       />
     </t-collapse-panel>
   </t-collapse>
@@ -51,7 +50,11 @@ const handleSelect = (affix: Affix) => {
     affix.type === 'decay' ||
     affix.type === 'chronomancy' ||
     affix.type === 'soul' ||
-    affix.type === 'berserking'
+    affix.type === 'berserking' ||
+    affix.type === 'breach_otherworldly' ||
+    affix.type === 'breach_minion' ||
+    affix.type === 'breach_caster' ||
+    affix.type === 'liquid'
   ) {
     const target = itemStore.statusOf(affix)
 

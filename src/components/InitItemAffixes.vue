@@ -69,28 +69,19 @@
     <t-tabs v-model="curTap">
       <t-tab-panel
         class="collapse-wrapper"
-        v-for="pool in poolsMap"
-        :key="pool.value"
-        :value="pool.value"
-        :label="pool.label"
-        :destroy-on-hide="false"
-      >
-        <template #panel>
-          <AffixesPool :type="pool.value" />
-        </template>
-      </t-tab-panel>
-      <t-tab-panel
-        class="collapse-wrapper"
         v-for="pool in filteredPools"
         :key="pool.value"
         :value="pool.value"
         :label="pool.label"
         :destroy-on-hide="false"
-        :disabled="!itemStore.item.socket[pool.value as keyof typeof itemStore.item.socket]"
       >
         <template #panel>
           <AffixesPool
-            :disabled="!itemStore.item.socket[pool.value as keyof typeof itemStore.item.socket]"
+            :disabled="
+              pool.value in itemStore.item.socket
+                ? !itemStore.item.socket[pool.value as keyof typeof itemStore.item.socket]
+                : false
+            "
             :type="pool.value"
           />
         </template>
@@ -102,14 +93,14 @@
 import { computed, ref } from 'vue'
 import AffixesPool from '@/components/AffixesPool.vue'
 import { useItemStore } from '@/stores/item.ts'
-import type { DataFile } from '@/types'
+import type { AffixType } from '@/types'
 import EqualLayout from '@/components/EqualLayout.vue'
 
 const itemStore = useItemStore()
 
 const curTap = ref('normal')
 
-const poolsMap: { value: keyof DataFile; label: string }[] = [
+const poolsMap: { value: AffixType; label: string }[] = [
   {
     value: 'normal',
     label: '装备词条',
@@ -126,9 +117,6 @@ const poolsMap: { value: keyof DataFile; label: string }[] = [
     value: 'alloy',
     label: '合金词条',
   },
-]
-
-const additionalPoolsMap: { value: keyof DataFile; label: string }[] = [
   {
     value: 'destruction',
     label: '毁灭词条',
@@ -153,11 +141,27 @@ const additionalPoolsMap: { value: keyof DataFile; label: string }[] = [
     value: 'berserking',
     label: '盛怒词条',
   },
+  {
+    value: 'breach_otherworldly',
+    label: '异界词条',
+  },
+  {
+    value: 'breach_minion',
+    label: '裂隙召唤词条',
+  },
+  {
+    value: 'breach_caster',
+    label: '裂隙施法词条',
+  },
+  {
+    value: 'liquid',
+    label: '液化情感',
+  },
 ]
 
-const filteredPools = computed(() => {
-  return additionalPoolsMap.filter((p) => itemStore.itemAffixesPools[p.value].length)
-})
+const filteredPools = computed(() =>
+  poolsMap.filter((p) => itemStore.itemAffixesPools[p.value]?.length),
+)
 
 const handleIncreaseSuffix = (value: boolean) => {
   const maxSuffix = itemStore.item.maxSuffix
