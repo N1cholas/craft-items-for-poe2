@@ -143,6 +143,7 @@ export type Item = {
     min: number
     max: number
     reset?: boolean
+    otherWorldly?: boolean
   }
   maxPrefix: number
   maxSuffix: number
@@ -202,4 +203,8 @@ export const TYPE_TEXT: Record<AffixType, string> = {
   breach_caster: '裂隙',
   breach_minion: '裂隙',
   liquid: '情感',
+}
+
+export const isRingAmuletsBelt = (type: ItemType) => {
+  return type === 'rings' || type === 'amulets'
 }

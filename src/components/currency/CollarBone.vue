@@ -63,6 +63,7 @@ const handleClick = () => {
   if (ok) {
     itemStore.item.unrevealed.min = affixMinLevel
     itemStore.item.unrevealed.max = affixMaxLevel
+    itemStore.item.unrevealed.otherWorldly = true
   }
 }
 </script>

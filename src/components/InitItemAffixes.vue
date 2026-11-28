@@ -26,7 +26,7 @@
           </div>
         </template>
       </EqualLayout>
-      <div class="socket-item">
+      <div class="socket-item" v-if="showSocket">
         增幅词条
         <t-switch
           v-if="itemStore.itemAffixesPools.destruction.length"
@@ -99,6 +99,16 @@ import EqualLayout from '@/components/EqualLayout.vue'
 const itemStore = useItemStore()
 
 const curTap = ref('normal')
+
+const showSocket = computed(
+  () =>
+    itemStore.itemAffixesPools.destruction.length ||
+    itemStore.itemAffixesPools.marksman.length ||
+    itemStore.itemAffixesPools.decay.length ||
+    itemStore.itemAffixesPools.chronomancy.length ||
+    itemStore.itemAffixesPools.soul.length ||
+    itemStore.itemAffixesPools.berserking.length,
+)
 
 const poolsMap: { value: AffixType; label: string }[] = [
   {

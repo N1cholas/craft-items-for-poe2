@@ -54,6 +54,9 @@ const pool = computed(() => {
         a.isPrefix === placeholder.isPrefix,
     )
     .concat(itemStore.additionalAffixes)
+    .concat(
+      itemStore.item.unrevealed.otherWorldly ? itemStore.itemAffixesPools.breach_otherworldly : [],
+    )
     .filter((a) => !existIds.has(a.id))
 })
 
@@ -79,6 +82,7 @@ const handleReset = () => {
 }
 
 const handleSelect = (affix: Affix) => {
+  console.log(itemStore.itemAffixesPools.breach_otherworldly)
   picked.value = affix
 }
 

@@ -29,9 +29,12 @@
             <ChaosOrb name="完美混沌石" :affixMinLevel="50" />
           </div>
           <div class="currency-item">
-            <JawboneOrb name="啃噬颚骨" :affixMinLevel="0" :affixMaxLevel="64" />
-            <JawboneOrb name="遗存颚骨" :affixMinLevel="0" :affixMaxLevel="100" />
-            <JawboneOrb name="远古颚骨" :affixMinLevel="40" :affixMaxLevel="100" />
+            <ThreeBones name="啃噬颚骨/肋骨/锁骨" :affixMinLevel="0" :affixMaxLevel="64" />
+            <ThreeBones name="遗存颚骨/肋骨/锁骨" :affixMinLevel="0" :affixMaxLevel="100" />
+            <ThreeBones name="远古颚骨/肋骨/锁骨" :affixMinLevel="40" :affixMaxLevel="100" />
+          </div>
+          <div v-if="isRingAmuletsBelt(itemStore.item.type)" class="currency-item">
+            <CollarBone name="变形锁骨" :affixMinLevel="0" :affixMaxLevel="100" />
           </div>
           <div class="currency-item">
             <AnnulmentOrb name="剥离石" />
@@ -55,10 +58,15 @@ import RegalOrb from '@/components/currency/RegalOrb.vue'
 import ExaltedOrb from '@/components/currency/ExaltedOrb.vue'
 import ChaosOrb from '@/components/currency/ChaosOrb.vue'
 import FracturingOrb from '@/components/currency/FracturingOrb.vue'
-import JawboneOrb from '@/components/currency/JawboneOrb.vue'
+import ThreeBones from '@/components/currency/ThreeBones.vue'
 import UnrevealedModal from '@/components/currency/UnrevealedModal.vue'
+import CollarBone from '@/components/currency/CollarBone.vue'
+import { useItemStore } from '@/stores/item.ts'
+import { isRingAmuletsBelt } from '@/types'
 
 const expand = ref([0, 1, 2, 3])
+
+const itemStore = useItemStore()
 </script>
 
 <style scoped>
