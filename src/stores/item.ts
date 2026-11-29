@@ -1,7 +1,14 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import { type Affix, type AffixStatus, type Item, type ItemType, limit } from '@/types'
+import {
+  type Affix,
+  type AffixStatus,
+  type DataFile,
+  type Item,
+  type ItemType,
+  limit,
+} from '@/types'
 
 const createInitItem = (type: ItemType = 'bow'): Item => {
   const limitCounts = limit(type)
@@ -43,14 +50,33 @@ export const useItemStore = defineStore('item', () => {
 
   watch(
     () => item.value.type,
-    () => {
+    (type) => {
+      dataStore.loadData(type)
       item.value = createInitItem(item.value.type)
     },
+    { immediate: true },
   )
+
+  const EMPTY_DATA: DataFile = {
+    normal: [],
+    desecrated: [],
+    essence: [],
+    alloy: [],
+    destruction: [],
+    marksman: [],
+    decay: [],
+    chronomancy: [],
+    soul: [],
+    berserking: [],
+    breach_otherworldly: [],
+    breach_minion: [],
+    breach_caster: [],
+    liquid: [],
+  }
 
   // 物品词缀池
   const itemAffixesPools = computed(() => {
-    const pools = dataStore.dataPool[item.value.type]
+    const pools = dataStore.dataPool.get(item.value.type) ?? EMPTY_DATA
 
     const byLevel = (pool: Affix[]) => pool.filter((a) => a.level <= item.value.level)
 
@@ -214,7 +240,7 @@ export const useItemStore = defineStore('item', () => {
   })
 
   const affixTierMap = computed(() => {
-    const pools = dataStore.dataPool[item.value.type]
+    const pools = dataStore.dataPool.get(item.value.type) ?? EMPTY_DATA
     const map = new Map<string, number>()
     if (!pools) return map
     const all = [
@@ -248,7 +274,7 @@ export const useItemStore = defineStore('item', () => {
   const statusOf = (affix: Affix) => item.value.affixesMap.get(affix.id)
 
   const additionalAffixes = computed(() => {
-    const res = []
+    const res: Affix[] = []
 
     if (item.value.socket.destruction) {
       res.push(...itemAffixesPools.value.destruction)

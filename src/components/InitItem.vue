@@ -6,32 +6,14 @@
           <t-typography-title level="h5">
             物品类型：{{ ITEM_TYPE_OPTIONS[itemStore.item.type].label }}
           </t-typography-title>
-          <EqualLayout>
-            <template #left>
-              <t-select v-if="step === 0" v-model="itemStore.item.type" :disabled="disabled">
-                <t-option
-                  v-for="option in ITEM_TYPE_OPTIONS"
-                  :key="option.value"
-                  :value="option.value"
-                  :label="option.label"
-                />
-              </t-select>
-            </template>
-            <template #right>
-              <t-select
-                v-show="isArmour(itemStore.item.type) && step === 0"
-                v-model="itemStore.item.armourType"
-                :disabled="disabled"
-              >
-                <t-option
-                  v-for="option in ARMOUR_TYPE_MAP"
-                  :key="option.value"
-                  :value="option.value"
-                  :label="option.label"
-                />
-              </t-select>
-            </template>
-          </EqualLayout>
+          <t-select v-if="step === 0" v-model="itemStore.item.type" :disabled="disabled">
+            <t-option
+              v-for="option in ITEM_TYPE_OPTIONS"
+              :key="option.value"
+              :value="option.value"
+              :label="option.label"
+            />
+          </t-select>
         </template>
         <template #right>
           <t-typography-title level="h5">
@@ -87,7 +69,10 @@
       <AffixList :affixes="initAffixes" :action="step === 0" />
     </template>
     <template #right>
-      <InitItemAffixes v-if="step === 0" />
+      <InitItemAffixes v-if="step === 0 && loadState === 'loaded'" />
+      <div v-else>
+        <t-skeleton theme="tab"> </t-skeleton><t-skeleton theme="article"></t-skeleton>
+      </div>
       <CraftItem v-if="step === 1" />
     </template>
   </EqualLayout>
@@ -100,7 +85,8 @@ import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
 import CraftItem from '@/components/CraftItem.vue'
-import { ARMOUR_TYPE_MAP, isArmour, ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
+import { ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
+import { useDataStore } from '@/stores/data.ts'
 
 interface Props {
   step: number
@@ -108,12 +94,18 @@ interface Props {
 
 const { step } = defineProps<Props>()
 
+const dataStore = useDataStore()
 const itemStore = useItemStore()
+
+const loadState = computed(() => dataStore.getLoadState(itemStore.item.type))
 
 const disabled = computed(() => itemStore.item.step !== 0)
 
 const initAffixes = computed(() => {
-  return itemStore.itemAffixes.sort((a) => (a.isPrefix ? -1 : 1))
+  return [...itemStore.itemAffixes].sort((a, b) => {
+    if (a.isPrefix !== b.isPrefix) return a.isPrefix ? -1 : 1
+    return 0
+  })
 })
 
 const minLevel = computed(() => {
