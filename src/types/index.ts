@@ -179,8 +179,8 @@ export const ITEM_TYPE_OPTIONS: Record<ItemType, { value: ItemType; label: strin
   helmets: { value: 'helmets', label: '头盔' },
   rings: { value: 'rings', label: '戒指' },
   amulets: { value: 'amulets', label: '项链' },
-  ruby: { value: 'ruby', label: '红玉' },
   belts: { value: 'belts', label: '腰带' },
+  ruby: { value: 'ruby', label: '红玉' },
 }
 
 export const ITEM_RARITY_OPTIONS: Record<ItemRarity, { value: ItemRarity; label: string }> = {
@@ -204,6 +204,19 @@ export const TYPE_TEXT: Record<AffixType, string> = {
   breach_caster: '裂隙',
   breach_minion: '裂隙',
   liquid: '情感',
+}
+
+export const limit = (type: ItemType) => {
+  if (type === 'ruby')
+    return {
+      prefix: 2,
+      suffix: 2,
+    }
+
+  return {
+    prefix: 3,
+    suffix: 3,
+  }
 }
 
 export const isRingAmuletsBelt = (type: ItemType) => {

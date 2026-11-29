@@ -1,35 +1,45 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import { type Affix, type AffixStatus, type DataFile, type Item, type ItemType } from '@/types'
+import {
+  type Affix,
+  type AffixStatus,
+  type DataFile,
+  type Item,
+  type ItemType,
+  limit,
+} from '@/types'
 
-const createInitItem = (type: ItemType = 'bow'): Item => ({
-  type,
-  level: 82,
-  rarity: 'rare',
-  affixesMap: new Map(),
-  additionalAffixEnable: new Map(),
-  step: 0,
-  unrevealed: {
-    min: 0,
-    max: 100,
-  },
-  maxPrefix: 3,
-  maxSuffix: 3,
-  maxLocked: 1,
-  maxDesecrated: 1,
-  maxCrafted: 1,
-  socket: {
-    increaseSuffix: false,
-    increaseCrafted: false,
-    decay: false,
-    destruction: false,
-    soul: false,
-    chronomancy: false,
-    berserking: false,
-    marksman: false,
-  },
-})
+const createInitItem = (type: ItemType = 'bow'): Item => {
+  const limitCounts = limit(type)
+  return {
+    type,
+    level: 82,
+    rarity: 'rare',
+    affixesMap: new Map(),
+    additionalAffixEnable: new Map(),
+    step: 0,
+    unrevealed: {
+      min: 0,
+      max: 100,
+    },
+    maxPrefix: limitCounts.prefix,
+    maxSuffix: limitCounts.suffix,
+    maxLocked: 1,
+    maxDesecrated: 1,
+    maxCrafted: 1,
+    socket: {
+      increaseSuffix: false,
+      increaseCrafted: false,
+      decay: false,
+      destruction: false,
+      soul: false,
+      chronomancy: false,
+      berserking: false,
+      marksman: false,
+    },
+  }
+}
 
 // 只放数据逻辑，不放视图逻辑
 export const useItemStore = defineStore('item', () => {

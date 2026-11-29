@@ -1,6 +1,6 @@
 <template>
   <t-space class="steps-wrapper" direction="vertical">
-    <t-steps v-model="curStep">
+    <t-steps readonly v-model="curStep">
       <t-step-item title="步骤1" content="初始化" />
       <t-step-item title="步骤2" content="做装" />
       <t-step-item title="步骤3" content="总结" />
