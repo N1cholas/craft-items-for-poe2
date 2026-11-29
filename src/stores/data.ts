@@ -11,19 +11,17 @@ import beltsJSON from '@/data/done/belts.json'
 import type { DataFile, ItemType } from '@/types'
 
 export const useDataStore = defineStore('data', () => {
-  const dataPool = new Map(
-    Object.entries({
-      bow: bowJSON as DataFile,
-      gloves: glovesJSON as DataFile,
-      boots: bootsJSON as DataFile,
-      armours: armoursJSON as DataFile,
-      helmets: helmetsJSON as DataFile,
-      rings: ringsJSON as DataFile,
-      amulets: amuletsJSON as DataFile,
-      ruby: rubyJSON as DataFile,
-      belts: beltsJSON as DataFile,
-    }) as [ItemType, DataFile][],
-  )
+  const dataPool: Record<ItemType, DataFile> = {
+    bow: bowJSON as DataFile,
+    gloves: glovesJSON as DataFile,
+    boots: bootsJSON as DataFile,
+    armours: armoursJSON as DataFile,
+    helmets: helmetsJSON as DataFile,
+    rings: ringsJSON as DataFile,
+    amulets: amuletsJSON as DataFile,
+    ruby: rubyJSON as DataFile,
+    belts: beltsJSON as DataFile,
+  }
 
   return { dataPool }
 })

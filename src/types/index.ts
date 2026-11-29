@@ -134,6 +134,7 @@ export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {
   type: ItemType
+  armourType: ArmourType
   level: number
   rarity: ItemRarity
   affixesMap: Map<string, AffixStatus>
@@ -219,6 +220,46 @@ export const limit = (type: ItemType) => {
   }
 }
 
+export type ArmourType = 'str' | 'dex' | 'int' | 'str-dex' | 'str-int' | 'dex-int'
+
+export const ARMOUR_TYPE_MAP: { value: ArmourType; label: string }[] = [
+  {
+    value: 'dex-int',
+    label: '闪避护盾',
+  },
+  {
+    value: 'str-dex',
+    label: '护甲闪避',
+  },
+  {
+    value: 'str-int',
+    label: '护甲护盾',
+  },
+  {
+    value: 'str',
+    label: '护甲',
+  },
+  {
+    value: 'dex',
+    label: '闪避',
+  },
+  {
+    value: 'int',
+    label: '护盾',
+  },
+]
+
 export const isRingAmuletsBelt = (type: ItemType) => {
   return type === 'rings' || type === 'amulets' || type === 'belts'
 }
+
+export const isArmour = (type: ItemType) => {
+  return type === 'armours' || type === 'helmets' || type === 'gloves' || type === 'boots'
+}
+
+export const ARMOUR_SLOTS = ['gloves', 'boots', 'armours', 'helmets'] as const
+export const ARMOUR_ATTRS = ['str', 'dex', 'int', 'str_dex', 'str_int', 'dex_int'] as const
+
+export type ArmourSlot = (typeof ARMOUR_SLOTS)[number]
+export type ArmourAttr = (typeof ARMOUR_ATTRS)[number]
+export type ArmourItemType = `${ArmourSlot}_${ArmourAttr}`

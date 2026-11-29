@@ -1,19 +1,13 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { useDataStore } from '@/stores/data.ts'
-import {
-  type Affix,
-  type AffixStatus,
-  type DataFile,
-  type Item,
-  type ItemType,
-  limit,
-} from '@/types'
+import { type Affix, type AffixStatus, type Item, type ItemType, limit } from '@/types'
 
 const createInitItem = (type: ItemType = 'bow'): Item => {
   const limitCounts = limit(type)
   return {
     type,
+    armourType: 'dex-int',
     level: 82,
     rarity: 'rare',
     affixesMap: new Map(),
@@ -56,7 +50,7 @@ export const useItemStore = defineStore('item', () => {
 
   // 物品词缀池
   const itemAffixesPools = computed(() => {
-    const pools = dataStore.dataPool.get(item.value.type) as DataFile
+    const pools = dataStore.dataPool[item.value.type]
 
     const byLevel = (pool: Affix[]) => pool.filter((a) => a.level <= item.value.level)
 
@@ -220,7 +214,7 @@ export const useItemStore = defineStore('item', () => {
   })
 
   const affixTierMap = computed(() => {
-    const pools = dataStore.dataPool.get(item.value.type)
+    const pools = dataStore.dataPool[item.value.type]
     const map = new Map<string, number>()
     if (!pools) return map
     const all = [
