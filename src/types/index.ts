@@ -130,7 +130,18 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType = 'bow' | 'rings' | 'amulets' | 'belts' | ArmourItemType | Jewels
+export type ItemType = TwoHandedWeapon | 'rings' | 'amulets' | 'belts' | ArmourItemType | Jewels
+
+export type TwoHandedWeapon =
+  | 'bow'
+  | 'crossbows'
+  | 'quarterstaves'
+  | 'staves'
+  | 'talismans'
+  | 'traps'
+  | 'two_hand_axes'
+  | 'two_hand_maces'
+  | 'two_hand_swords'
 
 export type Jewels =
   | 'ruby'
@@ -185,9 +196,19 @@ export type Socket = Record<
 
 export const ITEM_TYPE_OPTIONS: CascaderProps['options'] = [
   {
-    label: '武器',
+    label: '双手武器',
     value: 'weapon',
-    children: [{ value: 'bow', label: '弓' }],
+    children: [
+      { value: 'bow', label: '弓' },
+      { value: 'crossbows', label: '十字弩' },
+      { value: 'quarterstaves', label: '细仗' },
+      { value: 'staves', label: '法杖' },
+      { value: 'talismans', label: '魔符' },
+      { value: 'traps', label: '陷阱' },
+      { value: 'two_hand_axes', label: '双手斧' },
+      { value: 'two_hand_maces', label: '双手锤' },
+      { value: 'two_hand_swords', label: '双手剑' },
+    ],
   },
   {
     label: '首饰和腰带',

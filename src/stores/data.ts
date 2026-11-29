@@ -5,7 +5,23 @@ import type { DataFile, ItemType } from '@/types'
 type LoadState = 'idle' | 'loading' | 'loaded' | 'error'
 
 const loaders: Record<ItemType, () => Promise<{ default: DataFile }>> = {
-  bow: () => import('@/data/done/bow.json') as Promise<{ default: DataFile }>,
+  // 双手武器
+  bow: () => import('@/data/done/two_handed/bow.json') as Promise<{ default: DataFile }>,
+  crossbows: () =>
+    import('@/data/done/two_handed/crossbows.json') as Promise<{ default: DataFile }>,
+  quarterstaves: () =>
+    import('@/data/done/two_handed/quarterstaves.json') as Promise<{ default: DataFile }>,
+  staves: () => import('@/data/done/two_handed/staves.json') as Promise<{ default: DataFile }>,
+  talismans: () =>
+    import('@/data/done/two_handed/talismans.json') as Promise<{ default: DataFile }>,
+  traps: () => import('@/data/done/two_handed/traps.json') as Promise<{ default: DataFile }>,
+  two_hand_axes: () =>
+    import('@/data/done/two_handed/two_hand_axes.json') as Promise<{ default: DataFile }>,
+  two_hand_maces: () =>
+    import('@/data/done/two_handed/two_hand_maces.json') as Promise<{ default: DataFile }>,
+  two_hand_swords: () =>
+    import('@/data/done/two_handed/two_hand_swords.json') as Promise<{ default: DataFile }>,
+  // 首饰和腰带
   rings: () => import('@/data/done/rings.json') as Promise<{ default: DataFile }>,
   amulets: () => import('@/data/done/amulets.json') as Promise<{ default: DataFile }>,
   belts: () => import('@/data/done/belts.json') as Promise<{ default: DataFile }>,
