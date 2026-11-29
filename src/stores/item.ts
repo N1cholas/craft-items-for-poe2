@@ -14,7 +14,6 @@ const createInitItem = (type: ItemType = 'bow'): Item => {
   const limitCounts = limit(type)
   return {
     type,
-    armourType: 'dex-int',
     level: 82,
     rarity: 'rare',
     affixesMap: new Map(),

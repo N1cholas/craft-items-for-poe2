@@ -6,14 +6,52 @@ type LoadState = 'idle' | 'loading' | 'loaded' | 'error'
 
 const loaders: Record<ItemType, () => Promise<{ default: DataFile }>> = {
   bow: () => import('@/data/done/bow.json') as Promise<{ default: DataFile }>,
-  gloves: () => import('@/data/done/gloves.json') as Promise<{ default: DataFile }>,
-  boots: () => import('@/data/done/boots.json') as Promise<{ default: DataFile }>,
-  armours: () => import('@/data/done/armours.json') as Promise<{ default: DataFile }>,
-  helmets: () => import('@/data/done/helmets.json') as Promise<{ default: DataFile }>,
   rings: () => import('@/data/done/rings.json') as Promise<{ default: DataFile }>,
   amulets: () => import('@/data/done/amulets.json') as Promise<{ default: DataFile }>,
   ruby: () => import('@/data/done/ruby.json') as Promise<{ default: DataFile }>,
   belts: () => import('@/data/done/belts.json') as Promise<{ default: DataFile }>,
+  gloves_str: () => import('@/data/done/gloves/gloves_str.json') as Promise<{ default: DataFile }>,
+  gloves_int: () => import('@/data/done/gloves/gloves_int.json') as Promise<{ default: DataFile }>,
+  gloves_dex: () => import('@/data/done/gloves/gloves_dex.json') as Promise<{ default: DataFile }>,
+  gloves_str_int: () =>
+    import('@/data/done/gloves/gloves_str_int.json') as Promise<{ default: DataFile }>,
+  gloves_str_dex: () =>
+    import('@/data/done/gloves/gloves_str_dex.json') as Promise<{ default: DataFile }>,
+  gloves_dex_int: () =>
+    import('@/data/done/gloves/gloves_dex_int.json') as Promise<{ default: DataFile }>,
+  armours_str_int: () =>
+    import('@/data/done/armours/armours_str_int.json') as Promise<{ default: DataFile }>,
+  armours_str_dex: () =>
+    import('@/data/done/armours/armours_str_dex.json') as Promise<{ default: DataFile }>,
+  armours_str: () =>
+    import('@/data/done/armours/armours_str.json') as Promise<{ default: DataFile }>,
+  armours_int: () =>
+    import('@/data/done/armours/armours_int.json') as Promise<{ default: DataFile }>,
+  armours_dex_int: () =>
+    import('@/data/done/armours/armours_dex_int.json') as Promise<{ default: DataFile }>,
+  armours_dex: () =>
+    import('@/data/done/armours/armours_dex.json') as Promise<{ default: DataFile }>,
+  boots_str_int: () =>
+    import('@/data/done/boots/boots_str_int.json') as Promise<{ default: DataFile }>,
+  boots_str_dex: () =>
+    import('@/data/done/boots/boots_str_dex.json') as Promise<{ default: DataFile }>,
+  boots_str: () => import('@/data/done/boots/boots_str.json') as Promise<{ default: DataFile }>,
+  boots_int: () => import('@/data/done/boots/boots_int.json') as Promise<{ default: DataFile }>,
+  boots_dex_int: () =>
+    import('@/data/done/boots/boots_dex_int.json') as Promise<{ default: DataFile }>,
+  boots_dex: () => import('@/data/done/boots/boots_dex.json') as Promise<{ default: DataFile }>,
+  helmets_str_int: () =>
+    import('@/data/done/helmets/helmets_str_int.json') as Promise<{ default: DataFile }>,
+  helmets_str_dex: () =>
+    import('@/data/done/helmets/helmets_str_dex.json') as Promise<{ default: DataFile }>,
+  helmets_str: () =>
+    import('@/data/done/helmets/helmets_str.json') as Promise<{ default: DataFile }>,
+  helmets_int: () =>
+    import('@/data/done/helmets/helmets_int.json') as Promise<{ default: DataFile }>,
+  helmets_dex_int: () =>
+    import('@/data/done/helmets/helmets_dex_int.json') as Promise<{ default: DataFile }>,
+  helmets_dex: () =>
+    import('@/data/done/helmets/helmets_dex.json') as Promise<{ default: DataFile }>,
 }
 
 export const useDataStore = defineStore('data', () => {

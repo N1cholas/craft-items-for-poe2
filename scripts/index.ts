@@ -1,5 +1,5 @@
-import { readdir } from 'node:fs/promises'
-import { dirname, join, resolve } from 'node:path'
+import { mkdir, readdir, rm } from 'node:fs/promises'
+import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import jsonfile from 'jsonfile'
 import type {
@@ -22,20 +22,45 @@ const __dirname = dirname(__filename)
 const rawDataDir = resolve(__dirname, '../src/data/raw')
 const dataDir = resolve(__dirname, '../src/data/done')
 
+// 递归收集所有 .json 文件（返回绝对路径）
+async function collectJsonFiles(dir: string): Promise<string[]> {
+  const entries = await readdir(dir, { withFileTypes: true })
+  const files: string[] = []
+
+  for (const entry of entries) {
+    const fullPath = join(dir, entry.name)
+    if (entry.isDirectory()) {
+      files.push(...(await collectJsonFiles(fullPath)))
+    } else if (entry.isFile() && entry.name.endsWith('.json')) {
+      files.push(fullPath)
+    }
+  }
+
+  return files
+}
+
 async function transformAllRawDataFiles() {
   try {
-    const files = await readdir(rawDataDir)
-    const jsonFiles = files.filter((file) => file.endsWith('.json'))
+    // 1. 先收集 raw/ 下所有 JSON（失败时不清空 done/）
+    const jsonFiles = await collectJsonFiles(rawDataDir)
 
-    for (const file of jsonFiles) {
-      const inputPath = join(rawDataDir, file)
-      const outputPath = join(dataDir, file)
+    // 2. 清空整个 done/，重建
+    await rm(dataDir, { recursive: true, force: true })
+    await mkdir(dataDir, { recursive: true })
+
+    for (const inputPath of jsonFiles) {
+      // 3. 保持子文件夹结构
+      const relPath = relative(rawDataDir, inputPath)
+      const outputPath = join(dataDir, relPath)
+
+      // 4. 创建输出子目录
+      await mkdir(dirname(outputPath), { recursive: true })
 
       console.log(`Processing ${inputPath}`)
 
       const rawDataFile = (await jsonfile.readFile(inputPath)) as RawDataFile
 
-      const normal = rawDataFile.normal.map(createAffix)
+      const normal = rawDataFile.normal.map((a) => createAffix(a, 1000))
 
       const averageDropChance = 1000
 
@@ -209,8 +234,9 @@ const stripHtmlTags = (html: string): string => {
     .trim()
 }
 
-try {
-  transformAllRawDataFiles().then(() => console.log('done'))
-} catch (error) {
-  console.error(error)
-}
+transformAllRawDataFiles()
+  .then(() => console.log('done'))
+  .catch((error) => {
+    console.error(error)
+    process.exit(1)
+  })

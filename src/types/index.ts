@@ -1,3 +1,5 @@
+import type { CascaderProps } from 'tdesign-vue-next'
+
 export type RawNormalAffix = {
   Name: string
   Level: string
@@ -128,13 +130,11 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType =
-  'bow' | 'gloves' | 'boots' | 'armours' | 'helmets' | 'rings' | 'amulets' | 'ruby' | 'belts'
+export type ItemType = 'bow' | 'rings' | 'amulets' | 'ruby' | 'belts' | ArmourItemType
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {
   type: ItemType
-  armourType: ArmourType
   level: number
   rarity: ItemRarity
   affixesMap: Map<string, AffixStatus>
@@ -172,17 +172,75 @@ export type Socket = Record<
   boolean
 >
 
-export const ITEM_TYPE_OPTIONS: Record<ItemType, { value: ItemType; label: string }> = {
-  bow: { value: 'bow', label: '弓' },
-  gloves: { value: 'gloves', label: '手套' },
-  boots: { value: 'boots', label: '鞋子' },
-  armours: { value: 'armours', label: '衣服' },
-  helmets: { value: 'helmets', label: '头盔' },
-  rings: { value: 'rings', label: '戒指' },
-  amulets: { value: 'amulets', label: '项链' },
-  belts: { value: 'belts', label: '腰带' },
-  ruby: { value: 'ruby', label: '红玉' },
-}
+export const ITEM_TYPE_OPTIONS: CascaderProps['options'] = [
+  {
+    label: '武器',
+    value: 'weapon',
+    children: [{ value: 'bow', label: '弓' }],
+  },
+  {
+    label: '首饰和腰带',
+    value: 'others',
+    children: [
+      { value: 'amulets', label: '项链' },
+      { value: 'rings', label: '戒指' },
+      { value: 'belts', label: '腰带' },
+    ],
+  },
+  {
+    label: '手套',
+    value: 'gloves',
+    children: [
+      { value: 'gloves_dex', label: '闪避手套' },
+      { value: 'gloves_int', label: '护盾手套' },
+      { value: 'gloves_str', label: '护甲手套' },
+      { value: 'gloves_dex_int', label: '闪避-护盾-手套' },
+      { value: 'gloves_str_dex', label: '护甲-闪避-手套' },
+      { value: 'gloves_str_int', label: '护甲-护盾-手套' },
+    ],
+  },
+  {
+    label: '衣服',
+    value: 'armours',
+    children: [
+      { value: 'armours_dex', label: '闪避衣服' },
+      { value: 'armours_dex_int', label: '闪避-护盾-衣服' },
+      { value: 'armours_int', label: '护盾衣服' },
+      { value: 'armours_str', label: '护甲衣服' },
+      { value: 'armours_str_dex', label: '护甲-闪避-衣服' },
+      { value: 'armours_str_int', label: '护甲-护盾-衣服' },
+    ],
+  },
+  {
+    label: '头盔',
+    value: 'helmets',
+    children: [
+      { value: 'helmets_dex', label: '闪避头盔' },
+      { value: 'helmets_dex_int', label: '闪避-护盾-头盔' },
+      { value: 'helmets_int', label: '护盾头盔' },
+      { value: 'helmets_str', label: '护甲头盔' },
+      { value: 'helmets_str_dex', label: '护甲-闪避-头盔' },
+      { value: 'helmets_str_int', label: '护甲-护盾-头盔' },
+    ],
+  },
+  {
+    label: '鞋子',
+    value: 'boots',
+    children: [
+      { value: 'boots_dex', label: '闪避鞋子' },
+      { value: 'boots_dex_int', label: '闪避-护盾-鞋子' },
+      { value: 'boots_int', label: '护盾鞋子' },
+      { value: 'boots_str', label: '护甲鞋子' },
+      { value: 'boots_str_dex', label: '护甲-闪避-鞋子' },
+      { value: 'boots_str_int', label: '护甲-护盾-鞋子' },
+    ],
+  },
+  {
+    label: '宝石',
+    value: 'jewel',
+    children: [{ value: 'ruby', label: '红玉' }],
+  },
+]
 
 export const ITEM_RARITY_OPTIONS: Record<ItemRarity, { value: ItemRarity; label: string }> = {
   normal: { value: 'normal', label: '普通' },
@@ -253,13 +311,9 @@ export const isRingAmuletsBelt = (type: ItemType) => {
   return type === 'rings' || type === 'amulets' || type === 'belts'
 }
 
-export const isArmour = (type: ItemType) => {
-  return type === 'armours' || type === 'helmets' || type === 'gloves' || type === 'boots'
-}
+export const ARMOURS = ['gloves', 'boots', 'armours', 'helmets'] as const
+export const ARMOUR_TYPE = ['str', 'dex', 'int', 'str_dex', 'str_int', 'dex_int'] as const
 
-export const ARMOUR_SLOTS = ['gloves', 'boots', 'armours', 'helmets'] as const
-export const ARMOUR_ATTRS = ['str', 'dex', 'int', 'str_dex', 'str_int', 'dex_int'] as const
-
-export type ArmourSlot = (typeof ARMOUR_SLOTS)[number]
-export type ArmourAttr = (typeof ARMOUR_ATTRS)[number]
+export type ArmourSlot = (typeof ARMOURS)[number]
+export type ArmourAttr = (typeof ARMOUR_TYPE)[number]
 export type ArmourItemType = `${ArmourSlot}_${ArmourAttr}`
