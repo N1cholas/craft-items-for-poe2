@@ -43,30 +43,6 @@ const affixFamilies = computed(() => {
 })
 
 const handleSelect = (affix: Affix) => {
-  if (
-    affix.type === 'normal' ||
-    affix.type === 'destruction' ||
-    affix.type === 'marksman' ||
-    affix.type === 'decay' ||
-    affix.type === 'chronomancy' ||
-    affix.type === 'soul' ||
-    affix.type === 'berserking' ||
-    affix.type === 'breach_otherworldly' ||
-    affix.type === 'breach_minion' ||
-    affix.type === 'breach_caster' ||
-    affix.type === 'liquid'
-  ) {
-    const target = itemStore.statusOf(affix)
-
-    target
-      ? itemStore.updateAffix(affix, { level: affix.level })
-      : itemStore.addAffix(affix, {
-          locked: false,
-          desecrated: false,
-          crafted: false,
-        })
-  }
-
   if (affix.type === 'desecrated') {
     itemStore.addAffix(affix, {
       desecrated: true,
@@ -82,6 +58,16 @@ const handleSelect = (affix: Affix) => {
       locked: false,
     })
   }
+
+  const target = itemStore.statusOf(affix)
+
+  target
+    ? itemStore.updateAffix(affix, { level: affix.level })
+    : itemStore.addAffix(affix, {
+        locked: false,
+        desecrated: false,
+        crafted: false,
+      })
 }
 
 const cleanTitle = (affix: Affix): string => {

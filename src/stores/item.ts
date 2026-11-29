@@ -50,8 +50,8 @@ export const useItemStore = defineStore('item', () => {
   watch(
     () => item.value.type,
     (type) => {
+      item.value = createInitItem(type)
       dataStore.loadData(type)
-      item.value = createInitItem(item.value.type)
     },
     { immediate: true },
   )
@@ -241,23 +241,7 @@ export const useItemStore = defineStore('item', () => {
   const affixTierMap = computed(() => {
     const pools = dataStore.dataPool.get(item.value.type) ?? EMPTY_DATA
     const map = new Map<string, number>()
-    if (!pools) return map
-    const all = [
-      ...pools.normal,
-      ...pools.desecrated,
-      ...pools.essence,
-      ...pools.alloy,
-      ...pools.destruction,
-      ...pools.marksman,
-      ...pools.decay,
-      ...pools.chronomancy,
-      ...pools.soul,
-      ...pools.berserking,
-      ...pools.breach_otherworldly,
-      ...pools.breach_minion,
-      ...pools.breach_caster,
-      ...pools.liquid,
-    ]
+    const all = Object.values(pools).flat()
     const byId = new Map<string, Affix[]>()
     for (const a of all) {
       if (!byId.has(a.id)) byId.set(a.id, [])

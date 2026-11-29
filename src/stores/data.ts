@@ -8,8 +8,20 @@ const loaders: Record<ItemType, () => Promise<{ default: DataFile }>> = {
   bow: () => import('@/data/done/bow.json') as Promise<{ default: DataFile }>,
   rings: () => import('@/data/done/rings.json') as Promise<{ default: DataFile }>,
   amulets: () => import('@/data/done/amulets.json') as Promise<{ default: DataFile }>,
-  ruby: () => import('@/data/done/ruby.json') as Promise<{ default: DataFile }>,
   belts: () => import('@/data/done/belts.json') as Promise<{ default: DataFile }>,
+  // 珠宝
+  ruby: () => import('@/data/done/jewels/ruby.json') as Promise<{ default: DataFile }>,
+  lost_ruby: () => import('@/data/done/jewels/lost_ruby.json') as Promise<{ default: DataFile }>,
+  emerald: () => import('@/data/done/jewels/emerald.json') as Promise<{ default: DataFile }>,
+  lost_emerald: () =>
+    import('@/data/done/jewels/lost_emerald.json') as Promise<{ default: DataFile }>,
+  sapphire: () => import('@/data/done/jewels/sapphire.json') as Promise<{ default: DataFile }>,
+  lost_sapphire: () =>
+    import('@/data/done/jewels/lost_sapphire.json') as Promise<{ default: DataFile }>,
+  diamond: () => import('@/data/done/jewels/diamond.json') as Promise<{ default: DataFile }>,
+  lost_diamond: () =>
+    import('@/data/done/jewels/lost_diamond.json') as Promise<{ default: DataFile }>,
+  // 防具
   gloves_str: () => import('@/data/done/gloves/gloves_str.json') as Promise<{ default: DataFile }>,
   gloves_int: () => import('@/data/done/gloves/gloves_int.json') as Promise<{ default: DataFile }>,
   gloves_dex: () => import('@/data/done/gloves/gloves_dex.json') as Promise<{ default: DataFile }>,

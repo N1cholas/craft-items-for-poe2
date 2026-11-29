@@ -130,7 +130,18 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType = 'bow' | 'rings' | 'amulets' | 'ruby' | 'belts' | ArmourItemType
+export type ItemType = 'bow' | 'rings' | 'amulets' | 'belts' | ArmourItemType | Jewels
+
+export type Jewels =
+  | 'ruby'
+  | 'lost_ruby'
+  | 'emerald'
+  | 'lost_emerald'
+  | 'sapphire'
+  | 'lost_sapphire'
+  | 'diamond'
+  | 'lost_diamond'
+
 export type ItemRarity = 'normal' | 'magic' | 'rare'
 
 export type Item = {
@@ -238,7 +249,16 @@ export const ITEM_TYPE_OPTIONS: CascaderProps['options'] = [
   {
     label: '宝石',
     value: 'jewel',
-    children: [{ value: 'ruby', label: '红玉' }],
+    children: [
+      { value: 'ruby', label: '红玉' },
+      { value: 'lost_ruby', label: '失落红玉' },
+      { value: 'emerald', label: '翡翠' },
+      { value: 'lost_emerald', label: '失落翡翠' },
+      { value: 'sapphire', label: '蓝宝石' },
+      { value: 'lost_sapphire', label: '失落蓝宝石' },
+      { value: 'diamond', label: '钻石' },
+      { value: 'lost_diamond', label: '失落钻石' },
+    ],
   },
 ]
 
@@ -265,8 +285,18 @@ export const TYPE_TEXT: Record<AffixType, string> = {
   liquid: '情感',
 }
 
+export const isJewels = (type: ItemType) =>
+  type === 'ruby' ||
+  type === 'emerald' ||
+  type === 'sapphire' ||
+  type === 'diamond' ||
+  type === 'lost_diamond' ||
+  type === 'lost_sapphire' ||
+  type === 'lost_emerald' ||
+  type === 'lost_ruby'
+
 export const limit = (type: ItemType) => {
-  if (type === 'ruby')
+  if (isJewels(type))
     return {
       prefix: 2,
       suffix: 2,
@@ -277,35 +307,6 @@ export const limit = (type: ItemType) => {
     suffix: 3,
   }
 }
-
-export type ArmourType = 'str' | 'dex' | 'int' | 'str-dex' | 'str-int' | 'dex-int'
-
-export const ARMOUR_TYPE_MAP: { value: ArmourType; label: string }[] = [
-  {
-    value: 'dex-int',
-    label: '闪避护盾',
-  },
-  {
-    value: 'str-dex',
-    label: '护甲闪避',
-  },
-  {
-    value: 'str-int',
-    label: '护甲护盾',
-  },
-  {
-    value: 'str',
-    label: '护甲',
-  },
-  {
-    value: 'dex',
-    label: '闪避',
-  },
-  {
-    value: 'int',
-    label: '护盾',
-  },
-]
 
 export const isRingAmuletsBelt = (type: ItemType) => {
   return type === 'rings' || type === 'amulets' || type === 'belts'

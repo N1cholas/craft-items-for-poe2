@@ -1,7 +1,9 @@
 <template>
   <section>
-    <t-typography-title level="h5">插槽绑定</t-typography-title>
-    <div class="socket-wrapper">
+    <t-typography-title v-if="!isJewels(itemStore.item.type)" level="h5">
+      插槽绑定
+    </t-typography-title>
+    <div v-if="!isJewels(itemStore.item.type)" class="socket-wrapper">
       <EqualLayout>
         <template #right>
           <div class="socket-item">
@@ -93,7 +95,7 @@
 import { computed, ref } from 'vue'
 import AffixesPool from '@/components/AffixesPool.vue'
 import { useItemStore } from '@/stores/item.ts'
-import type { AffixType } from '@/types'
+import { type AffixType, isJewels } from '@/types'
 import EqualLayout from '@/components/EqualLayout.vue'
 
 const itemStore = useItemStore()
