@@ -1,0 +1,3007 @@
+{
+  "baseitem": {
+    "href": "Quivers",
+    "cn": "Quiver",
+    "name": 20,
+    "link_name": "<a class=\"ItemClasses  KeywordPopups\" href=\"Quivers\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4a888050d01aafd2870f02aba6d3ac0742b80622aacc648145525ec04db2ad68\">箭袋</a>",
+    "attr": []
+  },
+  "config": {
+    "normal": {
+      "icon": "",
+      "title": "基础"
+    },
+    "rotmother": {
+      "icon": "",
+      "title": "Rotmother's Ducat"
+    },
+    "breach_otherworldly": {
+      "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/daa1af8644da4bbd4e4eb9d3b6da16d0ea7d790ad64314395dc3e543a0193b21&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;变形锁骨&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;起源之树&lt;/span&gt;\">异界的</span>"
+    },
+    "breach_minion": {
+      "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />起源之树</span> 召唤生物"
+    },
+    "breach_caster": {
+      "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />起源之树</span> 施法"
+    },
+    "misc": {
+      "title": "Misc"
+    },
+    "chronomancy": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/96dddbeed82964115634dc781a1801122514ee914858d917a4a730c163e86749\" href=\"Uhtreds_Sidereus\">乌崔德的星辰</a>"
+    },
+    "marksman": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/035fa3878991f734dfabb549197791fa5b4332497a75ded680eb1cdbac4e095b\" href=\"Kolrs_Hunt\">克尔的狩猎</a>"
+    },
+    "decay": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/29b13547b2362766ed65b0a4b205a710f98e66b18b5545c30a72b986facfd5c3\" href=\"Katlas_Gloom\">卡塔拉的阴霾</a>"
+    },
+    "soul": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/52d13a2bfb60d5b6539a042ac608d506897beba383b0f115677b3e0c9c0b2554\" href=\"Medveds_Tending\">梅德维德的照料</a>"
+    },
+    "destruction": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/992f6063f64f49ee196641a7bcbb393238c4f85f6a09d003e05623670f0ca999\" href=\"Thruds_Might\">斯鲁德的神力</a>"
+    },
+    "berserking": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+      "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/4d8487315780c478d0a70b0f1c7aaf4e921392efd27f1bc8a279c67fc2f4d9ae\" href=\"Voranas_Carnage\">沃拉娜的屠戮</a>"
+    },
+    "liquid": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+      "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/51f72ac072ccc9d35bb180b876fd88a12eec97d0db4b5f1c3782186c940d33fe\" href=\"Liquid_Emotions\">液化情感</a>"
+    },
+    "shaper": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+      "title": "The Shaper"
+    },
+    "elder": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+      "title": "The Elder"
+    },
+    "crusader": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+      "title": "圣战者"
+    },
+    "redeemer": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+      "title": "救赎者"
+    },
+    "hunter": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+      "title": "狩猎者"
+    },
+    "warlord": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+      "title": "督军"
+    },
+    "delve": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+      "title": "地心探索"
+    },
+    "incursion": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+      "title": "穿越"
+    },
+    "desecrated": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+      "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b01b58a8844d769824503fa46a2d00615db68dcc3a753e51bf21046bea27747\" href=\"Desecrated_Modifiers\">渎灵词缀</a>"
+    },
+    "veiled": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+      "title": "隐匿"
+    },
+    "master": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+      "title": "工艺工作台"
+    },
+    "essence": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+      "title": "精华"
+    },
+    "perfect_essence": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+      "title": "Perfect 精华 / Alloy"
+    },
+    "bestiary": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+      "title": "猎魔"
+    },
+    "warbands": {
+      "title": "战团"
+    },
+    "sentinel": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+      "title": "重组器"
+    },
+    "infamous": {
+      "title": "Infamous",
+      "icon": ""
+    },
+    "haunted": {
+      "icon": "<span >NecropolisCorpse</span>",
+      "title": "Haunted Modifiers"
+    },
+    "socketable": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+      "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/50e76b71f2fdba48553346c54dc7fddd55c7d968d78b4c582b062b5fc4a54566\">增幅器</a>",
+      "class": "enchantMod"
+    },
+    "bonded": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+      "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e334dd4591b04950890a437ab3ffa4afd3606836093d803d613880cb5b418711\" href=\"Bonded_Modifiers\">绑定词缀</a>",
+      "class": "bondedMod"
+    },
+    "enchant": {
+      "title": "附魔",
+      "class": "enchantMod"
+    },
+    "corrupted": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+      "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e855c4ba4ac280af67ff42620d54f7cb931825200e1ebf698f060edd459dce32\">被腐化</a>",
+      "class": "enchantMod"
+    },
+    "corruption_upgrade": {
+      "title": "Orb of Sacrifice",
+      "class": "enchantMod"
+    },
+    "graft_corrupted": {
+      "title": "Unstable Implant"
+    },
+    "searing": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+      "title": "The Searing Exarch"
+    },
+    "eater": {
+      "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+      "title": "The Eater of Worlds"
+    },
+    "synthesis": {
+      "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+      "title": "虚空忆境",
+      "class": "enchantMod"
+    },
+    "synthesis_corrupted": {
+      "title": "虚空忆境 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e855c4ba4ac280af67ff42620d54f7cb931825200e1ebf698f060edd459dce32\">被腐化</a>",
+      "class": "enchantMod"
+    },
+    "scourgeup": {
+      "title": "异度天灾 Beneficial",
+      "class": "scourged"
+    },
+    "scourgedown": {
+      "title": "异度天灾 Detrimental",
+      "class": "scourged"
+    }
+  },
+  "gen": {
+    "1": "前缀",
+    "2": "后缀"
+  },
+  "opt": {
+    "ModDomainsID": 1,
+    "ids": [0, 21],
+    "attr": [],
+    "ItemClassesCode": "Quiver",
+    "ItemClassesID": 20,
+    "tags": null
+  },
+  "normal": [
+    {
+      "Name": "猫鼬之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(5<span class=\"ndash\">—</span>8)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/20e8c19f74dcf461b2ed39410d354fb3a0c32fdec500b660e1a29f2227c8bd60"
+    },
+    {
+      "Name": "山猫之",
+      "Level": "11",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(9<span class=\"ndash\">—</span>12)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d3e12503665317f0d570d5fbaa2d32f9591c9551b6b76b91e19eb218dbbc1734"
+    },
+    {
+      "Name": "狐狸之",
+      "Level": "22",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(13<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6f141bb80c51beb54c04cf5d01deb944864a295e0b61bb41c5dabae4045135f8"
+    },
+    {
+      "Name": "猎鹰之",
+      "Level": "33",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(17<span class=\"ndash\">—</span>20)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8f137fa4d160dca216286a5bde5e00c0530c77376e1d6c64dbab1a8781eb07df"
+    },
+    {
+      "Name": "豹之",
+      "Level": "44",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(21<span class=\"ndash\">—</span>24)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/1b8e973e47d027148522a13ed6371e8e577e337630bcf35575464f9b38141a4b"
+    },
+    {
+      "Name": "花豹之",
+      "Level": "55",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(25<span class=\"ndash\">—</span>27)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/5998748ffdd5ad46d3ad87b3ab0ac851600a8ddabb27e0dd4f48612f0f6b50a0"
+    },
+    {
+      "Name": "美洲豹之",
+      "Level": "66",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(28<span class=\"ndash\">—</span>30)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/220e73a9ef5e2d72bd8ba709d7b1fe67fb7350bb3a7c270577dc172cb273d9f0"
+    },
+    {
+      "Name": "幻影之",
+      "Level": "74",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["Dexterity"],
+      "DropChance": "1000",
+      "str": "<span class='mod-value'>+(31<span class=\"ndash\">—</span>33)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["attribute"],
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6506735f5450f82cd32bd52df4ba3e059d477dd4d54ac4939ad52b365ecfbc6e"
+    },
+    {
+      "Name": "闪烁的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span> - <span class='mod-value'>3</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/2bfa0f0cc9624189ec0b66b8857453f972c130e5975029d3d6157deffd9814f0"
+    },
+    {
+      "Name": "磨光的",
+      "Level": "8",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(2<span class=\"ndash\">—</span>3)</span> - <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3156dc627ec7d2db5dda9e919b908fb03a67beeb2f7890fb12d36f9a67c1a56d"
+    },
+    {
+      "Name": "抛光的",
+      "Level": "16",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(2<span class=\"ndash\">—</span>4)</span> - <span class='mod-value'>(5<span class=\"ndash\">—</span>8)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/cd3714d07f5cb2687664c12a9c06fdd6284c656ca0ec1fd390edc60439a8c269"
+    },
+    {
+      "Name": "砥砺的",
+      "Level": "33",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span> - <span class='mod-value'>(8<span class=\"ndash\">—</span>11)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/26149941224d0f129a36adb75b04355bc8e4657832b78da281dafd9687267418"
+    },
+    {
+      "Name": "熠熠的",
+      "Level": "46",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(5<span class=\"ndash\">—</span>7)</span> - <span class='mod-value'>(9<span class=\"ndash\">—</span>13)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8a2e893ab6b6dd17fd033147c2e1bbb5477ff9048d679522a01468030da422f7"
+    },
+    {
+      "Name": "韧炼的",
+      "Level": "54",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(6<span class=\"ndash\">—</span>10)</span> - <span class='mod-value'>(12<span class=\"ndash\">—</span>17)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/39defe05b9c704e20db239274521c61941ac5372cd92c0727de6740af78a971b"
+    },
+    {
+      "Name": "锋利的",
+      "Level": "60",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "800",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(7<span class=\"ndash\">—</span>11)</span> - <span class='mod-value'>(14<span class=\"ndash\">—</span>20)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/313052c07c9250723b3592093c5987f4255e73ef07916ffd6a49ab4ad3cbd2e7"
+    },
+    {
+      "Name": "锻炼的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "600",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(10<span class=\"ndash\">—</span>15)</span> - <span class='mod-value'>(18<span class=\"ndash\">—</span>26)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/25f058f8aac7cb250b704ab059df22ca63aed68b2b657485f07abd1d40719932"
+    },
+    {
+      "Name": "迸出的",
+      "Level": "75",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["PhysicalDamage"],
+      "DropChance": "400",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(12<span class=\"ndash\">—</span>19)</span> - <span class='mod-value'>(22<span class=\"ndash\">—</span>32)</span> <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/6934bfff4afd40e48b9c0616440d66d1810a9327c876e92de81267e88db97093\">物理</a>伤害",
+      "fossil_no": ["physical_damage", "damage", "physical", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">物理</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/eea3e939ec5b3859503de7a1f3f9a46e796b00f0b9c9a8d1681cdc47887eadf8"
+    },
+    {
+      "Name": "加热的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span> - <span class='mod-value'>3</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d2ce2691084135400487a58cb5a8fa1a3eba34334945579a7eea6bf7e51c1e90"
+    },
+    {
+      "Name": "闷烧的",
+      "Level": "8",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(3<span class=\"ndash\">—</span>5)</span> - <span class='mod-value'>(6<span class=\"ndash\">—</span>9)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/1452372849d250e319378effd550a1dab7423c3e0c0465f28525dbac82240af9"
+    },
+    {
+      "Name": "冒烟的",
+      "Level": "16",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(6<span class=\"ndash\">—</span>8)</span> - <span class='mod-value'>(10<span class=\"ndash\">—</span>13)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4345d81e00515ff45184b8b52f8f895a576d6d9ccfd2cc70851a4772fe8d145f"
+    },
+    {
+      "Name": "燃烧的",
+      "Level": "33",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(9<span class=\"ndash\">—</span>11)</span> - <span class='mod-value'>(14<span class=\"ndash\">—</span>17)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/de9d664b5b67d813e281b2bb4bdf2797075ba87dd96714bfc5241704ab004d79"
+    },
+    {
+      "Name": "烈火的",
+      "Level": "46",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(12<span class=\"ndash\">—</span>13)</span> - <span class='mod-value'>(18<span class=\"ndash\">—</span>20)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3871893267c52c46c5365def79f7daf7ca586758924c801b1b840f7070ddbeb2"
+    },
+    {
+      "Name": "酷热的",
+      "Level": "54",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(11<span class=\"ndash\">—</span>16)</span> - <span class='mod-value'>(21<span class=\"ndash\">—</span>26)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/23c3fae1d245d307e28de63b3590805b7b989a01cdb9b30cb349a7b9ace14727"
+    },
+    {
+      "Name": "焚烧的",
+      "Level": "60",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "400",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(13<span class=\"ndash\">—</span>19)</span> - <span class='mod-value'>(27<span class=\"ndash\">—</span>32)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/5e7be1440de00daec00c45fb79fc1ebd68b9776b399d6881e9d76655ea5ba3d9"
+    },
+    {
+      "Name": "爆破的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "300",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(20<span class=\"ndash\">—</span>24)</span> - <span class='mod-value'>(33<span class=\"ndash\">—</span>36)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f9f0e745064234bfd56d68fb6f63d4d61b762d659be24ff37cbe780b6bb7d97a"
+    },
+    {
+      "Name": "火化的",
+      "Level": "75",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["FireDamage"],
+      "DropChance": "200",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(25<span class=\"ndash\">—</span>29)</span> - <span class='mod-value'>(37<span class=\"ndash\">—</span>45)</span> 基础<a data-keyword=\"Fire\" href=\"Fire_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/d4df634e4d1e7fcbf2630344f92f221c9e4b3aa40b38f26497963174b6b4323f\">火焰</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3ec72f597eae5872169e329849ab00a4932a2b345cf4a74ce45952e905743653"
+    },
+    {
+      "Name": "结霜的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>1</span> - <span class='mod-value'>(2<span class=\"ndash\">—</span>3)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4afd670f8a66c838eadcbce436dc9d3cd58090271497430740ac27cf673aa471"
+    },
+    {
+      "Name": "冰缓的",
+      "Level": "8",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(3<span class=\"ndash\">—</span>4)</span> - <span class='mod-value'>(5<span class=\"ndash\">—</span>8)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/eed42b75cecd5c6886a88d67702fdf28e63a7b6478ba685fef56097b5956cc39"
+    },
+    {
+      "Name": "结冰的",
+      "Level": "16",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(5<span class=\"ndash\">—</span>6)</span> - <span class='mod-value'>(9<span class=\"ndash\">—</span>11)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8defe83b6bcc5056e174bbad0472c35bac6eab3841f051e57818c59670694939"
+    },
+    {
+      "Name": "寒风的",
+      "Level": "33",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(7<span class=\"ndash\">—</span>8)</span> - <span class='mod-value'>(12<span class=\"ndash\">—</span>14)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3351af874b0eae178c5138419e0a14993961e635dec5033da479d912cdbef64b"
+    },
+    {
+      "Name": "冰冻的",
+      "Level": "46",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(9<span class=\"ndash\">—</span>10)</span> - <span class='mod-value'>(15<span class=\"ndash\">—</span>17)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c92a322e3a498f706428f6e938b0f43a6ef08d6dc15f49df1a1dca5be77aacca"
+    },
+    {
+      "Name": "冻结的",
+      "Level": "54",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(11<span class=\"ndash\">—</span>13)</span> - <span class='mod-value'>(18<span class=\"ndash\">—</span>21)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/be1144c37a5662d2dbb35e1bf5fc81b9af6ba889788da77c364a491ab366411e"
+    },
+    {
+      "Name": "冰河的",
+      "Level": "60",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "400",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(14<span class=\"ndash\">—</span>15)</span> - <span class='mod-value'>(22<span class=\"ndash\">—</span>24)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e62459ab7fdca5e599f9238eff020c9411f63cbc7abe3b537c2fdcbfc5b660cd"
+    },
+    {
+      "Name": "极地的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "300",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span> - <span class='mod-value'>(25<span class=\"ndash\">—</span>31)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e0ca03721e5edce474ceb9e13fa06b87f77109e2399afdf9a9ce77a8b43aba02"
+    },
+    {
+      "Name": "埋葬的",
+      "Level": "75",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ColdDamage"],
+      "DropChance": "200",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(21<span class=\"ndash\">—</span>24)</span> - <span class='mod-value'>(32<span class=\"ndash\">—</span>37)</span> 基础<a data-keyword=\"Cold\" href=\"Cold_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/4832e622f2249e9d5a6332675a4989928885ea29f4bd0843c47d64444b3a5e56\">冰霜</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/315b768b3f8b9a188fb767fb5fe4adb9b2740e6cc281960f2ccb29dac78483c8"
+    },
+    {
+      "Name": "低鸣的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>1</span> - <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/4f2371663d92d9512accd5ef66d7e26d8fb9d46f78c9a6bc6edea307084f73cf"
+    },
+    {
+      "Name": "嗡嗡的",
+      "Level": "8",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>1</span> - <span class='mod-value'>(10<span class=\"ndash\">—</span>15)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/44c4cb564c9dfe01fccaf6b7ae5afb04f89529f834aa4071440949859199613b"
+    },
+    {
+      "Name": "捕捉的",
+      "Level": "16",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>1</span> - <span class='mod-value'>(16<span class=\"ndash\">—</span>22)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/32f9ff8295bbcd03361c62ee999d9af121077f91da19674a09d50489030aa2a6"
+    },
+    {
+      "Name": "劈哩啪啦的",
+      "Level": "33",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>1</span> - <span class='mod-value'>(23<span class=\"ndash\">—</span>27)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d686e56d06abf610502512b2c5bdb98f8c758513bc82f99ff8159ed67e9a5433"
+    },
+    {
+      "Name": "火花的",
+      "Level": "46",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>1</span> - <span class='mod-value'>(28<span class=\"ndash\">—</span>32)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/5f481428e6661a881358f2153615aa293e1f0f50230a32f96bad9823f38aa69b"
+    },
+    {
+      "Name": "电弧的",
+      "Level": "54",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span> - <span class='mod-value'>(33<span class=\"ndash\">—</span>40)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e8953951373e10e4a855630d5dab741930d2f647c8984aa504a76a9c29c5f3f9"
+    },
+    {
+      "Name": "感电的",
+      "Level": "60",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "400",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(1<span class=\"ndash\">—</span>2)</span> - <span class='mod-value'>(41<span class=\"ndash\">—</span>47)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/dc1a5a25c7d4d5bdbc8587de3676ee6061f6e43118731403849dff35e170cc32"
+    },
+    {
+      "Name": "放电的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "300",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(1<span class=\"ndash\">—</span>3)</span> - <span class='mod-value'>(48<span class=\"ndash\">—</span>59)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/76cce8ea49261363e086c0c95c5893b9d085232388d428e347995695000d8d77"
+    },
+    {
+      "Name": "电殛的",
+      "Level": "75",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["LightningDamage"],
+      "DropChance": "200",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>附加 <span class='mod-value'>(1<span class=\"ndash\">—</span>4)</span> - <span class='mod-value'>(60<span class=\"ndash\">—</span>71)</span> 基础<a data-keyword=\"Lightning\" href=\"Lightning_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/5a65ac8ba70c49d654755e7dab7485f66c61a6035528a96efb7bd38fedead0e8\">闪电</a>伤害",
+      "fossil_no": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "adds_no": [],
+      "spawn_no": ["ring", "gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/acae8e437c075bace59fe4f53d702d61ddaca53d7870c1314d98e56f960331d7"
+    },
+    {
+      "Name": "射手之",
+      "Level": "5",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IncreaseSocketedGemLevel"],
+      "DropChance": "500",
+      "str": "所有<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>技能等级 <span class='mod-value'>+1</span>",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "amulet", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/9099820c8adea91bb46ece158b9473c192c21fbdfcf60c4c7af3ff8ea4fac7f8"
+    },
+    {
+      "Name": "成功之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/540726d73963ef5a392e9f1a6f661a4bddafc25c3067a42ef912381b7bae7174"
+    },
+    {
+      "Name": "胜利之",
+      "Level": "11",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c07780d65676bb926600b4889ee2cf8405bfbd953ac4bcdefff2f141818701a3"
+    },
+    {
+      "Name": "凯旋之",
+      "Level": "22",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(10<span class=\"ndash\">—</span>18)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/63d22ed876c77eddbc75b16c3134481c208f057e472564c97426b862e0efa6ba"
+    },
+    {
+      "Name": "征服之",
+      "Level": "33",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(19<span class=\"ndash\">—</span>28)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/71dbffbc63c902437de17a09c558e22be0a42561e56071314cb64984ae4da733"
+    },
+    {
+      "Name": "称霸之",
+      "Level": "44",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(29<span class=\"ndash\">—</span>40)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/ebeebea24002c585278ed88e22d75b89fea0b7b529c8c5483e950255df7b0c40"
+    },
+    {
+      "Name": "勇气之",
+      "Level": "55",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(41<span class=\"ndash\">—</span>53)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/fc99c2ed54e748458e29e78542eaa65a7d8b4e4b13e9a6c65ded30875f4ef0a1"
+    },
+    {
+      "Name": "吸收之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(2<span class=\"ndash\">—</span>3)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/cc660f652a8776e8f168e84fd1f614aa18b2b531265b017f8f91d049dd356771"
+    },
+    {
+      "Name": "逆渗透之",
+      "Level": "12",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(4<span class=\"ndash\">—</span>5)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f0996c483a57415ea26bd94d5f993ca8526b7702144515dc6ad07e5d3fd9e78d"
+    },
+    {
+      "Name": "灌输之",
+      "Level": "23",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(6<span class=\"ndash\">—</span>9)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6cb0bad38e31825b5dd9fce42db1d48291ac2a6fd0f5bd02e3d689f7aeb27896"
+    },
+    {
+      "Name": "裹挟之",
+      "Level": "34",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c7ca01c1870c1c8722b7ef0fc74e69720b7f39dbdb105523a728d8772f912962"
+    },
+    {
+      "Name": "消耗之",
+      "Level": "45",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(15<span class=\"ndash\">—</span>20)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/bf89430d38522bf8fd17b36dc800168379361977c471105183fcb74e183323e7"
+    },
+    {
+      "Name": "虹吸之",
+      "Level": "56",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "DropChance": "750",
+      "str": "每击败一名敌人获得 <span class='mod-value'>(21<span class=\"ndash\">—</span>27)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["weapon", "wand", "staff", "ring", "gloves", "quiver", "trap", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f4f6a2c7d39dc3be907b87aeaa6510558bf5791725ff22535576e0c0f209fbfa"
+    },
+    {
+      "Name": "技巧之",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IncreasedAttackSpeed"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>速度提高 <span class='mod-value'>(5<span class=\"ndash\">—</span>7)</span>%",
+      "fossil_no": ["attack", "speed"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/71a6008204eac1973496fe94580e4208af9fdaac8ddea98c190e2beff5cc65d6"
+    },
+    {
+      "Name": "轻松之",
+      "Level": "22",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IncreasedAttackSpeed"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>速度提高 <span class='mod-value'>(8<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["attack", "speed"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/62bdef8e6ad0a0bba655d5138fd9f92aa207722319f805df71b53ea47bf45de7"
+    },
+    {
+      "Name": "成熟之",
+      "Level": "37",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IncreasedAttackSpeed"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>速度提高 <span class='mod-value'>(11<span class=\"ndash\">—</span>13)</span>%",
+      "fossil_no": ["attack", "speed"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/9a20f6b45afd6721f00b97e51ec565fc969109bf8674e2a5eee45e835c381582"
+    },
+    {
+      "Name": "声望之",
+      "Level": "60",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["IncreasedAttackSpeed"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>速度提高 <span class='mod-value'>(14<span class=\"ndash\">—</span>16)</span>%",
+      "fossil_no": ["attack", "speed"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f2ece1b46e44b989faece7fac7ba94038dad26e9cbf006eb207a4f2dd42f0ae3"
+    },
+    {
+      "Name": "精确的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(11<span class=\"ndash\">—</span>32)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/48a92c7565c073ed636027b47562edf7c6da40fac8e2f1a9b2095f220150521b"
+    },
+    {
+      "Name": "可靠的",
+      "Level": "11",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(33<span class=\"ndash\">—</span>60)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/0e26e07f100e8274c8ac6833d959e94ab969317cd1753fee0bac9cde1ca04f38"
+    },
+    {
+      "Name": "专注的",
+      "Level": "18",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(61<span class=\"ndash\">—</span>84)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d9c8203c64b14893cfef4ddaaa5a1673c88b8368fed032441d706a57a63362e9"
+    },
+    {
+      "Name": "从容的",
+      "Level": "26",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(85<span class=\"ndash\">—</span>123)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3d7c2fed583fc08d95de25c0a1cf48d3f08ffe03dbb0f57f0f5370f56e4ae749"
+    },
+    {
+      "Name": "如一的",
+      "Level": "36",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(124<span class=\"ndash\">—</span>167)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/217f479c46e35c86bc9091223e5996a1fd3d1d6f89003ba1a8eed399f6f03ef3"
+    },
+    {
+      "Name": "稳健的",
+      "Level": "48",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(168<span class=\"ndash\">—</span>236)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d81caeeb3d81ed3f7bfbdc5f06cf720598a5f9bf54d0241e76c01d2eb993d1cb"
+    },
+    {
+      "Name": "狩猎者的",
+      "Level": "58",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "800",
+      "str": "<span class='mod-value'>+(237<span class=\"ndash\">—</span>346)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/14d4505007ffa50d57c5ccb5baccacadca08526c99c2270994b4157a33616720"
+    },
+    {
+      "Name": "游侠的",
+      "Level": "67",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "400",
+      "str": "<span class='mod-value'>+(347<span class=\"ndash\">—</span>450)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6e103e7b17649a6c8f7cd4ecb06bf0e77419fbafcbd9d158316b39be23b2164b"
+    },
+    {
+      "Name": "亚马逊的",
+      "Level": "76",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "DropChance": "200",
+      "str": "<span class='mod-value'>+(451<span class=\"ndash\">—</span>550)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f8265c9abff41bebfe681670f1777551a4798e24ed99a1a89597ffd4a69036bf"
+    },
+    {
+      "Name": "威胁之",
+      "Level": "5",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击率</a>提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span>%",
+      "fossil_no": ["attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/cf8d797dd16713ca048b814e7138c7f59c0662c1336095779b63f14a835e5d41"
+    },
+    {
+      "Name": "浩劫之",
+      "Level": "20",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击率</a>提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>19)</span>%",
+      "fossil_no": ["attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e4a9a22274d4d7b56d7f8bab94d279f75dd10742397788e9196ba4151a9bcd53"
+    },
+    {
+      "Name": "灾害之",
+      "Level": "30",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击率</a>提高 <span class='mod-value'>(20<span class=\"ndash\">—</span>24)</span>%",
+      "fossil_no": ["attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/0103882f6fbdde4ceab627f18feab09588a54122287d4e678658ab136639144a"
+    },
+    {
+      "Name": "灾难之",
+      "Level": "44",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击率</a>提高 <span class='mod-value'>(25<span class=\"ndash\">—</span>29)</span>%",
+      "fossil_no": ["attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/765ec3268d3251439b5d9fabd577a9f03e8c2039216c0e6f49c1ee930f360afe"
+    },
+    {
+      "Name": "灭绝之",
+      "Level": "58",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "DropChance": "250",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击率</a>提高 <span class='mod-value'>(30<span class=\"ndash\">—</span>34)</span>%",
+      "fossil_no": ["attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d905de9a321e1161687ddab4dc51133f5303d407e129cde513aa9bb99d0e155a"
+    },
+    {
+      "Name": "解构之",
+      "Level": "72",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "DropChance": "125",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击率</a>提高 <span class='mod-value'>(35<span class=\"ndash\">—</span>38)</span>%",
+      "fossil_no": ["attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/5bc3e0da08054ec0dac1e9eb7da9437819a12e49d00f7e3c6cbc275a81cdfe52"
+    },
+    {
+      "Name": "怒火之",
+      "Level": "8",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a> <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span>%",
+      "fossil_no": ["damage", "attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8a2f7ef55bd49ba7faee8733f509c4ddfdfa618c1e1c6d16abe024a1c22badbd"
+    },
+    {
+      "Name": "愤怒之",
+      "Level": "21",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a> <span class='mod-value'>(15<span class=\"ndash\">—</span>19)</span>%",
+      "fossil_no": ["damage", "attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/2c6c1df35cae39819e22e80559d3f57adf04eb43d06708f35fefa1af852d426b"
+    },
+    {
+      "Name": "震怒之",
+      "Level": "31",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a> <span class='mod-value'>(20<span class=\"ndash\">—</span>24)</span>%",
+      "fossil_no": ["damage", "attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e4c0a8ab68238d746df8a35206e3ed34daeb65aa997ed6cc220928b532fcf5dc"
+    },
+    {
+      "Name": "狂暴之",
+      "Level": "45",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "DropChance": "500",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>29)</span>%",
+      "fossil_no": ["damage", "attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/cf700c5c6be8f9eb830f7b9e37fbb2a64e49a763b0e5f456e2cd99b4906aac6c"
+    },
+    {
+      "Name": "凶暴之",
+      "Level": "59",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "DropChance": "250",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a> <span class='mod-value'>(30<span class=\"ndash\">—</span>34)</span>%",
+      "fossil_no": ["damage", "attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/fb6fad30d20d6f9015043e9eaec5b7cc7efe7be6deb6e24b08b2b76649239814"
+    },
+    {
+      "Name": "毁灭之",
+      "Level": "74",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "DropChance": "125",
+      "str": "<a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>伤害的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a> <span class='mod-value'>(35<span class=\"ndash\">—</span>39)</span>%",
+      "fossil_no": ["damage", "attack", "critical"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/67c4c523fa3ea15a15128479981693c4233d744d82307282bb4530957eadf33b"
+    },
+    {
+      "Name": "刺穿之",
+      "Level": "11",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ChanceToPierce"],
+      "DropChance": "500",
+      "str": "<span class='mod-value'>(12<span class=\"ndash\">—</span>14)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b68b12da559e1e8e6ad7660988c64e50fbbdeb691d6c60bb7ccb13236438192e"
+    },
+    {
+      "Name": "钻取之",
+      "Level": "26",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ChanceToPierce"],
+      "DropChance": "500",
+      "str": "<span class='mod-value'>(15<span class=\"ndash\">—</span>17)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/fac9e1e863099dfde0bed3a53f3136662993568e1c35239d14938ac53d06d38e"
+    },
+    {
+      "Name": "穿孔之",
+      "Level": "44",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ChanceToPierce"],
+      "DropChance": "500",
+      "str": "<span class='mod-value'>(18<span class=\"ndash\">—</span>20)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/32210dad0b6cefaff0da9c487a6ee4e5d9b4dd3ce1ea2d3faf26028d5bcacc08"
+    },
+    {
+      "Name": "穿钩之",
+      "Level": "61",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ChanceToPierce"],
+      "DropChance": "500",
+      "str": "<span class='mod-value'>(21<span class=\"ndash\">—</span>23)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/5fc961a9480b8428d66e17e2f6fcb31a5a16f11c5995ec09d7be1ef5fbc6d36f"
+    },
+    {
+      "Name": "穿透之",
+      "Level": "77",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ChanceToPierce"],
+      "DropChance": "500",
+      "str": "<span class='mod-value'>(24<span class=\"ndash\">—</span>26)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/9dee5ac8071c7e627534bc530a8b5ab9aadf8620e849cea8134e74db2ec9d3e7"
+    },
+    {
+      "Name": "盈余之",
+      "Level": "46",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["AdditionalArrows"],
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(25<span class=\"ndash\">—</span>40)</span>% 的<a data-keyword=\"SurpassChance\" href=\"Chance_can_Surpass_100%25\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e425fa2249434a2445fd4af2e01bad7f2c9fb2adf68ffffd6dadb08536840802\">溢出几率</a>发射一支额外箭矢",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8b1c5713e09a186c25c394a6038f779ecb3227015a783126adec912414438752"
+    },
+    {
+      "Name": "碎片之",
+      "Level": "80",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["AdditionalArrows"],
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(41<span class=\"ndash\">—</span>60)</span>% 的<a data-keyword=\"SurpassChance\" href=\"Chance_can_Surpass_100%25\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e425fa2249434a2445fd4af2e01bad7f2c9fb2adf68ffffd6dadb08536840802\">溢出几率</a>发射一支额外箭矢",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/898b73158e4e66531c7a69884d2419d089e0951659f8b26b24873fbd9d0d6846"
+    },
+    {
+      "Name": "疾速的",
+      "Level": "14",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileSpeed"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>速度提高 <span class='mod-value'>(10<span class=\"ndash\">—</span>17)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/92ccaccdc5300cc4c80ba2b54b00f0220ab5b2b78351609c16212fe4da53c945"
+    },
+    {
+      "Name": "轻快的",
+      "Level": "27",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileSpeed"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>速度提高 <span class='mod-value'>(18<span class=\"ndash\">—</span>25)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a97683de9f605244bde766134d823f594ef6ab9eeec8310d2cee961d5b0e78bf"
+    },
+    {
+      "Name": "快速的",
+      "Level": "41",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileSpeed"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>速度提高 <span class='mod-value'>(26<span class=\"ndash\">—</span>33)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/1cae7b89f1a83c4b080afb71a20bb8f1ddbd46e9ac80ddfbe0f854940b6bb07d"
+    },
+    {
+      "Name": "急速的",
+      "Level": "55",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileSpeed"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>速度提高 <span class='mod-value'>(34<span class=\"ndash\">—</span>41)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e1a168126481ec4f0a2d14ef6b512aa4c4d33120c32590548a96c94e669a5803"
+    },
+    {
+      "Name": "灵敏的",
+      "Level": "82",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileSpeed"],
+      "DropChance": "1000",
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>速度提高 <span class='mod-value'>(42<span class=\"ndash\">—</span>46)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7041ebc4f5318424f42244d8c17b642ab9ae2b5739e55f0bb3befe91dbe76f62"
+    },
+    {
+      "Name": "敏锐的",
+      "Level": "1",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "DropChance": "500",
+      "str": "弓类技能伤害提高 <span class='mod-value'>(11<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6fad08f6e9efe8a34b2efe3eb529ba14f1d541347277b2f538570e60a3f3f0ac"
+    },
+    {
+      "Name": "尖刻的",
+      "Level": "16",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "DropChance": "500",
+      "str": "弓类技能伤害提高 <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/9049cc6e105046095dc2a776a4058b22f68b77d68ba42e35e06d0cff8a59c346"
+    },
+    {
+      "Name": "凿击的",
+      "Level": "33",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "DropChance": "500",
+      "str": "弓类技能伤害提高 <span class='mod-value'>(31<span class=\"ndash\">—</span>36)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/da9e904de023bd2182dc761d868cb1f14db7e162b9d888151cd2ab5505bebf2d"
+    },
+    {
+      "Name": "锋尖的",
+      "Level": "46",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "DropChance": "500",
+      "str": "弓类技能伤害提高 <span class='mod-value'>(37<span class=\"ndash\">—</span>42)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/e2e7df5d85b2bd9004e305bc2a7dfc4ecf93ab438c834bc6b0413103b5746c2d"
+    },
+    {
+      "Name": "破空的",
+      "Level": "60",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "DropChance": "500",
+      "str": "弓类技能伤害提高 <span class='mod-value'>(43<span class=\"ndash\">—</span>50)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/ee3255855e9eae2b435a2123af8adc186fc234f1632ddc658c20375d65c59651"
+    },
+    {
+      "Name": "穿刺的",
+      "Level": "81",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "DropChance": "500",
+      "str": "弓类技能伤害提高 <span class='mod-value'>(51<span class=\"ndash\">—</span>59)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6d7be3bba227b36588e5e84e7612a7fbbc32da68f8db6c5ad0b71c4ba04b86c6"
+    }
+  ],
+  "corrupted": [
+    {
+      "ModFamilyList": ["IncreasedMana"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(20<span class=\"ndash\">—</span>25)</span> 魔力上限",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["focus", "quiver", "ring", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "Name": "CorruptionIncreasedMana1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/3b6d7f37ff25a4366ad491a0d9f156b7cfa6fe5595b6ca49fd7901cfe9972aae"
+    },
+    {
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(50<span class=\"ndash\">—</span>100)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["attack"],
+      "adds_no": [],
+      "spawn_no": ["helmet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "Name": "CorruptionIncreasedAccuracy1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c5879c5e1acbbe836c475f64e46f074c638707ccc329af8b3bab2a31d1a98d52"
+    },
+    {
+      "ModFamilyList": ["AllDamage"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "伤害提高 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>%",
+      "fossil_no": ["damage"],
+      "adds_no": [],
+      "spawn_no": ["ring", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "Name": "CorruptionAllDamage1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/187250ee0eb2c62025afe0323b7cb38c2ad3648c0aaa5231ba97a0b90f670d51"
+    },
+    {
+      "ModFamilyList": ["IncreasedSpeed"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"SkillSpeed\" href=\"Skill_Speed\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/14e3b962a8e3ac66be0d9374fb251e82bea8b35c34b54e01f86e1c3e9d166d9f\">技能速度</a>提高 <span class='mod-value'>(4<span class=\"ndash\">—</span>6)</span>%",
+      "fossil_no": ["speed"],
+      "adds_no": [],
+      "spawn_no": ["ring", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "Name": "CorruptionIncreasedSkillSpeed1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/a9a2273cee3697aa809c7b6a9a33e5eff306a367c4600a7dd849f689b859ad31"
+    },
+    {
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a>提高 <span class='mod-value'>(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": ["damage", "critical"],
+      "adds_no": [],
+      "spawn_no": ["ring", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "Name": "CorruptionCriticalStrikeMultiplier1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f47d3b340330a619102e8048993bffb62fcf5af7b95446072d9d2e6287e52ae5"
+    },
+    {
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "每击败一名敌人获得 <span class='mod-value'>(20<span class=\"ndash\">—</span>25)</span> 点生命",
+      "fossil_no": ["resource", "life"],
+      "adds_no": [],
+      "spawn_no": ["wand", "staff", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "Name": "CorruptionLifeGainedFromEnemyDeath1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/16e9e535bdc114c4b3dfb9418b5bf6a86e8494df7a4b5c3ed5255a6abdfea85a"
+    },
+    {
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "每击败一名敌人获得 <span class='mod-value'>(10<span class=\"ndash\">—</span>15)</span> 点魔力",
+      "fossil_no": ["resource", "mana"],
+      "adds_no": [],
+      "spawn_no": ["wand", "staff", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "Name": "CorruptionManaGainedFromEnemyDeath1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f13b4cedf93a7161683f0c0a9bb4d896a05a8c99924b334b6387b55ff55bb846"
+    },
+    {
+      "ModFamilyList": ["ChanceToPierce"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "Name": "CorruptionChanceToPierce1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d21a9a5ebce59b84a1fdd27d053dee159e2029a92033f3a6caf2ec6db098bef3"
+    },
+    {
+      "ModFamilyList": ["ChainFromTerrain"],
+      "ModGenerationTypeID": "5",
+      "Level": "1",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>击中地形时有 <span class='mod-value'>(10<span class=\"ndash\">—</span>20)</span>% 的几率额外<a data-keyword=\"Chain\" href=\"Chain\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fd85fa43c5e931b9daa6984c0fa0619afe2794eddef15d64be0103a97f445d7d\">连锁</a>一次",
+      "fossil_no": [],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "Name": "CorruptionChainFromTerrain1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/ab27705a8b2d793bbc2d8892e4c617631427b6f3f4c32fecad71323b59ca666f"
+    }
+  ],
+  "desecrated": [
+    {
+      "Name": "阿曼娜姆的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileDamage"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>对 2 米内的敌人造成的击中伤害提高 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>%",
+      "fossil_no": ["unveiled_mod", "amanamu_mod", "damage"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "amanamu_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingamanamu_mod\" data-tag=\"amanamu_mod\"><i>amanamu</i></span>",
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/8f1ec9cd4f4f094716eae6d9313e1fc7d6ff6b7772cf2bbeacc68faf62250895"
+    },
+    {
+      "Name": "古加尔的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileDamage"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>对 6 米外的敌人造成的击中伤害提高 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>%",
+      "fossil_no": ["unveiled_mod", "kurgal_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "kurgal_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingkurgal_mod\" data-tag=\"kurgal_mod\"><i>kurgal</i></span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/75e293ceeeffde7d5b44cc3025f94c09df0299a76e1a929cfd47f46c4abcb06e"
+    },
+    {
+      "Name": "阿曼娜姆之",
+      "Level": "65",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>对 2 米内的敌人的<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a>提高 <span class='mod-value'>(18<span class=\"ndash\">—</span>26)</span>%",
+      "fossil_no": ["unveiled_mod", "amanamu_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "amanamu_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingamanamu_mod\" data-tag=\"amanamu_mod\"><i>amanamu</i></span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/46621aa351d9993afaecf3911ca616ade18c98fe6d556fae789b440cba30372e"
+    },
+    {
+      "Name": "古加尔之",
+      "Level": "65",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["ManaCostEfficiency"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "魔力消耗<a data-keyword=\"Efficiency\" href=\"Efficiency\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/30056995ca8920f12a232330fa0b72ac52c1615b888ddd6a5b71a884a47c10f2\">效能</a>提高 <span class='mod-value'>(6<span class=\"ndash\">—</span>10)</span>%",
+      "fossil_no": ["resource", "unveiled_mod", "kurgal_mod", "mana"],
+      "adds_no": [],
+      "spawn_no": ["helmet", "gloves", "focus", "quiver", "default", "kurgal_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingkurgal_mod\" data-tag=\"kurgal_mod\"><i>kurgal</i></span>",
+        "<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7cc7fd78ab36dd0abd43ab7355bb99b7f86a4225743d0d1aa507301037504304"
+    },
+    {
+      "Name": "古加尔之",
+      "Level": "65",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["CriticalStrikeChanceIncrease"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>对 6 米外的敌人的<a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e02eca66149f84acadc8a655756e2c814aeacd8bc830334ec7ecf09d624da234\">暴击</a>几率提高 <span class='mod-value'>(18<span class=\"ndash\">—</span>26)</span>%",
+      "fossil_no": ["unveiled_mod", "kurgal_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "kurgal_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingkurgal_mod\" data-tag=\"kurgal_mod\"><i>kurgal</i></span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/c6f013614fa43a0ffe567591c7f90061ce58079dd23fb4acf40f1a0a56cdb469"
+    },
+    {
+      "Name": "乌拉曼之",
+      "Level": "65",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["AdditionalProjectiles"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "移动时，<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/00901c64185ed49862fa17d168e426002df8295076ee3a0471110fa74c9e54bc\">攻击</a>有 <span class='mod-value'>(8<span class=\"ndash\">—</span>12)</span>% 的几率额外发射两个<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>",
+      "fossil_no": ["unveiled_mod", "ulaman_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "ulaman_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingulaman_mod\" data-tag=\"ulaman_mod\"><i>ulaman</i></span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/d738299f4ad117ab07bc4ea3229cf69ca491434c47c909b741e86a7f80850f2d"
+    },
+    {
+      "Name": "乌拉曼之",
+      "Level": "65",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": ["LifeCost"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "技能的魔力消耗的 <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span>% <a data-keyword=\"StatConversion\" href=\"Stat_Conversion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/242068987f83ff32aef55f86d50707c4f5e74357dbf8691598bc76bb17e8b7fd\">转化</a>为生命消耗",
+      "fossil_no": ["resource", "unveiled_mod", "ulaman_mod", "life"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "ulaman_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingulaman_mod\" data-tag=\"ulaman_mod\"><i>ulaman</i></span>",
+        "<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/21850e0d3db65bac48dd4c5b6de55f5321b72574520a43c49dc2d53aeb37ca62"
+    },
+    {
+      "Name": "乌拉曼的",
+      "Level": "65",
+      "ModGenerationTypeID": "1",
+      "ModFamilyList": ["ProjectileDamage"],
+      "type": "Desecrated",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>速度的增幅和减益也会作用于<a data-keyword=\"Bow\" href=\"Bows\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/a70789a7743dc5c0cae4ebb0167e5d9549796f8e785aa4dd6bc3215b280810f4\">弓类</a>伤害",
+      "fossil_no": ["unveiled_mod", "ulaman_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default", "ulaman_mod"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingulaman_mod\" data-tag=\"ulaman_mod\"><i>ulaman</i></span>"
+      ],
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f1e773c6ff2af464313a7aab568328f8bdfc30660dedfaf18f63df16bc607921"
+    }
+  ],
+  "breach_otherworldly": [],
+  "breach_minion": [],
+  "breach_caster": [],
+  "corruption_upgrade": [
+    {
+      "Level": "1",
+      "ModFamilyList": ["AllDamage"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "伤害提高 <span class='mod-value'>(40<span class=\"ndash\">—</span>60)</span>%",
+      "fossil_no": ["upgraded_corruption_mod", "damage"],
+      "adds_no": [],
+      "spawn_no": ["ring", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "Name": "CorruptionUpgradeAllDamage1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/778cf82f8da57081309cdc69bb0be25da019e3b22ebcbb30093154592f1a31ea"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["ChainFromTerrain"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Projectile\" href=\"Projectile\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e40de90024293448004f96f9a264021b0bc9193ee046140ce2fa00d488d646f7\">投射物</a>击中地形时有 <span class='mod-value'>(25<span class=\"ndash\">—</span>40)</span>% 的几率额外<a data-keyword=\"Chain\" href=\"Chain\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fd85fa43c5e931b9daa6984c0fa0619afe2794eddef15d64be0103a97f445d7d\">连锁</a>一次",
+      "fossil_no": ["upgraded_corruption_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "Name": "CorruptionUpgradeChainFromTerrain1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b18378d1165cdc651f43a671077035bb3b10fb8bca01a245934db7850f9a4146"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["ChanceToPierce"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>(50<span class=\"ndash\">—</span>75)</span>% 的几率<a data-keyword=\"Pierce\" href=\"Pierce\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/bfa37f43ff1e2b4f1003c4dc9845dc1ffc81ca7aa6a7bd299431b1d18d08be35\">穿透</a>一个敌人",
+      "fossil_no": ["upgraded_corruption_mod"],
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "mod_no": [],
+      "Name": "CorruptionUpgradeChanceToPierce1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/74ad07e6bf9e4b9733d1ed8dc457aa1a5328c351692a379ea73318c511090f02"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["CriticalStrikeMultiplier"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/87c86f792575e8383a6ef64e8209a21cd2bbc2e6c876057adf946161dc268303\">暴击伤害加成</a>提高 <span class='mod-value'>(30<span class=\"ndash\">—</span>50)</span>%",
+      "fossil_no": ["upgraded_corruption_mod", "damage", "critical"],
+      "adds_no": [],
+      "spawn_no": ["ring", "quiver", "default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>",
+        "<span class=\"badge bg-primary craftingcritical\" data-tag=\"critical\">暴击</span>"
+      ],
+      "Name": "CorruptionUpgradeCriticalStrikeMultiplier1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/dc927f86f12fd0ac3ef6f90e372af01206307d985feff5c37aba7b97377c97c8"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(150<span class=\"ndash\">—</span>300)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "fossil_no": ["upgraded_corruption_mod", "attack"],
+      "adds_no": [],
+      "spawn_no": ["helmet", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "Name": "CorruptionUpgradeIncreasedAccuracy1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/839792e3f88fc98ce5da9be8321dcfc1c326d37d77ab9a5fed8643cfb089cc23"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["IncreasedMana"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(80<span class=\"ndash\">—</span>100)</span> 魔力上限",
+      "fossil_no": ["resource", "upgraded_corruption_mod", "mana"],
+      "adds_no": [],
+      "spawn_no": ["focus", "quiver", "ring", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "Name": "CorruptionUpgradeIncreasedMana1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/f269456ab67321ed3af56b5cb28f0a48bfe4d9ce6558130ad79200d7cdb10d44"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["IncreasedSpeed"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"SkillSpeed\" href=\"Skill_Speed\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/14e3b962a8e3ac66be0d9374fb251e82bea8b35c34b54e01f86e1c3e9d166d9f\">技能速度</a>提高 <span class='mod-value'>(8<span class=\"ndash\">—</span>16)</span>%",
+      "fossil_no": ["upgraded_corruption_mod", "speed"],
+      "adds_no": [],
+      "spawn_no": ["ring", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingspeed\" data-tag=\"speed\">速度</span>"],
+      "Name": "CorruptionUpgradeIncreasedSkillSpeed1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/49bd2b8c23cf21f762bd15dd7e50250e7d6b8a00feb8f2a9e175e34dc44eea08"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["ChaosResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">混沌抗性</a> <span class='mod-value'>+(10<span class=\"ndash\">—</span>13)</span>%",
+      "fossil_no": ["chaos_resistance", "upgraded_corruption_mod", "chaos", "resistance"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">混沌</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelChaosResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/b631916b7125818346eb45a503413c16e3a944ca76ab80779b2d375cb6184b78"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["ColdResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">冰霜抗性</a> <span class='mod-value'>+(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [
+        "cold_resistance",
+        "elemental_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">冰霜</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelColdResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/6319fb9b9d0d0b404bf763465a9b47b4ee08d04961a69a5853e2dcbb37ef0572"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["Dexterity"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(14<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>",
+      "fossil_no": ["upgraded_corruption_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelDexterity1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/46da2727c510414f48883be84f9d6fe5e1dd33aa2f02713b7134d10b5d5c2687"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["FireResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">火焰抗性</a> <span class='mod-value'>+(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [
+        "elemental_resistance",
+        "fire_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">火焰</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelFireResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/7ef722ced6bfb0da990598b51076deae3491295c48e78ee065bcd138bac01b22"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["Intelligence"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(14<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a>",
+      "fossil_no": ["upgraded_corruption_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelIntelligence1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/09888f672b51b7a3e47a20dfd980c0cc6deb8d8f056f5d454501e79d7a951649"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["LightningResistance"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/254399af6c82d84ee42e2ae41bef40273be0641a9c85ccc98a24c5973f70c1ed\">闪电抗性</a> <span class='mod-value'>+(15<span class=\"ndash\">—</span>20)</span>%",
+      "fossil_no": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">元素</span>",
+        "<span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">闪电</span>",
+        "<span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">抗性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelLightningResist1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/95a1d19e97b46e4b8b30f6c5e81813068f1f325e7ad80c4f27e814348a9b0487"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["Strength"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "<span class='mod-value'>+(14<span class=\"ndash\">—</span>16)</span> <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>",
+      "fossil_no": ["upgraded_corruption_mod", "attribute"],
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "Name": "CorruptionUpgradeJewelStrength1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/66e0ea334c296a18d0af5e74eb36228d568cc6371772e76b8e8b5dac6081f5ce"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["LifeGainedFromEnemyDeath"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "每击败一名敌人获得 <span class='mod-value'>(40<span class=\"ndash\">—</span>55)</span> 点生命",
+      "fossil_no": ["resource", "upgraded_corruption_mod", "life"],
+      "adds_no": [],
+      "spawn_no": ["wand", "staff", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftinglife\" data-tag=\"life\">生命</span>"],
+      "Name": "CorruptionUpgradeLifeGainedFromEnemyDeath1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/802acfd9e5def107f9464f84321774d605beb9fb33af30a77c3c300302354964"
+    },
+    {
+      "Level": "1",
+      "ModFamilyList": ["ManaGainedFromEnemyDeath"],
+      "ModGenerationTypeID": "3",
+      "DropChance": 1,
+      "str": "每击败一名敌人获得 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span> 点魔力",
+      "fossil_no": ["resource", "upgraded_corruption_mod", "mana"],
+      "adds_no": [],
+      "spawn_no": ["wand", "staff", "quiver", "default"],
+      "mod_no": ["<span class=\"badge bg-primary craftingmana\" data-tag=\"mana\">魔力</span>"],
+      "Name": "CorruptionUpgradeManaGainedFromEnemyDeath1",
+      "mod_fossil_item": [],
+      "hover": "https://cdn.poe2db.tw/cache2/cn/Poe_Data_Mods_hover/0aba103de409254970be6a60923b2aadb9bc820cc35c985f09d79ea48d7fe96a"
+    }
+  ],
+  "master": [],
+  "essence": [
+    {
+      "type": "essence",
+      "Level": "11",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/81489dc1b48eca49107d89269a448c2a1483f9c105fc5e46be952584c9e80d47\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />次级永恒精华</a>",
+      "Code": "Strength2",
+      "ModFamilyList": ["Strength"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(9<span class=\"ndash\">—</span>12)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "belt",
+        "str_armour",
+        "str_dex_armour",
+        "str_int_armour",
+        "str_dex_int_armour",
+        "mace",
+        "axe",
+        "sword",
+        "spear",
+        "flail",
+        "crossbow",
+        "sceptre",
+        "talisman",
+        "default"
+      ],
+      "reqlvl": 8,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "11",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/81489dc1b48eca49107d89269a448c2a1483f9c105fc5e46be952584c9e80d47\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />次级永恒精华</a>",
+      "Code": "Dexterity2",
+      "ModFamilyList": ["Dexterity"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(9<span class=\"ndash\">—</span>12)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "reqlvl": 8,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "11",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/81489dc1b48eca49107d89269a448c2a1483f9c105fc5e46be952584c9e80d47\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />次级永恒精华</a>",
+      "Code": "Intelligence2",
+      "ModFamilyList": ["Intelligence"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(9<span class=\"ndash\">—</span>12)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "helmet",
+        "int_armour",
+        "str_int_armour",
+        "dex_int_armour",
+        "str_dex_int_armour",
+        "dagger",
+        "warstaff",
+        "flail",
+        "wand",
+        "staff",
+        "sceptre",
+        "trap",
+        "talisman",
+        "default"
+      ],
+      "reqlvl": 8,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "33",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/7029fec986f52515f2ccf5afcb08e17976f0815272c5249d9a89b9e3e31c5099\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />永恒精华</a>",
+      "Code": "Strength4",
+      "ModFamilyList": ["Strength"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(17<span class=\"ndash\">—</span>20)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "belt",
+        "str_armour",
+        "str_dex_armour",
+        "str_int_armour",
+        "str_dex_int_armour",
+        "mace",
+        "axe",
+        "sword",
+        "spear",
+        "flail",
+        "crossbow",
+        "sceptre",
+        "talisman",
+        "default"
+      ],
+      "reqlvl": 26,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "33",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/7029fec986f52515f2ccf5afcb08e17976f0815272c5249d9a89b9e3e31c5099\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />永恒精华</a>",
+      "Code": "Dexterity4",
+      "ModFamilyList": ["Dexterity"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(17<span class=\"ndash\">—</span>20)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "reqlvl": 26,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "33",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/7029fec986f52515f2ccf5afcb08e17976f0815272c5249d9a89b9e3e31c5099\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />永恒精华</a>",
+      "Code": "Intelligence4",
+      "ModFamilyList": ["Intelligence"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(17<span class=\"ndash\">—</span>20)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "helmet",
+        "int_armour",
+        "str_int_armour",
+        "dex_int_armour",
+        "str_dex_int_armour",
+        "dagger",
+        "warstaff",
+        "flail",
+        "wand",
+        "staff",
+        "sceptre",
+        "trap",
+        "talisman",
+        "default"
+      ],
+      "reqlvl": 26,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "58",
+      "DropChance": 0,
+      "ModGenerationTypeID": "1",
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "fossil_no": ["attack"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/741be00a619c0a2515ba9057321e742f9a9e3af944bba8084e0089d8d515ad8e\" href=\"Greater_Essence_of_Battle\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttackEssence.webp\" alt=\"GreaterAttackEssence\" height=\"16\" />强效激战精华</a>",
+      "Code": "LocalIncreasedAccuracy7",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "str": "<span class='mod-value'>+(237<span class=\"ndash\">—</span>346)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "adds_no": [],
+      "spawn_no": ["weapon", "default"],
+      "reqlvl": 46,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "58",
+      "DropChance": 0,
+      "ModGenerationTypeID": "1",
+      "mod_no": ["<span class=\"badge bg-primary craftingattack\" data-tag=\"attack\">攻击</span>"],
+      "fossil_no": ["attack"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/741be00a619c0a2515ba9057321e742f9a9e3af944bba8084e0089d8d515ad8e\" href=\"Greater_Essence_of_Battle\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttackEssence.webp\" alt=\"GreaterAttackEssence\" height=\"16\" />强效激战精华</a>",
+      "Code": "IncreasedAccuracy7",
+      "ModFamilyList": ["IncreasedAccuracy"],
+      "str": "<span class='mod-value'>+(237<span class=\"ndash\">—</span>346)</span> <a data-keyword=\"Accuracy\" href=\"Accuracy\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0259d19da08f1c343788094a0d9e2b9224749d9add77d95fe3801608f99642a0\">命中</a>值",
+      "adds_no": [],
+      "spawn_no": ["gloves", "helmet", "ring", "amulet", "quiver", "default"],
+      "reqlvl": 46,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "55",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/39f57d68c12f7f318a0c7dc6ce63c8ee7feecc17fd4682337628235cdcb75d08\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />强效永恒精华</a>",
+      "Code": "Strength6",
+      "ModFamilyList": ["Strength"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(25<span class=\"ndash\">—</span>27)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "belt",
+        "str_armour",
+        "str_dex_armour",
+        "str_int_armour",
+        "str_dex_int_armour",
+        "mace",
+        "axe",
+        "sword",
+        "spear",
+        "flail",
+        "crossbow",
+        "sceptre",
+        "talisman",
+        "default"
+      ],
+      "reqlvl": 44,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "55",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/39f57d68c12f7f318a0c7dc6ce63c8ee7feecc17fd4682337628235cdcb75d08\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />强效永恒精华</a>",
+      "Code": "Dexterity6",
+      "ModFamilyList": ["Dexterity"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(25<span class=\"ndash\">—</span>27)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "gloves",
+        "quiver",
+        "dex_armour",
+        "dex_int_armour",
+        "str_dex_armour",
+        "str_dex_int_armour",
+        "sword",
+        "spear",
+        "claw",
+        "warstaff",
+        "dagger",
+        "bow",
+        "crossbow",
+        "trap",
+        "default"
+      ],
+      "reqlvl": 44,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    },
+    {
+      "type": "essence",
+      "Level": "55",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [
+        "<span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">属性</span>"
+      ],
+      "fossil_no": ["attribute"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/39f57d68c12f7f318a0c7dc6ce63c8ee7feecc17fd4682337628235cdcb75d08\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />强效永恒精华</a>",
+      "Code": "Intelligence6",
+      "ModFamilyList": ["Intelligence"],
+      "str": "<a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/0b81dc1d53c2e4c9e9103d306fd866f2980bdbda23313e07e1d8b8a4914b64d7\">力量</a>、<a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/74437ec3c872bacc62df00ec974dd3279caaa651de276d567a2b1ee4d742d924\">敏捷</a>或<a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/e16115e8ea92e32924c7c4a247c1a59a5bb2de186caa904bb22dc5a5e80acf69\">智慧</a> <span class='mod-value'>+(25<span class=\"ndash\">—</span>27)</span>",
+      "adds_no": [],
+      "spawn_no": [
+        "ring",
+        "amulet",
+        "helmet",
+        "int_armour",
+        "str_int_armour",
+        "dex_int_armour",
+        "str_dex_int_armour",
+        "dagger",
+        "warstaff",
+        "flail",
+        "wand",
+        "staff",
+        "sceptre",
+        "trap",
+        "talisman",
+        "default"
+      ],
+      "reqlvl": 44,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": false
+    }
+  ],
+  "delve": [],
+  "incursion": [],
+  "elder": [],
+  "shaper": [],
+  "crusader": [],
+  "redeemer": [],
+  "hunter": [],
+  "warlord": [],
+  "veiled": [],
+  "scourgeup": [],
+  "scourgedown": [],
+  "bestiary": [],
+  "haunted": [],
+  "sentinel": [],
+  "synthesis": [],
+  "synthesis_corrupted": [],
+  "infamous": [],
+  "searing": [],
+  "eater": [],
+  "enchant": [],
+  "warbands": [],
+  "graft_corrupted": [],
+  "perfect_essence": [
+    {
+      "type": "essence",
+      "Level": "60",
+      "DropChance": 0,
+      "ModGenerationTypeID": "1",
+      "mod_no": ["<span class=\"badge bg-primary craftingdamage\" data-tag=\"damage\">伤害</span>"],
+      "fossil_no": ["damage"],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/efc5784453c7ceae0c9c99676bf4e29c3ea1de1eaf149a3e9697d1febd372480\" href=\"Essence_of_Hysteria\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceHysteria.webp\" alt=\"CorruptedEssenceHysteria\" height=\"16\" />浮夸精华</a>",
+      "Code": "DamageWithBows5",
+      "ModFamilyList": ["DamageWithWeaponTypeSkill"],
+      "str": "弓类技能伤害提高 <span class='mod-value'>(43<span class=\"ndash\">—</span>50)</span>%",
+      "adds_no": [],
+      "spawn_no": ["quiver", "default"],
+      "reqlvl": 48,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": true
+    },
+    {
+      "type": "essence",
+      "Level": "1",
+      "DropChance": 0,
+      "ModGenerationTypeID": "1",
+      "mod_no": [],
+      "fossil_no": [],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/4fb1f0173d948f4e0c2336b00464603a9fbc77a0657130e3dbcd7589e5bfa713\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />深渊精华</a>",
+      "Code": "EssenceAbyssPrefix",
+      "ModFamilyList": ["EssenceAbyss"],
+      "str": "<a data-keyword=\"MarkofAbyssalLord\" href=\"Mark_of_the_Abyssal_Lord\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/7920e4d3c9a906ae1c4f7d8a68e329fb1942a72084efd6fbdcf9709a116c2adc\">深渊领主的印记</a>",
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "reqlvl": 0,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": true
+    },
+    {
+      "type": "essence",
+      "Level": "1",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [],
+      "fossil_no": [],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/4fb1f0173d948f4e0c2336b00464603a9fbc77a0657130e3dbcd7589e5bfa713\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />深渊精华</a>",
+      "Code": "EssenceAbyssSuffix",
+      "ModFamilyList": ["EssenceAbyss"],
+      "str": "<a data-keyword=\"MarkofAbyssalLord\" href=\"Mark_of_the_Abyssal_Lord\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/7920e4d3c9a906ae1c4f7d8a68e329fb1942a72084efd6fbdcf9709a116c2adc\">深渊领主的印记</a>",
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "reqlvl": 0,
+      "IsPerfect": "0",
+      "IsAlloy": false,
+      "Removes": true
+    },
+    {
+      "type": "essence",
+      "Level": "45",
+      "DropChance": 0,
+      "ModGenerationTypeID": "2",
+      "mod_no": [],
+      "fossil_no": [],
+      "Name": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_BaseItemTypes_hover/95910eb87ddb0bb20709e6e185c8aff893bdbac7d5bf16cc1900af119ced7fa4\" href=\"Mystic_Alloy\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/CelestialVerisium.webp\" alt=\"CelestialVerisium\" height=\"16\" />神秘合金</a>",
+      "Code": "AlloyChanceToChain1",
+      "ModFamilyList": ["Chain"],
+      "str": "<span class='mod-value'>(25<span class=\"ndash\">—</span>35)</span>% 的几率额外<a data-keyword=\"Chain\" href=\"Chain\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/fd85fa43c5e931b9daa6984c0fa0619afe2794eddef15d64be0103a97f445d7d\">连锁</a>一次",
+      "adds_no": [],
+      "spawn_no": ["default"],
+      "reqlvl": 36,
+      "IsPerfect": "0",
+      "IsAlloy": true,
+      "Removes": true
+    }
+  ],
+  "liquid": [],
+  "chronomancy": [],
+  "marksman": [],
+  "decay": [],
+  "soul": [],
+  "destruction": [],
+  "berserking": [],
+  "rotmother": [],
+  "socketable": [],
+  "bonded": []
+}

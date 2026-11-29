@@ -21,6 +21,29 @@ const loaders: Record<ItemType, () => Promise<{ default: DataFile }>> = {
     import('@/data/done/two_handed/two_hand_maces.json') as Promise<{ default: DataFile }>,
   two_hand_swords: () =>
     import('@/data/done/two_handed/two_hand_swords.json') as Promise<{ default: DataFile }>,
+  // 单手武器
+  claws: () => import('@/data/done/one_handed/claws.json') as Promise<{ default: DataFile }>,
+  daggers: () => import('@/data/done/one_handed/daggers.json') as Promise<{ default: DataFile }>,
+  flails: () => import('@/data/done/one_handed/flails.json') as Promise<{ default: DataFile }>,
+  one_hand_axes: () =>
+    import('@/data/done/one_handed/one_hand_axes.json') as Promise<{ default: DataFile }>,
+  one_hand_maces: () =>
+    import('@/data/done/one_handed/one_hand_maces.json') as Promise<{ default: DataFile }>,
+  one_hand_swords: () =>
+    import('@/data/done/one_handed/one_hand_swords.json') as Promise<{ default: DataFile }>,
+  sceptres: () => import('@/data/done/one_handed/sceptres.json') as Promise<{ default: DataFile }>,
+  spears: () => import('@/data/done/one_handed/spears.json') as Promise<{ default: DataFile }>,
+  wands: () => import('@/data/done/one_handed/wands.json') as Promise<{ default: DataFile }>,
+  // 副手
+  bucklers: () => import('@/data/done/off_hand/bucklers.json') as Promise<{ default: DataFile }>,
+  foci: () => import('@/data/done/off_hand/foci.json') as Promise<{ default: DataFile }>,
+  quivers: () => import('@/data/done/off_hand/quivers.json') as Promise<{ default: DataFile }>,
+  shields_str: () =>
+    import('@/data/done/off_hand/shields_str.json') as Promise<{ default: DataFile }>,
+  shields_str_dex: () =>
+    import('@/data/done/off_hand/shields_str_dex.json') as Promise<{ default: DataFile }>,
+  shields_str_int: () =>
+    import('@/data/done/off_hand/shields_str_int.json') as Promise<{ default: DataFile }>,
   // 首饰和腰带
   rings: () => import('@/data/done/rings.json') as Promise<{ default: DataFile }>,
   amulets: () => import('@/data/done/amulets.json') as Promise<{ default: DataFile }>,

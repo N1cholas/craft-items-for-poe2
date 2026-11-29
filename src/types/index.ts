@@ -130,7 +130,15 @@ export type Affix = {
   removes?: boolean
 }
 
-export type ItemType = TwoHandedWeapon | 'rings' | 'amulets' | 'belts' | ArmourItemType | Jewels
+export type ItemType =
+  | TwoHandedWeapon
+  | OneHandedWeapon
+  | OffHand
+  | 'rings'
+  | 'amulets'
+  | 'belts'
+  | ArmourItemType
+  | Jewels
 
 export type TwoHandedWeapon =
   | 'bow'
@@ -142,6 +150,20 @@ export type TwoHandedWeapon =
   | 'two_hand_axes'
   | 'two_hand_maces'
   | 'two_hand_swords'
+
+export type OneHandedWeapon =
+  | 'claws'
+  | 'daggers'
+  | 'flails'
+  | 'one_hand_axes'
+  | 'one_hand_maces'
+  | 'one_hand_swords'
+  | 'sceptres'
+  | 'spears'
+  | 'wands'
+
+export type OffHand =
+  'bucklers' | 'foci' | 'quivers' | 'shields_str' | 'shields_str_dex' | 'shields_str_int'
 
 export type Jewels =
   | 'ruby'
@@ -208,6 +230,33 @@ export const ITEM_TYPE_OPTIONS: CascaderProps['options'] = [
       { value: 'two_hand_axes', label: '双手斧' },
       { value: 'two_hand_maces', label: '双手锤' },
       { value: 'two_hand_swords', label: '双手剑' },
+    ],
+  },
+  {
+    label: '单手武器',
+    value: 'one_hand_weapon',
+    children: [
+      { value: 'claws', label: '爪' },
+      { value: 'daggers', label: '匕首' },
+      { value: 'flails', label: '连枷' },
+      { value: 'one_hand_axes', label: '单手斧' },
+      { value: 'one_hand_maces', label: '单手锤' },
+      { value: 'one_hand_swords', label: '单手剑' },
+      { value: 'sceptres', label: '权杖' },
+      { value: 'spears', label: '长矛' },
+      { value: 'wands', label: '法杖' },
+    ],
+  },
+  {
+    label: '副手',
+    value: 'off_hand',
+    children: [
+      { value: 'bucklers', label: '小圆盾' },
+      { value: 'foci', label: '法器' },
+      { value: 'quivers', label: '箭袋' },
+      { value: 'shields_str', label: '护甲盾' },
+      { value: 'shields_str_dex', label: '护甲-闪避-盾' },
+      { value: 'shields_str_int', label: '护甲-护盾-盾' },
     ],
   },
   {
