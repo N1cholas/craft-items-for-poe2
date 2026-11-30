@@ -196,6 +196,7 @@ export type Item = {
   maxCrafted: number
   maxDesecrated: number
   socket: Socket
+  omen: Omen
 }
 
 export type AffixStatus = {
@@ -388,3 +389,57 @@ export const ARMOUR_TYPE = ['str', 'dex', 'int', 'str_dex', 'str_int', 'dex_int'
 export type ArmourSlot = (typeof ARMOURS)[number]
 export type ArmourAttr = (typeof ARMOUR_TYPE)[number]
 export type ArmourItemType = `${ArmourSlot}_${ArmourAttr}`
+
+export type Omen = {
+  whittling: boolean
+  sinistralErasure: boolean
+  dextralErasure: boolean
+  sinistralCoronation: boolean
+  dextralCoronation: boolean
+  homogenisingCoronation: boolean
+  greaterExaltation: boolean
+  sinistralExaltation: boolean
+  dextralExaltation: boolean
+  greaterAnnulment: boolean
+  sinistralAnnulment: boolean
+  dextralAnnulment: boolean
+  dextralCrystallisation: boolean
+  sinistralCrystallisation: boolean
+  abyssalEchoes: boolean
+  theSovereign: boolean
+  theLiege: boolean
+  theBlackBlooded: boolean
+  light: boolean
+  sinistralNecromancy: boolean
+  dextralNecromancy: boolean
+}
+
+export const OMEN_MAP: Record<keyof Omen, string> = {
+  // 混沌石相关
+  whittling: '消减预兆',
+  sinistralErasure: '左旋抹除预兆',
+  dextralErasure: '右旋抹除预兆',
+  // 富豪石相关
+  sinistralCoronation: '左旋加冕预兆',
+  dextralCoronation: '右旋加冕预兆',
+  homogenisingCoronation: '同质化加冕预兆',
+  // 崇高石相关
+  greaterExaltation: '强效崇高预兆',
+  sinistralExaltation: '左旋崇高预兆',
+  dextralExaltation: '右旋崇高预兆',
+  // 剥离石相关
+  greaterAnnulment: '强效剥离预兆',
+  sinistralAnnulment: '左旋剥离预兆',
+  dextralAnnulment: '右旋剥离预兆',
+  // 精华相关
+  dextralCrystallisation: '右旋结晶预兆',
+  sinistralCrystallisation: '左旋结晶预兆',
+  // 深渊相关
+  sinistralNecromancy: '左旋死灵预兆',
+  dextralNecromancy: '右旋死灵预兆',
+  abyssalEchoes: '深渊回响预兆',
+  light: '光明预兆',
+  theSovereign: '至高预兆',
+  theLiege: '领主预兆',
+  theBlackBlooded: '黑血预兆',
+}

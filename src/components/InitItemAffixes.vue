@@ -68,7 +68,7 @@
         />
       </div>
     </div>
-    <t-tabs v-model="curTap">
+    <t-tabs v-if="loadState === 'loaded'" v-model="curTap">
       <t-tab-panel
         class="collapse-wrapper"
         v-for="pool in filteredPools"
@@ -89,6 +89,10 @@
         </template>
       </t-tab-panel>
     </t-tabs>
+    <div v-else>
+      <t-skeleton theme="tab" />
+      <t-skeleton theme="tab" />
+    </div>
   </section>
 </template>
 <script setup lang="ts">
@@ -97,8 +101,12 @@ import AffixesPool from '@/components/AffixesPool.vue'
 import { useItemStore } from '@/stores/item.ts'
 import { type AffixType, isJewels } from '@/types'
 import EqualLayout from '@/components/EqualLayout.vue'
+import { useDataStore } from '@/stores/data.ts'
 
+const dataStore = useDataStore()
 const itemStore = useItemStore()
+
+const loadState = computed(() => dataStore.getLoadState(itemStore.item.type))
 
 const curTap = ref('normal')
 

@@ -43,7 +43,52 @@
           </div>
         </section>
       </t-collapse-panel>
-      <t-collapse-panel header="预兆"> </t-collapse-panel>
+      <t-collapse-panel header="预兆">
+        <div class="omen-wrapper">
+          <div class="omen-left">
+            <div>深渊相关</div>
+            <OmenOf value="sinistralNecromancy" />
+            <OmenOf value="dextralNecromancy" />
+            <OmenOf value="abyssalEchoes" />
+            <OmenOf value="light" />
+            <OmenOf value="theSovereign" />
+            <OmenOf value="theLiege" />
+            <OmenOf value="theBlackBlooded" />
+          </div>
+          <div class="omen-right">
+            <div class="currency-item">
+              <div>富豪石相关</div>
+              <OmenOf value="sinistralCoronation" />
+              <OmenOf value="dextralCoronation" />
+              <OmenOf value="homogenisingCoronation" />
+            </div>
+            <div class="currency-item">
+              <div>崇高石相关</div>
+              <OmenOf value="greaterExaltation" />
+              <OmenOf value="sinistralExaltation" />
+              <OmenOf value="dextralExaltation" />
+            </div>
+            <div class="currency-item">
+              <div>混沌石相关</div>
+              <OmenOf value="whittling" />
+              <OmenOf value="sinistralErasure" />
+              <OmenOf value="dextralErasure" />
+            </div>
+
+            <div class="currency-item">
+              <div>剥离石相关</div>
+              <OmenOf value="greaterAnnulment" />
+              <OmenOf value="sinistralAnnulment" />
+              <OmenOf value="dextralAnnulment" />
+            </div>
+            <div class="currency-item">
+              <div>精华相关</div>
+              <OmenOf value="dextralCrystallisation" />
+              <OmenOf value="sinistralCrystallisation" />
+            </div>
+          </div>
+        </div>
+      </t-collapse-panel>
       <t-collapse-panel header="精华"> </t-collapse-panel>
       <t-collapse-panel header="合金"> </t-collapse-panel>
     </t-collapse>
@@ -63,6 +108,7 @@ import UnrevealedModal from '@/components/currency/UnrevealedModal.vue'
 import CollarBone from '@/components/currency/CollarBone.vue'
 import { useItemStore } from '@/stores/item.ts'
 import { isRingAmuletsBelt } from '@/types'
+import OmenOf from '@/components/currency/OmenOf.vue'
 
 const expand = ref([0, 1, 2, 3])
 
@@ -78,6 +124,25 @@ const itemStore = useItemStore()
 .currency-item {
   display: flex;
   flex-direction: column;
+  gap: 10px;
+}
+
+.omen-wrapper {
+  display: flex;
+  gap: 10px;
+}
+
+.omen-left {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.omen-right {
+  display: flex;
+  flex: 3;
+  flex-wrap: wrap;
   gap: 10px;
 }
 </style>

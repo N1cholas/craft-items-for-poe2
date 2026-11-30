@@ -58,10 +58,7 @@
       <AffixList :affixes="initAffixes" :action="step === 0" />
     </template>
     <template #right>
-      <InitItemAffixes v-if="step === 0 && loadState === 'loaded'" />
-      <div v-else>
-        <t-skeleton theme="tab"> </t-skeleton><t-skeleton theme="article"></t-skeleton>
-      </div>
+      <InitItemAffixes v-if="step === 0" />
       <CraftItem v-if="step === 1" />
     </template>
   </EqualLayout>
@@ -74,7 +71,6 @@ import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
 import CraftItem from '@/components/CraftItem.vue'
-import { useDataStore } from '@/stores/data.ts'
 import { ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
 
 interface Props {
@@ -83,10 +79,7 @@ interface Props {
 
 const { step } = defineProps<Props>()
 
-const dataStore = useDataStore()
 const itemStore = useItemStore()
-
-const loadState = computed(() => dataStore.getLoadState(itemStore.item.type))
 
 const initAffixes = computed(() => {
   return [...itemStore.itemAffixes].sort((a, b) => {
