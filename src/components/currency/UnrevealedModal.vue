@@ -13,7 +13,7 @@
       <AffixList :selectedId="picked?.id" cursor :affixes="affixes" :handleClick="handleSelect" />
       <template #footer>
         <t-button :disabled="!picked" @click="handleConfirm">确认</t-button>
-        <t-button v-if="itemStore.item.unrevealed.reset" @click="handleReset">重选</t-button>
+        <t-button v-if="itemStore.item.omen.abyssalEchoes" @click="handleReset">重选</t-button>
       </template>
     </t-dialog>
   </div>
@@ -69,6 +69,7 @@ const handleClick = () => {
 }
 
 const handleReset = () => {
+  itemStore.item.omen.abyssalEchoes = false
   picked.value = undefined
   affixes.value = randomManyByWeight(
     pool.value,

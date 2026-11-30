@@ -187,7 +187,6 @@ export type Item = {
   unrevealed: {
     min: number
     max: number
-    reset?: boolean
     otherWorldly?: boolean
   }
   maxPrefix: number
