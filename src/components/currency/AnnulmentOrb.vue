@@ -15,26 +15,24 @@ const { name } = defineProps<Props>()
 
 const itemStore = useItemStore()
 
+const removablePool = computed(() =>
+  itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked),
+)
+
 const disabled = computed(
   () =>
     !(
       (itemStore.item.rarity === 'magic' || itemStore.item.rarity === 'rare') &&
-      poolWithLocked.value.length
+      removablePool.value.length
     ),
 )
 
-const poolWithLocked = computed(() =>
-  itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked),
-)
-
-// 剥离石：移除物品上未锁的词条
+// 剥离石：移除物品上未锁的词条，越稀有的词条越容易被剔除
 const handleClick = () => {
-  const picked = randomByWeightAscending(poolWithLocked.value, (a) => a.dropChance)
+  const picked = randomByWeightAscending(removablePool.value, (a) => a.dropChance)
 
   if (!picked) return
 
   itemStore.removeAffix(picked)
 }
 </script>
-
-<style scoped></style>

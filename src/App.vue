@@ -22,7 +22,7 @@
         </template>
       </t-head-menu>
     </t-header>
-    <t-content>
+    <t-content class="content">
       <RouterView />
     </t-content>
     <t-footer> Copyright </t-footer>

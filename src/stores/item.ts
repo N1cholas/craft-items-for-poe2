@@ -256,30 +256,20 @@ export const useItemStore = defineStore('item', () => {
 
   const statusOf = (affix: Affix) => item.value.affixesMap.get(affix.id)
 
-  const additionalAffixes = computed(() => {
-    const res: Affix[] = []
+  const ADDITIONAL_SOCKET_KEYS = [
+    'destruction',
+    'marksman',
+    'decay',
+    'chronomancy',
+    'soul',
+    'berserking',
+  ] as const
 
-    if (item.value.socket.destruction) {
-      res.push(...itemAffixesPools.value.destruction)
-    }
-    if (item.value.socket.marksman) {
-      res.push(...itemAffixesPools.value.marksman)
-    }
-    if (item.value.socket.decay) {
-      res.push(...itemAffixesPools.value.decay)
-    }
-    if (item.value.socket.chronomancy) {
-      res.push(...itemAffixesPools.value.chronomancy)
-    }
-    if (item.value.socket.soul) {
-      res.push(...itemAffixesPools.value.soul)
-    }
-    if (item.value.socket.berserking) {
-      res.push(...itemAffixesPools.value.berserking)
-    }
-
-    return res
-  })
+  const additionalAffixes = computed(() =>
+    ADDITIONAL_SOCKET_KEYS.filter((key) => item.value.socket[key]).flatMap(
+      (key) => itemAffixesPools.value[key],
+    ),
+  )
 
   return {
     item,

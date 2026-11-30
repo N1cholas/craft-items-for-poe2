@@ -44,7 +44,7 @@ const affixFamilies = computed(() => {
 
 const handleSelect = (affix: Affix) => {
   if (affix.type === 'desecrated') {
-    itemStore.addAffix(affix, {
+    return itemStore.addAffix(affix, {
       desecrated: true,
       crafted: false,
       locked: false,
@@ -52,7 +52,7 @@ const handleSelect = (affix: Affix) => {
   }
 
   if (affix.type === 'essence' || affix.type === 'alloy') {
-    itemStore.addAffix(affix, {
+    return itemStore.addAffix(affix, {
       desecrated: false,
       crafted: true,
       locked: false,

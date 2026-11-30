@@ -47,17 +47,14 @@ const pool = computed(() => {
   if (!placeholder) return []
 
   return itemStore.itemAffixesPools.normal
-    .filter(
-      (a) =>
-        a.level >= itemStore.item.unrevealed.min &&
-        a.level <= itemStore.item.unrevealed.max &&
-        a.isPrefix === placeholder.isPrefix,
-    )
     .concat(itemStore.additionalAffixes)
+    .filter(
+      (a) => a.level >= itemStore.item.unrevealed.min && a.level <= itemStore.item.unrevealed.max,
+    )
     .concat(
       itemStore.item.unrevealed.otherWorldly ? itemStore.itemAffixesPools.breach_otherworldly : [],
     )
-    .filter((a) => !existIds.has(a.id))
+    .filter((a) => !existIds.has(a.id) && a.isPrefix === placeholder.isPrefix)
 })
 
 const handleClick = () => {
@@ -82,7 +79,6 @@ const handleReset = () => {
 }
 
 const handleSelect = (affix: Affix) => {
-  console.log(itemStore.itemAffixesPools.breach_otherworldly)
   picked.value = affix
 }
 

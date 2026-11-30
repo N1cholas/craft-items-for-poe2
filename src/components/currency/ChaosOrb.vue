@@ -31,10 +31,10 @@ const handleClick = () => {
     removePoolWithoutLocked.value,
     (a) => a.dropChance,
   )
-
   if (!pickedRemoveAffix) return
 
-  itemStore.removeAffix(pickedRemoveAffix)
+  const removed = itemStore.removeAffix(pickedRemoveAffix)
+  if (!removed) return
 
   let pool = itemStore.itemAffixesPools.normal
     .filter((a) => a.level >= affixMinLevel)
