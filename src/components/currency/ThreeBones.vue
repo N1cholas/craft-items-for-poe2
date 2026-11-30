@@ -12,9 +12,10 @@ interface Props {
   name: string
   affixMinLevel: number
   affixMaxLevel: number
+  otherWorldly?: boolean
 }
 
-const { name, affixMinLevel, affixMaxLevel } = defineProps<Props>()
+const { name, affixMinLevel, affixMaxLevel, otherWorldly } = defineProps<Props>()
 
 const itemStore = useItemStore()
 
@@ -40,18 +41,37 @@ const handleClick = () => {
   let isPrefix: boolean
 
   if (!canPrefix && !canSuffix) {
-    const picked = randomByWeightAscending(
-      itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked),
-      (a) => a.dropChance,
-    )
+    let removablePool = itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked)
+
+    if (itemStore.item.omen.sinistralNecromancy)
+      removablePool = removablePool.filter((a) => a.isPrefix)
+
+    if (itemStore.item.omen.dextralNecromancy)
+      removablePool = removablePool.filter((a) => !a.isPrefix)
+
+    const picked = randomByWeightAscending(removablePool, (a) => a.dropChance)
     if (!picked) return
+
     const ok = itemStore.removeAffix(picked)
     if (!ok) return
+
     isPrefix = picked.isPrefix
   } else if (canPrefix && canSuffix) {
-    isPrefix = Math.random() < 0.5
+    if (itemStore.item.omen.sinistralNecromancy) {
+      isPrefix = true
+    } else if (itemStore.item.omen.dextralNecromancy) {
+      isPrefix = false
+    } else {
+      isPrefix = Math.random() < 0.5
+    }
   } else {
-    isPrefix = canPrefix
+    if (itemStore.item.omen.sinistralNecromancy) {
+      isPrefix = true
+    } else if (itemStore.item.omen.dextralNecromancy) {
+      isPrefix = false
+    } else {
+      isPrefix = canPrefix
+    }
   }
 
   const ok = itemStore.addAffix(isPrefix ? PLACEHOLDER_PREFIX_AFFIX : PLACEHOLDER_SUFFIX_AFFIX, {
@@ -63,7 +83,7 @@ const handleClick = () => {
   if (ok) {
     itemStore.item.unrevealed.min = affixMinLevel
     itemStore.item.unrevealed.max = affixMaxLevel
-    itemStore.item.unrevealed.otherWorldly = false
+    itemStore.item.unrevealed.otherWorldly = otherWorldly
   }
 }
 </script>

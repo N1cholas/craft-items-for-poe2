@@ -1,5 +1,9 @@
 <template>
-  <t-switch v-model="itemStore.item.omen[value]" :label="OMEN_MAP[value]" size="large" />
+  <t-switch
+    v-model="itemStore.item.omen[value]"
+    :label="[OMEN_MAP[value], OMEN_MAP[value]]"
+    size="large"
+  />
 </template>
 
 <script setup lang="ts">

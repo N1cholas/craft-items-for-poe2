@@ -390,29 +390,30 @@ export type ArmourSlot = (typeof ARMOURS)[number]
 export type ArmourAttr = (typeof ARMOUR_TYPE)[number]
 export type ArmourItemType = `${ArmourSlot}_${ArmourAttr}`
 
-export type Omen = {
-  whittling: boolean
-  sinistralErasure: boolean
-  dextralErasure: boolean
-  sinistralCoronation: boolean
-  dextralCoronation: boolean
-  homogenisingCoronation: boolean
-  greaterExaltation: boolean
-  sinistralExaltation: boolean
-  dextralExaltation: boolean
-  greaterAnnulment: boolean
-  sinistralAnnulment: boolean
-  dextralAnnulment: boolean
-  dextralCrystallisation: boolean
-  sinistralCrystallisation: boolean
-  abyssalEchoes: boolean
-  theSovereign: boolean
-  theLiege: boolean
-  theBlackBlooded: boolean
-  light: boolean
-  sinistralNecromancy: boolean
-  dextralNecromancy: boolean
-}
+export type Omen = Record<
+  | 'whittling'
+  | 'sinistralErasure'
+  | 'dextralErasure'
+  | 'sinistralCoronation'
+  | 'dextralCoronation'
+  | 'homogenisingCoronation'
+  | 'greaterExaltation'
+  | 'sinistralExaltation'
+  | 'dextralExaltation'
+  | 'greaterAnnulment'
+  | 'sinistralAnnulment'
+  | 'dextralAnnulment'
+  | 'dextralCrystallisation'
+  | 'sinistralCrystallisation'
+  | 'abyssalEchoes'
+  | 'theSovereign'
+  | 'theLiege'
+  | 'theBlackBlooded'
+  | 'light'
+  | 'sinistralNecromancy'
+  | 'dextralNecromancy',
+  boolean
+>
 
 export const OMEN_MAP: Record<keyof Omen, string> = {
   // 混沌石相关

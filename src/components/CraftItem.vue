@@ -34,7 +34,7 @@
             <ThreeBones name="远古颚骨/肋骨/锁骨" :affixMinLevel="40" :affixMaxLevel="100" />
           </div>
           <div v-if="isRingAmuletsBelt(itemStore.item.type)" class="currency-item">
-            <CollarBone name="变形锁骨" :affixMinLevel="0" :affixMaxLevel="100" />
+            <ThreeBones name="变形锁骨" otherWorldly :affixMinLevel="0" :affixMaxLevel="100" />
           </div>
           <div class="currency-item">
             <AnnulmentOrb name="剥离石" />
@@ -105,7 +105,6 @@ import ChaosOrb from '@/components/currency/ChaosOrb.vue'
 import FracturingOrb from '@/components/currency/FracturingOrb.vue'
 import ThreeBones from '@/components/currency/ThreeBones.vue'
 import UnrevealedModal from '@/components/currency/UnrevealedModal.vue'
-import CollarBone from '@/components/currency/CollarBone.vue'
 import { useItemStore } from '@/stores/item.ts'
 import { isRingAmuletsBelt } from '@/types'
 import OmenOf from '@/components/currency/OmenOf.vue'
