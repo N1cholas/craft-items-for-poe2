@@ -29,6 +29,19 @@ const handleClick = () => {
   const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
   pool = pool.filter((a) => !existIds.has(a.id))
 
+  if (itemStore.item.omen.sinistralCoronation) {
+    pool = pool.filter((a) => a.isPrefix)
+  }
+
+  if (itemStore.item.omen.dextralCoronation) {
+    pool = pool.filter((a) => !a.isPrefix)
+  }
+
+  if (itemStore.item.omen.homogenisingCoronation) {
+    const existTags = new Set(itemStore.itemAffixes.map((a) => a.tags).flat())
+    pool = pool.filter((a) => a.tags.some((tag) => existTags.has(tag)))
+  }
+
   const picked = randomByWeight(pool, (a) => a.dropChance)
 
   if (!picked) return
