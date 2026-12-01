@@ -10,7 +10,10 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -22,7 +25,10 @@
       ],
       "dropChance": 1000,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -34,7 +40,10 @@
       ],
       "dropChance": 1000,
       "level": 22,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -46,7 +55,10 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -58,7 +70,10 @@
       ],
       "dropChance": 1000,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -70,7 +85,10 @@
       ],
       "dropChance": 1000,
       "level": 55,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -82,7 +100,10 @@
       ],
       "dropChance": 1000,
       "level": 66,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -94,7 +115,10 @@
       ],
       "dropChance": 1000,
       "level": 74,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -106,7 +130,10 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -118,7 +145,10 @@
       ],
       "dropChance": 1000,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -130,7 +160,10 @@
       ],
       "dropChance": 1000,
       "level": 22,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -142,7 +175,10 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -154,7 +190,10 @@
       ],
       "dropChance": 1000,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -166,7 +205,10 @@
       ],
       "dropChance": 1000,
       "level": 55,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -178,7 +220,10 @@
       ],
       "dropChance": 1000,
       "level": 66,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -190,7 +235,10 @@
       ],
       "dropChance": 1000,
       "level": 74,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -202,7 +250,10 @@
       ],
       "dropChance": 1000,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -218,7 +269,12 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -234,7 +290,12 @@
       ],
       "dropChance": 1000,
       "level": 12,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -250,7 +311,12 @@
       ],
       "dropChance": 1000,
       "level": 24,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -266,7 +332,12 @@
       ],
       "dropChance": 1000,
       "level": 36,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -282,7 +353,12 @@
       ],
       "dropChance": 1000,
       "level": 48,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -298,7 +374,12 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -314,7 +395,12 @@
       ],
       "dropChance": 1000,
       "level": 71,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -330,7 +416,12 @@
       ],
       "dropChance": 1000,
       "level": 82,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -346,7 +437,12 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -362,7 +458,12 @@
       ],
       "dropChance": 1000,
       "level": 14,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -378,7 +479,12 @@
       ],
       "dropChance": 1000,
       "level": 26,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -394,7 +500,12 @@
       ],
       "dropChance": 1000,
       "level": 38,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -410,7 +521,12 @@
       ],
       "dropChance": 1000,
       "level": 50,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -426,7 +542,12 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -442,7 +563,12 @@
       ],
       "dropChance": 1000,
       "level": 71,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -458,7 +584,12 @@
       ],
       "dropChance": 1000,
       "level": 82,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -474,7 +605,12 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -490,7 +626,12 @@
       ],
       "dropChance": 1000,
       "level": 13,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -506,7 +647,12 @@
       ],
       "dropChance": 1000,
       "level": 25,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -522,7 +668,12 @@
       ],
       "dropChance": 1000,
       "level": 37,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -538,7 +689,12 @@
       ],
       "dropChance": 1000,
       "level": 49,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -554,7 +710,12 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -570,7 +731,12 @@
       ],
       "dropChance": 1000,
       "level": 71,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -586,7 +752,12 @@
       ],
       "dropChance": 1000,
       "level": 82,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -600,7 +771,11 @@
       ],
       "dropChance": 250,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -614,7 +789,11 @@
       ],
       "dropChance": 250,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -628,7 +807,11 @@
       ],
       "dropChance": 250,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -642,7 +825,11 @@
       ],
       "dropChance": 250,
       "level": 56,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -656,7 +843,11 @@
       ],
       "dropChance": 250,
       "level": 68,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -670,7 +861,11 @@
       ],
       "dropChance": 250,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "normal",
@@ -683,7 +878,10 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -696,7 +894,10 @@
       ],
       "dropChance": 1000,
       "level": 6,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -709,7 +910,10 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -722,7 +926,10 @@
       ],
       "dropChance": 1000,
       "level": 24,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -735,7 +942,10 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -748,7 +958,10 @@
       ],
       "dropChance": 1000,
       "level": 38,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -761,7 +974,10 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -774,7 +990,10 @@
       ],
       "dropChance": 1000,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -787,7 +1006,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -800,7 +1022,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -813,7 +1038,10 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -826,7 +1054,10 @@
       ],
       "dropChance": 1000,
       "level": 6,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -839,7 +1070,10 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -852,7 +1086,10 @@
       ],
       "dropChance": 1000,
       "level": 25,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -865,7 +1102,10 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -878,7 +1118,10 @@
       ],
       "dropChance": 1000,
       "level": 38,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -891,7 +1134,10 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -904,7 +1150,10 @@
       ],
       "dropChance": 1000,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -917,7 +1166,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -930,7 +1182,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -943,7 +1198,10 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -956,7 +1214,10 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -969,7 +1230,10 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -982,7 +1246,10 @@
       ],
       "dropChance": 1000,
       "level": 25,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -995,7 +1262,10 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1008,7 +1278,10 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1021,7 +1294,10 @@
       ],
       "dropChance": 1000,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1034,7 +1310,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1047,7 +1326,10 @@
       ],
       "dropChance": 1000,
       "level": 2,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1060,7 +1342,10 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1073,7 +1358,10 @@
       ],
       "dropChance": 1000,
       "level": 35,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1086,7 +1374,10 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1099,7 +1390,10 @@
       ],
       "dropChance": 1000,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1112,7 +1406,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1125,7 +1422,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1140,7 +1440,11 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1155,7 +1459,11 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1170,7 +1478,11 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1185,7 +1497,11 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1200,7 +1516,11 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1215,7 +1535,11 @@
       ],
       "dropChance": 1000,
       "level": 78,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1230,7 +1554,11 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1245,7 +1573,11 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1260,7 +1592,11 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1275,7 +1611,11 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1290,7 +1630,11 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1305,7 +1649,11 @@
       ],
       "dropChance": 1000,
       "level": 78,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "护甲"
+      ]
     },
     {
       "type": "normal",
@@ -1315,7 +1663,8 @@
       "tags": [],
       "dropChance": 800,
       "level": 24,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1325,7 +1674,8 @@
       "tags": [],
       "dropChance": 800,
       "level": 32,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1335,7 +1685,8 @@
       "tags": [],
       "dropChance": 800,
       "level": 40,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1345,7 +1696,8 @@
       "tags": [],
       "dropChance": 800,
       "level": 52,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1355,7 +1707,8 @@
       "tags": [],
       "dropChance": 800,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1368,7 +1721,11 @@
       ],
       "dropChance": 500,
       "level": 5,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "召唤生物",
+        "宝石"
+      ]
     },
     {
       "type": "normal",
@@ -1381,7 +1738,11 @@
       ],
       "dropChance": 250,
       "level": 41,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "召唤生物",
+        "宝石"
+      ]
     },
     {
       "type": "normal",
@@ -1395,7 +1756,10 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1409,7 +1773,10 @@
       ],
       "dropChance": 1000,
       "level": 5,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1423,7 +1790,10 @@
       ],
       "dropChance": 1000,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1437,7 +1807,10 @@
       ],
       "dropChance": 1000,
       "level": 17,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1451,7 +1824,10 @@
       ],
       "dropChance": 1000,
       "level": 26,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1465,7 +1841,10 @@
       ],
       "dropChance": 1000,
       "level": 35,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1479,7 +1858,10 @@
       ],
       "dropChance": 1000,
       "level": 47,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1493,7 +1875,10 @@
       ],
       "dropChance": 1000,
       "level": 58,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1505,7 +1890,10 @@
       ],
       "dropChance": 800,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1517,7 +1905,10 @@
       ],
       "dropChance": 800,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1529,7 +1920,10 @@
       ],
       "dropChance": 800,
       "level": 18,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1541,7 +1935,10 @@
       ],
       "dropChance": 800,
       "level": 26,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1553,7 +1950,10 @@
       ],
       "dropChance": 800,
       "level": 36,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1565,7 +1965,10 @@
       ],
       "dropChance": 800,
       "level": 48,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1577,7 +1980,10 @@
       ],
       "dropChance": 800,
       "level": 58,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1589,7 +1995,10 @@
       ],
       "dropChance": 400,
       "level": 67,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1601,7 +2010,10 @@
       ],
       "dropChance": 200,
       "level": 76,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1613,7 +2025,10 @@
       ],
       "dropChance": 1000,
       "level": 5,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1625,7 +2040,10 @@
       ],
       "dropChance": 1000,
       "level": 20,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1637,7 +2055,10 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1649,7 +2070,10 @@
       ],
       "dropChance": 500,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1661,7 +2085,10 @@
       ],
       "dropChance": 250,
       "level": 58,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1673,7 +2100,8 @@
       ],
       "dropChance": 1000,
       "level": 3,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1685,7 +2113,8 @@
       ],
       "dropChance": 1000,
       "level": 24,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1697,7 +2126,8 @@
       ],
       "dropChance": 1000,
       "level": 40,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1709,7 +2139,8 @@
       ],
       "dropChance": 1000,
       "level": 10,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1721,7 +2152,8 @@
       ],
       "dropChance": 1000,
       "level": 29,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1733,7 +2165,8 @@
       ],
       "dropChance": 1000,
       "level": 47,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1745,7 +2178,10 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1757,7 +2193,10 @@
       ],
       "dropChance": 1000,
       "level": 15,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1769,7 +2208,10 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1783,7 +2225,11 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲",
+        "元素"
+      ]
     },
     {
       "type": "normal",
@@ -1797,7 +2243,11 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲",
+        "元素"
+      ]
     },
     {
       "type": "normal",
@@ -1811,7 +2261,11 @@
       ],
       "dropChance": 1000,
       "level": 36,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲",
+        "元素"
+      ]
     },
     {
       "type": "normal",
@@ -1825,7 +2279,11 @@
       ],
       "dropChance": 1000,
       "level": 48,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲",
+        "元素"
+      ]
     },
     {
       "type": "normal",
@@ -1839,7 +2297,11 @@
       ],
       "dropChance": 1000,
       "level": 66,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "护甲",
+        "元素"
+      ]
     }
   ],
   "desecrated": [
@@ -1856,7 +2318,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu",
+        "生命"
+      ]
     },
     {
       "type": "desecrated",
@@ -1870,7 +2336,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu",
+        "属性"
+      ]
     },
     {
       "type": "desecrated",
@@ -1884,7 +2354,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu",
+        "光环"
+      ]
     },
     {
       "type": "desecrated",
@@ -1897,7 +2371,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu"
+      ]
     },
     {
       "type": "desecrated",
@@ -1910,7 +2387,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu"
+      ]
     },
     {
       "type": "desecrated",
@@ -1930,7 +2410,14 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu",
+        "元素",
+        "火焰",
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "desecrated",
@@ -1943,7 +2430,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal"
+      ]
     },
     {
       "type": "desecrated",
@@ -1958,7 +2448,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal",
+        "魔力"
+      ]
     },
     {
       "type": "desecrated",
@@ -1971,7 +2465,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal"
+      ]
     },
     {
       "type": "desecrated",
@@ -1991,7 +2488,14 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal",
+        "元素",
+        "冰霜",
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "desecrated",
@@ -2005,7 +2509,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal",
+        "属性"
+      ]
     },
     {
       "type": "desecrated",
@@ -2019,7 +2527,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼之"
+      "currency": "乌拉曼之",
+      "mod_no": [
+        "ulaman",
+        "属性"
+      ]
     },
     {
       "type": "desecrated",
@@ -2034,7 +2546,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼之"
+      "currency": "乌拉曼之",
+      "mod_no": [
+        "ulaman",
+        "生命"
+      ]
     },
     {
       "type": "desecrated",
@@ -2054,7 +2570,14 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼之"
+      "currency": "乌拉曼之",
+      "mod_no": [
+        "ulaman",
+        "元素",
+        "闪电",
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "desecrated",
@@ -2095,7 +2618,10 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级身躯精华"
+      "currency": "次级身躯精华",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "essence",
@@ -2110,7 +2636,10 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级心灵精华"
+      "currency": "次级心灵精华",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "essence",
@@ -2125,7 +2654,10 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级强化精华"
+      "currency": "次级强化精华",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "essence",
@@ -2140,7 +2672,10 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级强化精华"
+      "currency": "次级强化精华",
+      "mod_no": [
+        "闪避"
+      ]
     },
     {
       "type": "essence",
@@ -2155,7 +2690,10 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级强化精华"
+      "currency": "次级强化精华",
+      "mod_no": [
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2171,7 +2709,11 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级强化精华"
+      "currency": "次级强化精华",
+      "mod_no": [
+        "护甲",
+        "闪避"
+      ]
     },
     {
       "type": "essence",
@@ -2187,7 +2729,11 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级强化精华"
+      "currency": "次级强化精华",
+      "mod_no": [
+        "护甲",
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2203,7 +2749,11 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级强化精华"
+      "currency": "次级强化精华",
+      "mod_no": [
+        "闪避",
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2219,7 +2769,11 @@
       "level": 12,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级摧灭精华"
+      "currency": "次级摧灭精华",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2233,7 +2787,10 @@
       "level": 8,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级永恒精华"
+      "currency": "次级永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2247,7 +2804,10 @@
       "level": 8,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级永恒精华"
+      "currency": "次级永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2261,7 +2821,10 @@
       "level": 8,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级永恒精华"
+      "currency": "次级永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2276,7 +2839,10 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "身躯精华"
+      "currency": "身躯精华",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "essence",
@@ -2291,7 +2857,10 @@
       "level": 30,
       "isAlloy": false,
       "removes": false,
-      "currency": "心灵精华"
+      "currency": "心灵精华",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "essence",
@@ -2306,7 +2875,10 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强化精华"
+      "currency": "强化精华",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "essence",
@@ -2321,7 +2893,10 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强化精华"
+      "currency": "强化精华",
+      "mod_no": [
+        "闪避"
+      ]
     },
     {
       "type": "essence",
@@ -2336,7 +2911,10 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强化精华"
+      "currency": "强化精华",
+      "mod_no": [
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2352,7 +2930,11 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强化精华"
+      "currency": "强化精华",
+      "mod_no": [
+        "护甲",
+        "闪避"
+      ]
     },
     {
       "type": "essence",
@@ -2368,7 +2950,11 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强化精华"
+      "currency": "强化精华",
+      "mod_no": [
+        "护甲",
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2384,7 +2970,11 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强化精华"
+      "currency": "强化精华",
+      "mod_no": [
+        "闪避",
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2400,7 +2990,11 @@
       "level": 24,
       "isAlloy": false,
       "removes": false,
-      "currency": "摧灭精华"
+      "currency": "摧灭精华",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2414,7 +3008,10 @@
       "level": 26,
       "isAlloy": false,
       "removes": false,
-      "currency": "永恒精华"
+      "currency": "永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2428,7 +3025,10 @@
       "level": 26,
       "isAlloy": false,
       "removes": false,
-      "currency": "永恒精华"
+      "currency": "永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2442,7 +3042,10 @@
       "level": 26,
       "isAlloy": false,
       "removes": false,
-      "currency": "永恒精华"
+      "currency": "永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2457,7 +3060,10 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效身躯精华"
+      "currency": "强效身躯精华",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "essence",
@@ -2472,7 +3078,10 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效心灵精华"
+      "currency": "强效心灵精华",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "essence",
@@ -2487,7 +3096,10 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效增强精华"
+      "currency": "强效增强精华",
+      "mod_no": [
+        "护甲"
+      ]
     },
     {
       "type": "essence",
@@ -2502,7 +3114,10 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效增强精华"
+      "currency": "强效增强精华",
+      "mod_no": [
+        "闪避"
+      ]
     },
     {
       "type": "essence",
@@ -2517,7 +3132,10 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效增强精华"
+      "currency": "强效增强精华",
+      "mod_no": [
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2533,7 +3151,11 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效增强精华"
+      "currency": "强效增强精华",
+      "mod_no": [
+        "护甲",
+        "闪避"
+      ]
     },
     {
       "type": "essence",
@@ -2549,7 +3171,11 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效增强精华"
+      "currency": "强效增强精华",
+      "mod_no": [
+        "护甲",
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2565,7 +3191,11 @@
       "level": 43,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效增强精华"
+      "currency": "强效增强精华",
+      "mod_no": [
+        "闪避",
+        "能量护盾"
+      ]
     },
     {
       "type": "essence",
@@ -2581,7 +3211,11 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效摧灭精华"
+      "currency": "强效摧灭精华",
+      "mod_no": [
+        "混沌",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2595,7 +3229,10 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效永恒精华"
+      "currency": "强效永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2609,7 +3246,10 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效永恒精华"
+      "currency": "强效永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2623,7 +3263,10 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效永恒精华"
+      "currency": "强效永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2641,7 +3284,12 @@
       "level": 9,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级绝缘精华"
+      "currency": "次级绝缘精华",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2659,7 +3307,12 @@
       "level": 28,
       "isAlloy": false,
       "removes": false,
-      "currency": "绝缘精华"
+      "currency": "绝缘精华",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2677,7 +3330,12 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效绝缘精华"
+      "currency": "强效绝缘精华",
+      "mod_no": [
+        "元素",
+        "火焰",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2695,7 +3353,12 @@
       "level": 11,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级熔解精华"
+      "currency": "次级熔解精华",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2713,7 +3376,12 @@
       "level": 30,
       "isAlloy": false,
       "removes": false,
-      "currency": "熔解精华"
+      "currency": "熔解精华",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2731,7 +3399,12 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效熔解精华"
+      "currency": "强效熔解精华",
+      "mod_no": [
+        "元素",
+        "冰霜",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2749,7 +3422,12 @@
       "level": 10,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级接地精华"
+      "currency": "次级接地精华",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2767,7 +3445,12 @@
       "level": 29,
       "isAlloy": false,
       "removes": false,
-      "currency": "接地精华"
+      "currency": "接地精华",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2785,7 +3468,12 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效接地精华"
+      "currency": "强效接地精华",
+      "mod_no": [
+        "元素",
+        "闪电",
+        "抗性"
+      ]
     },
     {
       "type": "essence",
@@ -2799,7 +3487,8 @@
       "level": 2,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级丰裕精华"
+      "currency": "次级丰裕精华",
+      "mod_no": []
     },
     {
       "type": "essence",
@@ -2813,7 +3502,8 @@
       "level": 19,
       "isAlloy": false,
       "removes": false,
-      "currency": "丰裕精华"
+      "currency": "丰裕精华",
+      "mod_no": []
     },
     {
       "type": "essence",
@@ -2827,7 +3517,8 @@
       "level": 32,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效丰裕精华"
+      "currency": "强效丰裕精华",
+      "mod_no": []
     },
     {
       "type": "essence",
@@ -2842,7 +3533,11 @@
       "level": 4,
       "isAlloy": false,
       "removes": true,
-      "currency": "浮夸精华"
+      "currency": "浮夸精华",
+      "mod_no": [
+        "召唤生物",
+        "宝石"
+      ]
     },
     {
       "type": "essence",
@@ -2854,7 +3549,8 @@
       "level": 0,
       "isAlloy": false,
       "removes": true,
-      "currency": "深渊精华"
+      "currency": "深渊精华",
+      "mod_no": []
     },
     {
       "type": "essence",
@@ -2866,7 +3562,8 @@
       "level": 0,
       "isAlloy": false,
       "removes": true,
-      "currency": "深渊精华"
+      "currency": "深渊精华",
+      "mod_no": []
     },
     {
       "type": "essence",
@@ -2883,7 +3580,12 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美熔解精华"
+      "currency": "完美熔解精华",
+      "mod_no": [
+        "生命",
+        "元素",
+        "冰霜"
+      ]
     }
   ],
   "alloy": [
@@ -2900,7 +3602,10 @@
       "level": 20,
       "isAlloy": true,
       "removes": true,
-      "currency": "扩展合金"
+      "currency": "扩展合金",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "alloy",
@@ -2912,7 +3617,8 @@
       "level": 36,
       "isAlloy": true,
       "removes": true,
-      "currency": "飓风合金"
+      "currency": "飓风合金",
+      "mod_no": []
     },
     {
       "type": "alloy",
@@ -2926,7 +3632,10 @@
       "level": 36,
       "isAlloy": true,
       "removes": true,
-      "currency": "神秘合金"
+      "currency": "神秘合金",
+      "mod_no": [
+        "施法"
+      ]
     },
     {
       "type": "alloy",
@@ -2938,7 +3647,8 @@
       "level": 20,
       "isAlloy": true,
       "removes": true,
-      "currency": "君王合金"
+      "currency": "君王合金",
+      "mod_no": []
     }
   ],
   "destruction": [],
@@ -2955,7 +3665,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -2965,7 +3676,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -2977,7 +3689,10 @@
       ],
       "dropChance": 1000,
       "level": 36,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": [
+        "伤害"
+      ]
     },
     {
       "type": "berserking",
@@ -2989,7 +3704,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": [
+        "伤害"
+      ]
     },
     {
       "type": "berserking",
@@ -3001,7 +3719,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": [
+        "伤害"
+      ]
     },
     {
       "type": "berserking",
@@ -3011,7 +3732,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3021,7 +3743,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3033,7 +3756,10 @@
       ],
       "dropChance": 1000,
       "level": 36,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": [
+        "物理"
+      ]
     },
     {
       "type": "berserking",
@@ -3045,7 +3771,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": [
+        "物理"
+      ]
     },
     {
       "type": "berserking",
@@ -3057,7 +3786,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": [
+        "物理"
+      ]
     },
     {
       "type": "berserking",
@@ -3067,7 +3799,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3077,7 +3810,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3087,7 +3821,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3097,7 +3832,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "Vorana's"
+      "currency": "Vorana's",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3107,7 +3843,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3117,7 +3854,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3127,7 +3865,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3137,7 +3876,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3149,7 +3889,10 @@
       ],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": [
+        "速度"
+      ]
     },
     {
       "type": "berserking",
@@ -3161,7 +3904,10 @@
       ],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": [
+        "速度"
+      ]
     },
     {
       "type": "berserking",
@@ -3171,7 +3917,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3181,7 +3928,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3191,7 +3939,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3201,7 +3950,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3211,7 +3961,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3221,7 +3972,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3231,7 +3983,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3241,7 +3994,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3251,7 +4005,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 36,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     },
     {
       "type": "berserking",
@@ -3261,7 +4016,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": "of the Berserker"
+      "currency": "of the Berserker",
+      "mod_no": []
     }
   ],
   "breach_otherworldly": [],

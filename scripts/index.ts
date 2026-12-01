@@ -114,7 +114,7 @@ async function transformAllRawDataFiles() {
 
 // todo: 对原始数据进行筛查affix family id是否唯一
 function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix, dropChance: number): Affix {
-  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map(stripHtmlTags)
 
   const hasType = 'type' in rawAffix && rawAffix.type
 
@@ -137,11 +137,12 @@ function createAffix(rawAffix: RawNormalAffix | RawDesecratedAffix, dropChance: 
         : Number(rawAffix.DropChance),
     level: Number(rawAffix.Level),
     currency: hasType ? stripHtmlTags(rawAffix.Name) : '',
+    mod_no: rawAffix.mod_no.map(stripHtmlTags),
   }
 }
 
 function createCraftedAffix(rawAffix: RawEssenceAffix, dropChance: number): Affix {
-  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map(stripHtmlTags)
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -160,6 +161,7 @@ function createCraftedAffix(rawAffix: RawEssenceAffix, dropChance: number): Affi
     isAlloy: rawAffix.IsAlloy,
     removes: rawAffix.Removes,
     currency: stripHtmlTags(rawAffix.Name),
+    mod_no: rawAffix.mod_no.map(stripHtmlTags),
   }
 }
 
@@ -168,7 +170,7 @@ function createAdditionalAffix(
   type: AffixType,
   dropChance: number,
 ): Affix {
-  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map(stripHtmlTags)
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -183,11 +185,12 @@ function createAdditionalAffix(
     dropChance,
     level: Number(rawAffix.reqlvl),
     currency: stripHtmlTags(rawAffix.Name),
+    mod_no: rawAffix.mod_no.map(stripHtmlTags),
   }
 }
 
 function createBreachAffix(rawAffix: RawBreachAffix, type: AffixType, dropChance: number): Affix {
-  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map(stripHtmlTags)
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -202,11 +205,12 @@ function createBreachAffix(rawAffix: RawBreachAffix, type: AffixType, dropChance
     dropChance,
     level: Number(rawAffix.Level),
     currency: stripHtmlTags(rawAffix.Name),
+    mod_no: rawAffix.mod_no.map(stripHtmlTags),
   }
 }
 
 function createLiquidAffix(rawAffix: RawLiquidAffix, type: AffixType, dropChance: number): Affix {
-  const tags = rawAffix.fossil_no.map((rawTag) => stripHtmlTags(rawTag))
+  const tags = rawAffix.fossil_no.map(stripHtmlTags)
 
   const family = rawAffix.ModFamilyList?.[0] ?? rawAffix.Name
 
@@ -221,6 +225,7 @@ function createLiquidAffix(rawAffix: RawLiquidAffix, type: AffixType, dropChance
     dropChance,
     level: Number(rawAffix.reqlvl),
     currency: stripHtmlTags(rawAffix.Name),
+    mod_no: rawAffix.mod_no.map(stripHtmlTags),
   }
 }
 

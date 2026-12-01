@@ -10,7 +10,10 @@
       ],
       "dropChance": 750,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -22,7 +25,10 @@
       ],
       "dropChance": 750,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -34,7 +40,10 @@
       ],
       "dropChance": 750,
       "level": 22,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -46,7 +55,10 @@
       ],
       "dropChance": 750,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -58,7 +70,10 @@
       ],
       "dropChance": 750,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -70,7 +85,10 @@
       ],
       "dropChance": 750,
       "level": 55,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -82,7 +100,10 @@
       ],
       "dropChance": 750,
       "level": 66,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -94,7 +115,10 @@
       ],
       "dropChance": 750,
       "level": 74,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -106,7 +130,10 @@
       ],
       "dropChance": 250,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -118,7 +145,10 @@
       ],
       "dropChance": 250,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -130,7 +160,10 @@
       ],
       "dropChance": 250,
       "level": 22,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -142,7 +175,10 @@
       ],
       "dropChance": 250,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -154,7 +190,10 @@
       ],
       "dropChance": 250,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -166,7 +205,10 @@
       ],
       "dropChance": 250,
       "level": 55,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -178,7 +220,10 @@
       ],
       "dropChance": 250,
       "level": 66,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -190,7 +235,10 @@
       ],
       "dropChance": 250,
       "level": 74,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "normal",
@@ -200,7 +248,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 24,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -210,7 +259,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 32,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -220,7 +270,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 40,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -230,7 +281,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 52,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -240,7 +292,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -255,7 +308,12 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -270,7 +328,12 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -285,7 +348,12 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -300,7 +368,12 @@
       ],
       "dropChance": 1000,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -315,7 +388,12 @@
       ],
       "dropChance": 1000,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -330,7 +408,12 @@
       ],
       "dropChance": 600,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -345,7 +428,12 @@
       ],
       "dropChance": 400,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -360,7 +448,12 @@
       ],
       "dropChance": 200,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -375,7 +468,12 @@
       ],
       "dropChance": 100,
       "level": 75,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -391,7 +489,13 @@
       ],
       "dropChance": 800,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -407,7 +511,13 @@
       ],
       "dropChance": 800,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -423,7 +533,13 @@
       ],
       "dropChance": 800,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -439,7 +555,13 @@
       ],
       "dropChance": 800,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -455,7 +577,13 @@
       ],
       "dropChance": 800,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -471,7 +599,13 @@
       ],
       "dropChance": 800,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -487,7 +621,13 @@
       ],
       "dropChance": 480,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -503,7 +643,13 @@
       ],
       "dropChance": 320,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -519,7 +665,13 @@
       ],
       "dropChance": 200,
       "level": 75,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -535,7 +687,13 @@
       ],
       "dropChance": 80,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -551,7 +709,13 @@
       ],
       "dropChance": 900,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -567,7 +731,13 @@
       ],
       "dropChance": 900,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -583,7 +753,13 @@
       ],
       "dropChance": 900,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -599,7 +775,13 @@
       ],
       "dropChance": 900,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -615,7 +797,13 @@
       ],
       "dropChance": 900,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -631,7 +819,13 @@
       ],
       "dropChance": 900,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -647,7 +841,13 @@
       ],
       "dropChance": 540,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -663,7 +863,13 @@
       ],
       "dropChance": 360,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -679,7 +885,13 @@
       ],
       "dropChance": 225,
       "level": 75,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -695,7 +907,13 @@
       ],
       "dropChance": 90,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -711,7 +929,13 @@
       ],
       "dropChance": 1100,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -727,7 +951,13 @@
       ],
       "dropChance": 1100,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -743,7 +973,13 @@
       ],
       "dropChance": 1100,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -759,7 +995,13 @@
       ],
       "dropChance": 1100,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -775,7 +1017,13 @@
       ],
       "dropChance": 1100,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -791,7 +1039,13 @@
       ],
       "dropChance": 1100,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -807,7 +1061,13 @@
       ],
       "dropChance": 660,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -823,7 +1083,13 @@
       ],
       "dropChance": 440,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -839,7 +1105,13 @@
       ],
       "dropChance": 275,
       "level": 75,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -855,7 +1127,13 @@
       ],
       "dropChance": 110,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -870,7 +1148,12 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -885,7 +1168,12 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -900,7 +1188,12 @@
       ],
       "dropChance": 1000,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -915,7 +1208,12 @@
       ],
       "dropChance": 400,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -930,7 +1228,12 @@
       ],
       "dropChance": 200,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -945,7 +1248,12 @@
       ],
       "dropChance": 100,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -960,7 +1268,12 @@
       ],
       "dropChance": 50,
       "level": 75,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -975,7 +1288,12 @@
       ],
       "dropChance": 25,
       "level": 82,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -990,7 +1308,12 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1005,7 +1328,12 @@
       ],
       "dropChance": 1000,
       "level": 14,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1020,7 +1348,12 @@
       ],
       "dropChance": 1000,
       "level": 23,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1035,7 +1368,12 @@
       ],
       "dropChance": 1000,
       "level": 38,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1050,7 +1388,12 @@
       ],
       "dropChance": 600,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1065,7 +1408,12 @@
       ],
       "dropChance": 400,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1080,7 +1428,12 @@
       ],
       "dropChance": 200,
       "level": 70,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1095,7 +1448,12 @@
       ],
       "dropChance": 100,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1107,7 +1465,10 @@
       ],
       "dropChance": 750,
       "level": 18,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1119,7 +1480,10 @@
       ],
       "dropChance": 500,
       "level": 36,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1131,7 +1495,10 @@
       ],
       "dropChance": 250,
       "level": 55,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1143,7 +1510,10 @@
       ],
       "dropChance": 100,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1158,7 +1528,12 @@
       ],
       "dropChance": 1000,
       "level": 21,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1173,7 +1548,12 @@
       ],
       "dropChance": 1000,
       "level": 38,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1188,7 +1568,12 @@
       ],
       "dropChance": 1000,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1203,7 +1588,12 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1218,7 +1608,12 @@
       ],
       "dropChance": 1000,
       "level": 21,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1233,7 +1628,12 @@
       ],
       "dropChance": 1000,
       "level": 38,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1248,7 +1648,12 @@
       ],
       "dropChance": 1000,
       "level": 54,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1263,7 +1668,12 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1276,7 +1686,10 @@
       ],
       "dropChance": 750,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1289,7 +1702,10 @@
       ],
       "dropChance": 750,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1302,7 +1718,10 @@
       ],
       "dropChance": 750,
       "level": 22,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1315,7 +1734,10 @@
       ],
       "dropChance": 750,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1328,7 +1750,10 @@
       ],
       "dropChance": 750,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1341,7 +1766,10 @@
       ],
       "dropChance": 750,
       "level": 55,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1354,7 +1782,10 @@
       ],
       "dropChance": 750,
       "level": 66,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1367,7 +1798,10 @@
       ],
       "dropChance": 750,
       "level": 77,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命"
+      ]
     },
     {
       "type": "normal",
@@ -1380,7 +1814,10 @@
       ],
       "dropChance": 750,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1393,7 +1830,10 @@
       ],
       "dropChance": 750,
       "level": 12,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1406,7 +1846,10 @@
       ],
       "dropChance": 750,
       "level": 23,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1419,7 +1862,10 @@
       ],
       "dropChance": 750,
       "level": 34,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1432,7 +1878,10 @@
       ],
       "dropChance": 750,
       "level": 45,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1445,7 +1894,10 @@
       ],
       "dropChance": 750,
       "level": 56,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1458,7 +1910,10 @@
       ],
       "dropChance": 750,
       "level": 67,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1471,7 +1926,10 @@
       ],
       "dropChance": 750,
       "level": 78,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "normal",
@@ -1485,7 +1943,11 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1499,7 +1961,11 @@
       ],
       "dropChance": 1000,
       "level": 20,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1513,7 +1979,11 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1527,7 +1997,11 @@
       ],
       "dropChance": 1000,
       "level": 40,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "生命",
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1540,7 +2014,11 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1553,7 +2031,11 @@
       ],
       "dropChance": 1000,
       "level": 11,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1566,7 +2048,11 @@
       ],
       "dropChance": 1000,
       "level": 22,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1579,7 +2065,11 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1592,7 +2082,11 @@
       ],
       "dropChance": 500,
       "level": 37,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1605,7 +2099,11 @@
       ],
       "dropChance": 500,
       "level": 45,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1618,7 +2116,11 @@
       ],
       "dropChance": 200,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1631,7 +2133,11 @@
       ],
       "dropChance": 100,
       "level": 77,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "normal",
@@ -1643,7 +2149,10 @@
       ],
       "dropChance": 800,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1655,7 +2164,10 @@
       ],
       "dropChance": 800,
       "level": 13,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1667,7 +2179,10 @@
       ],
       "dropChance": 800,
       "level": 18,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1679,7 +2194,10 @@
       ],
       "dropChance": 800,
       "level": 26,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1691,7 +2209,10 @@
       ],
       "dropChance": 800,
       "level": 36,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1703,7 +2224,10 @@
       ],
       "dropChance": 600,
       "level": 48,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1715,7 +2239,10 @@
       ],
       "dropChance": 600,
       "level": 58,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1727,7 +2254,10 @@
       ],
       "dropChance": 300,
       "level": 67,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1739,7 +2269,10 @@
       ],
       "dropChance": 200,
       "level": 76,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1752,7 +2285,11 @@
       ],
       "dropChance": 1000,
       "level": 1,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1765,7 +2302,11 @@
       ],
       "dropChance": 1000,
       "level": 20,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1778,7 +2319,11 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1791,7 +2336,11 @@
       ],
       "dropChance": 500,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1804,7 +2353,11 @@
       ],
       "dropChance": 250,
       "level": 59,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1817,7 +2370,11 @@
       ],
       "dropChance": 125,
       "level": 73,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1831,7 +2388,12 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1845,7 +2407,12 @@
       ],
       "dropChance": 1000,
       "level": 21,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1859,7 +2426,12 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1873,7 +2445,12 @@
       ],
       "dropChance": 500,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1887,7 +2464,12 @@
       ],
       "dropChance": 250,
       "level": 59,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1901,7 +2483,12 @@
       ],
       "dropChance": 125,
       "level": 73,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "normal",
@@ -1913,7 +2500,10 @@
       ],
       "dropChance": 1000,
       "level": 8,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1925,7 +2515,10 @@
       ],
       "dropChance": 1000,
       "level": 15,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1937,7 +2530,10 @@
       ],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "normal",
@@ -1947,7 +2543,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 5,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1957,7 +2554,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 18,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1967,7 +2565,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1977,7 +2576,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1987,7 +2587,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 58,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -1997,7 +2598,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 71,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2007,7 +2609,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 5,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2017,7 +2620,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 20,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2027,7 +2631,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 30,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2037,7 +2642,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 44,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2047,7 +2653,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 58,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2057,7 +2664,8 @@
       "tags": [],
       "dropChance": 1000,
       "level": 74,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "normal",
@@ -2075,7 +2683,14 @@
       ],
       "dropChance": 500,
       "level": 4,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ]
     },
     {
       "type": "normal",
@@ -2093,7 +2708,14 @@
       ],
       "dropChance": 500,
       "level": 16,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ]
     },
     {
       "type": "normal",
@@ -2111,7 +2733,14 @@
       ],
       "dropChance": 500,
       "level": 33,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ]
     },
     {
       "type": "normal",
@@ -2129,7 +2758,14 @@
       ],
       "dropChance": 500,
       "level": 46,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ]
     },
     {
       "type": "normal",
@@ -2147,7 +2783,14 @@
       ],
       "dropChance": 500,
       "level": 60,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ]
     },
     {
       "type": "normal",
@@ -2165,7 +2808,14 @@
       ],
       "dropChance": 500,
       "level": 81,
-      "currency": ""
+      "currency": "",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "冰霜",
+        "闪电"
+      ]
     }
   ],
   "desecrated": [
@@ -2183,7 +2833,13 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆的"
+      "currency": "阿曼娜姆的",
+      "mod_no": [
+        "amanamu",
+        "元素",
+        "火焰",
+        "异常状态"
+      ]
     },
     {
       "type": "desecrated",
@@ -2201,7 +2857,14 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆的"
+      "currency": "阿曼娜姆的",
+      "mod_no": [
+        "amanamu",
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "desecrated",
@@ -2217,7 +2880,13 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔的"
+      "currency": "古加尔的",
+      "mod_no": [
+        "kurgal",
+        "元素",
+        "冰霜",
+        "异常状态"
+      ]
     },
     {
       "type": "desecrated",
@@ -2235,7 +2904,14 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔的"
+      "currency": "古加尔的",
+      "mod_no": [
+        "kurgal",
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "desecrated",
@@ -2248,7 +2924,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu"
+      ]
     },
     {
       "type": "desecrated",
@@ -2261,7 +2940,10 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "阿曼娜姆之"
+      "currency": "阿曼娜姆之",
+      "mod_no": [
+        "amanamu"
+      ]
     },
     {
       "type": "desecrated",
@@ -2275,7 +2957,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal",
+        "攻击"
+      ]
     },
     {
       "type": "desecrated",
@@ -2290,7 +2976,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "古加尔之"
+      "currency": "古加尔之",
+      "mod_no": [
+        "kurgal",
+        "魔力"
+      ]
     },
     {
       "type": "desecrated",
@@ -2305,7 +2995,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼之"
+      "currency": "乌拉曼之",
+      "mod_no": [
+        "ulaman",
+        "生命"
+      ]
     },
     {
       "type": "desecrated",
@@ -2320,7 +3014,11 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼之"
+      "currency": "乌拉曼之",
+      "mod_no": [
+        "ulaman",
+        "生命"
+      ]
     },
     {
       "type": "desecrated",
@@ -2338,7 +3036,14 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼的"
+      "currency": "乌拉曼的",
+      "mod_no": [
+        "ulaman",
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "desecrated",
@@ -2354,7 +3059,13 @@
       ],
       "dropChance": 1000,
       "level": 65,
-      "currency": "乌拉曼的"
+      "currency": "乌拉曼的",
+      "mod_no": [
+        "ulaman",
+        "元素",
+        "闪电",
+        "异常状态"
+      ]
     },
     {
       "type": "desecrated",
@@ -2397,7 +3108,12 @@
       "level": 6,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级磨蚀精华"
+      "currency": "次级磨蚀精华",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2415,7 +3131,13 @@
       "level": 6,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级烈焰精华"
+      "currency": "次级烈焰精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2433,7 +3155,13 @@
       "level": 6,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级冰霜精华"
+      "currency": "次级冰霜精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2451,7 +3179,13 @@
       "level": 6,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级电光精华"
+      "currency": "次级电光精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2465,7 +3199,10 @@
       "level": 14,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级激战精华"
+      "currency": "次级激战精华",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2480,7 +3217,11 @@
       "level": 17,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级急速精华"
+      "currency": "次级急速精华",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "essence",
@@ -2494,7 +3235,10 @@
       "level": 8,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级永恒精华"
+      "currency": "次级永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2508,7 +3252,10 @@
       "level": 8,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级永恒精华"
+      "currency": "次级永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2522,7 +3269,10 @@
       "level": 8,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级永恒精华"
+      "currency": "次级永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2539,7 +3289,12 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "磨蚀精华"
+      "currency": "磨蚀精华",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2557,7 +3312,13 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "烈焰精华"
+      "currency": "烈焰精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2575,7 +3336,13 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "冰霜精华"
+      "currency": "冰霜精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2593,7 +3360,13 @@
       "level": 36,
       "isAlloy": false,
       "removes": false,
-      "currency": "电光精华"
+      "currency": "电光精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2607,7 +3380,10 @@
       "level": 28,
       "isAlloy": false,
       "removes": false,
-      "currency": "激战精华"
+      "currency": "激战精华",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2622,7 +3398,11 @@
       "level": 29,
       "isAlloy": false,
       "removes": false,
-      "currency": "急速精华"
+      "currency": "急速精华",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "essence",
@@ -2636,7 +3416,10 @@
       "level": 26,
       "isAlloy": false,
       "removes": false,
-      "currency": "永恒精华"
+      "currency": "永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2650,7 +3433,10 @@
       "level": 26,
       "isAlloy": false,
       "removes": false,
-      "currency": "永恒精华"
+      "currency": "永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2664,7 +3450,10 @@
       "level": 26,
       "isAlloy": false,
       "removes": false,
-      "currency": "永恒精华"
+      "currency": "永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2681,7 +3470,12 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效磨蚀精华"
+      "currency": "强效磨蚀精华",
+      "mod_no": [
+        "伤害",
+        "物理",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2699,7 +3493,13 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效火焰精华"
+      "currency": "强效火焰精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2717,7 +3517,13 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效冰霜精华"
+      "currency": "强效冰霜精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2735,7 +3541,13 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效电光精华"
+      "currency": "强效电光精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电",
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2749,7 +3561,10 @@
       "level": 46,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效激战精华"
+      "currency": "强效激战精华",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2763,7 +3578,10 @@
       "level": 46,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效激战精华"
+      "currency": "强效激战精华",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2778,7 +3596,11 @@
       "level": 48,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效急速精华"
+      "currency": "强效急速精华",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "essence",
@@ -2792,7 +3614,10 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效永恒精华"
+      "currency": "强效永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2806,7 +3631,10 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效永恒精华"
+      "currency": "强效永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2820,7 +3648,10 @@
       "level": 44,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效永恒精华"
+      "currency": "强效永恒精华",
+      "mod_no": [
+        "属性"
+      ]
     },
     {
       "type": "essence",
@@ -2835,7 +3666,11 @@
       "level": 16,
       "isAlloy": false,
       "removes": false,
-      "currency": "次级寻觅精华"
+      "currency": "次级寻觅精华",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "essence",
@@ -2850,7 +3685,11 @@
       "level": 24,
       "isAlloy": false,
       "removes": false,
-      "currency": "寻觅精华"
+      "currency": "寻觅精华",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "essence",
@@ -2865,7 +3704,11 @@
       "level": 35,
       "isAlloy": false,
       "removes": false,
-      "currency": "强效寻觅精华"
+      "currency": "强效寻觅精华",
+      "mod_no": [
+        "攻击",
+        "暴击"
+      ]
     },
     {
       "type": "essence",
@@ -2881,7 +3724,11 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美磨蚀精华"
+      "currency": "完美磨蚀精华",
+      "mod_no": [
+        "伤害",
+        "物理"
+      ]
     },
     {
       "type": "essence",
@@ -2898,7 +3745,12 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美烈焰精华"
+      "currency": "完美烈焰精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "火焰"
+      ]
     },
     {
       "type": "essence",
@@ -2915,7 +3767,12 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美冰霜精华"
+      "currency": "完美冰霜精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "冰霜"
+      ]
     },
     {
       "type": "essence",
@@ -2932,7 +3789,12 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美电光精华"
+      "currency": "完美电光精华",
+      "mod_no": [
+        "伤害",
+        "元素",
+        "闪电"
+      ]
     },
     {
       "type": "essence",
@@ -2946,7 +3808,10 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美激战精华"
+      "currency": "完美激战精华",
+      "mod_no": [
+        "攻击"
+      ]
     },
     {
       "type": "essence",
@@ -2960,7 +3825,10 @@
       "level": 57,
       "isAlloy": false,
       "removes": true,
-      "currency": "完美急速精华"
+      "currency": "完美急速精华",
+      "mod_no": [
+        "速度"
+      ]
     },
     {
       "type": "essence",
@@ -2972,7 +3840,8 @@
       "level": 0,
       "isAlloy": false,
       "removes": true,
-      "currency": "深渊精华"
+      "currency": "深渊精华",
+      "mod_no": []
     },
     {
       "type": "essence",
@@ -2984,7 +3853,8 @@
       "level": 0,
       "isAlloy": false,
       "removes": true,
-      "currency": "深渊精华"
+      "currency": "深渊精华",
+      "mod_no": []
     }
   ],
   "alloy": [
@@ -3000,7 +3870,8 @@
       "level": 20,
       "isAlloy": true,
       "removes": true,
-      "currency": "防护合金"
+      "currency": "防护合金",
+      "mod_no": []
     },
     {
       "type": "alloy",
@@ -3015,7 +3886,11 @@
       "level": 36,
       "isAlloy": true,
       "removes": true,
-      "currency": "棱镜合金"
+      "currency": "棱镜合金",
+      "mod_no": [
+        "伤害",
+        "异常状态"
+      ]
     },
     {
       "type": "alloy",
@@ -3027,7 +3902,8 @@
       "level": 52,
       "isAlloy": true,
       "removes": true,
-      "currency": "君王合金"
+      "currency": "君王合金",
+      "mod_no": []
     },
     {
       "type": "alloy",
@@ -3042,7 +3918,11 @@
       "level": 52,
       "isAlloy": true,
       "removes": true,
-      "currency": "天界合金"
+      "currency": "天界合金",
+      "mod_no": [
+        "攻击",
+        "速度"
+      ]
     },
     {
       "type": "alloy",
@@ -3054,7 +3934,8 @@
       "level": 52,
       "isAlloy": true,
       "removes": true,
-      "currency": "超凡合金"
+      "currency": "超凡合金",
+      "mod_no": []
     },
     {
       "type": "alloy",
@@ -3068,7 +3949,10 @@
       "level": 52,
       "isAlloy": true,
       "removes": true,
-      "currency": "符文之父的合金"
+      "currency": "符文之父的合金",
+      "mod_no": [
+        "攻击"
+      ]
     }
   ],
   "destruction": [
@@ -3082,7 +3966,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "物理"
+      ]
     },
     {
       "type": "destruction",
@@ -3095,7 +3982,11 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "元素",
+        "火焰"
+      ]
     },
     {
       "type": "destruction",
@@ -3108,7 +3999,11 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "元素",
+        "闪电"
+      ]
     },
     {
       "type": "destruction",
@@ -3121,7 +4016,11 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "元素",
+        "冰霜"
+      ]
     },
     {
       "type": "destruction",
@@ -3133,7 +4032,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "元素"
+      ]
     },
     {
       "type": "destruction",
@@ -3145,7 +4047,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "混沌"
+      ]
     },
     {
       "type": "destruction",
@@ -3158,7 +4063,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "of Destruction"
+      "currency": "of Destruction",
+      "mod_no": [
+        "魔力"
+      ]
     },
     {
       "type": "destruction",
@@ -3170,7 +4078,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "Thrud's"
+      "currency": "Thrud's",
+      "mod_no": [
+        "速度"
+      ]
     },
     {
       "type": "destruction",
@@ -3182,7 +4093,10 @@
       ],
       "dropChance": 1000,
       "level": 52,
-      "currency": "Thrud's"
+      "currency": "Thrud's",
+      "mod_no": [
+        "暴击"
+      ]
     }
   ],
   "marksman": [],

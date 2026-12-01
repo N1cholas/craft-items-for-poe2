@@ -128,6 +128,7 @@ export type Affix = {
   level: number
   isAlloy?: boolean
   removes?: boolean
+  mod_no: string[]
 }
 
 export type ItemType =
