@@ -70,16 +70,16 @@
             </div>
             <div class="currency-item">
               <div>混沌石相关</div>
-              <OmenOf value="whittling" />
               <OmenOf value="sinistralErasure" />
               <OmenOf value="dextralErasure" />
+              <OmenOf value="whittling" />
             </div>
 
             <div class="currency-item">
               <div>剥离石相关</div>
-              <OmenOf value="greaterAnnulment" />
               <OmenOf value="sinistralAnnulment" />
               <OmenOf value="dextralAnnulment" />
+              <OmenOf value="greaterAnnulment" />
             </div>
             <div class="currency-item">
               <div>精华相关</div>

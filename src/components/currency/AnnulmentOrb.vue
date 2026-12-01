@@ -29,10 +29,8 @@ const disabled = computed(
 
 // 剥离石：移除物品上未锁的词条，越稀有的词条越容易被剔除
 const handleClick = () => {
-  let picked = randomByWeightAscending(removablePool.value, (a) => a.dropChance)
-
   if (itemStore.item.omen.light) {
-    picked = itemStore.itemAffixes.find((a) =>
+    const picked = itemStore.itemAffixes.find((a) =>
       itemStore.itemAffixStatusCounts.desecrated.includes(a.id),
     )
 
@@ -41,8 +39,22 @@ const handleClick = () => {
     return
   }
 
-  if (!picked) return
+  for (let i = 0; i < (itemStore.item.omen.greaterAnnulment ? 2 : 1); i++) {
+    let pool = removablePool.value
 
-  itemStore.removeAffix(picked)
+    if (itemStore.item.omen.sinistralAnnulment) {
+      pool = pool.filter((a) => a.isPrefix)
+    }
+
+    if (itemStore.item.omen.dextralAnnulment) {
+      pool = pool.filter((a) => !a.isPrefix)
+    }
+
+    const picked = randomByWeightAscending(pool, (a) => a.dropChance)
+
+    if (!picked) return
+
+    itemStore.removeAffix(picked)
+  }
 }
 </script>
