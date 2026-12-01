@@ -89,7 +89,17 @@
           </div>
         </div>
       </t-collapse-panel>
-      <t-collapse-panel header="精华"> </t-collapse-panel>
+      <t-collapse-panel header="精华">
+        <div class="currency-wrapper">
+          <EssenceOf
+            v-for="essence in itemStore.itemAffixesPools.essence"
+            :key="essence.id"
+            :name="essence.currency"
+            :affix="essence"
+            :removes="essence.removes"
+          />
+        </div>
+      </t-collapse-panel>
       <t-collapse-panel header="合金"> </t-collapse-panel>
     </t-collapse>
   </section>
@@ -108,6 +118,7 @@ import UnrevealedModal from '@/components/currency/UnrevealedModal.vue'
 import { useItemStore } from '@/stores/item.ts'
 import { isRingAmuletsBelt } from '@/types'
 import OmenOf from '@/components/currency/OmenOf.vue'
+import EssenceOf from '@/components/currency/EssenceOf.vue'
 
 const expand = ref([0, 1, 2, 3])
 

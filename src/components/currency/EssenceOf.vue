@@ -1,0 +1,60 @@
+<template>
+  <t-button @click="handleClick" :disabled="disabled">{{ name }}</t-button>
+</template>
+
+<script setup lang="ts">
+import { computed } from 'vue'
+import type { Affix } from '@/types'
+import { useItemStore } from '@/stores/item.ts'
+import { randomByWeightAscending } from '@/utils/randomByWeightAscending.ts'
+
+interface Props {
+  name: string
+  affix: Affix
+  removes?: boolean
+}
+
+const { name, affix, removes } = defineProps<Props>()
+
+const itemStore = useItemStore()
+
+const disabled = computed(() => {
+  if (!itemStore.countsChecked.allowCrafted) return true
+
+  if (removes) {
+    return !(itemStore.item.rarity === 'rare')
+  } else {
+    return !(itemStore.item.rarity === 'magic')
+  }
+})
+
+const handleClick = () => {
+  const { allowPrefix, allowSuffix } = itemStore.countsChecked
+  if (removes) {
+    let removablePool = itemStore.itemAffixes.filter((a) => !itemStore.statusOf(a)?.locked)
+
+    if (!allowPrefix && affix.isPrefix) {
+      removablePool = removablePool.filter((a) => a.isPrefix)
+    } else if (!allowSuffix && !affix.isPrefix) {
+      removablePool = removablePool.filter((a) => !a.isPrefix)
+    }
+
+    const pickedRemoveAffix = randomByWeightAscending(removablePool, (a) => a.dropChance)
+    if (!pickedRemoveAffix) return
+
+    const ok = itemStore.removeAffix(pickedRemoveAffix)
+    if (!ok) return
+
+    itemStore.addAffix(affix, {
+      desecrated: false,
+      crafted: true,
+      locked: false,
+    })
+  } else {
+    const ok = itemStore.addAffix(affix, { desecrated: false, crafted: true, locked: false })
+    if (ok) itemStore.item.rarity = 'rare'
+  }
+}
+</script>
+
+<style scoped></style>

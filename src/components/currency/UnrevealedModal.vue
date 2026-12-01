@@ -79,7 +79,9 @@ const basePool = computed(() => {
   const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
   const { min, max, otherWorldly } = itemStore.item.unrevealed
 
-  const base = (itemStore.itemAffixesPools.normal ?? []).concat(itemStore.additionalAffixes ?? [])
+  const base = (itemStore.itemAffixesPools.normal ?? [])
+    .concat(itemStore.itemAffixesPools.desecrated)
+    .concat(itemStore.additionalAffixes ?? [])
   const breachPool = otherWorldly ? (itemStore.itemAffixesPools.breach_otherworldly ?? []) : []
 
   return base
@@ -107,9 +109,7 @@ const rollAffixes = () => {
   }
 
   const remain = 3 - pickedList.length
-  const endPool = basePool.value
-    .concat(...activeOmenPools.value.map(({ pool }) => pool))
-    .filter((a) => !pickedIds.has(a.id))
+  const endPool = basePool.value.filter((a) => !pickedIds.has(a.id))
 
   affixes.value = [
     ...pickedList,
