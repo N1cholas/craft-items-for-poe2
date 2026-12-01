@@ -64,9 +64,9 @@
             </div>
             <div class="currency-item">
               <div>崇高石相关</div>
-              <OmenOf value="greaterExaltation" />
               <OmenOf value="sinistralExaltation" />
               <OmenOf value="dextralExaltation" />
+              <OmenOf value="greaterExaltation" />
             </div>
             <div class="currency-item">
               <div>混沌石相关</div>

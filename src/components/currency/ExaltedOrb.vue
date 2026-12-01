@@ -26,23 +26,33 @@ const disabled = computed(
 
 // 崇高石
 const handleClick = () => {
-  let pool = itemStore.itemAffixesPools.normal
-    .filter((a) => a.level >= affixMinLevel)
-    .concat(itemStore.additionalAffixes)
+  for (let i = 0; i < (itemStore.item.omen.greaterExaltation ? 2 : 1); i++) {
+    let pool = itemStore.itemAffixesPools.normal
+      .filter((a) => a.level >= affixMinLevel)
+      .concat(itemStore.additionalAffixes)
 
-  const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
-  pool = pool.filter((a) => !existIds.has(a.id))
+    const existIds = new Set(itemStore.itemAffixes.map((a) => a.id))
+    pool = pool.filter((a) => !existIds.has(a.id))
 
-  const { allowPrefix, allowSuffix } = itemStore.countsChecked
-  pool = pool.filter((a) => (a.isPrefix ? allowPrefix : allowSuffix))
+    const { allowPrefix, allowSuffix } = itemStore.countsChecked
+    pool = pool.filter((a) => (a.isPrefix ? allowPrefix : allowSuffix))
 
-  const picked = randomByWeight(pool, (a) => a.dropChance)
-  if (!picked) return
+    if (itemStore.item.omen.sinistralExaltation) {
+      pool = pool.filter((a) => a.isPrefix)
+    }
 
-  itemStore.addAffix(picked, {
-    desecrated: false,
-    crafted: false,
-    locked: false,
-  })
+    if (itemStore.item.omen.dextralExaltation) {
+      pool = pool.filter((a) => !a.isPrefix)
+    }
+
+    const picked = randomByWeight(pool, (a) => a.dropChance)
+    if (!picked) return
+
+    itemStore.addAffix(picked, {
+      desecrated: false,
+      crafted: false,
+      locked: false,
+    })
+  }
 }
 </script>
