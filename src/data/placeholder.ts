@@ -11,6 +11,7 @@ export const PLACEHOLDER_PREFIX_AFFIX: Affix = {
   isAlloy: false,
   removes: false,
   currency: '',
+  mod_no: [],
 }
 
 export const PLACEHOLDER_SUFFIX_AFFIX: Affix = {
@@ -24,4 +25,5 @@ export const PLACEHOLDER_SUFFIX_AFFIX: Affix = {
   isAlloy: false,
   removes: false,
   currency: '',
+  mod_no: [],
 }

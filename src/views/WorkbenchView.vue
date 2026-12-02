@@ -16,9 +16,11 @@
 <script setup lang="ts">
 import InitItem from '@/components/InitItem.vue'
 import { useItemStore } from '@/stores/item.ts'
+import { useItemProcessStore } from '@/stores/process.ts'
 import { computed } from 'vue'
 
 const itemStore = useItemStore()
+const itemProcess = useItemProcessStore()
 
 const curStep = computed({
   get: () => itemStore.item.step,
@@ -28,6 +30,11 @@ const curStep = computed({
 })
 
 const handleNext = () => {
+  if (itemStore.item.step === 0) {
+    itemProcess.addStep({
+      affixes: itemStore.itemAffixes,
+    })
+  }
   itemStore.item.step++
 }
 

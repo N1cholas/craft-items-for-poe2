@@ -464,3 +464,9 @@ export const findOptionLabel = (
 
   return undefined
 }
+
+export type ProcessStep = {
+  currency?: string
+  omen?: keyof Omen
+  affixes: Affix[]
+}

@@ -2842,7 +2842,8 @@
       "level": 0,
       "isAlloy": false,
       "removes": false,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     },
     {
       "type": "desecrated",
@@ -2854,7 +2855,8 @@
       "level": 0,
       "isAlloy": false,
       "removes": false,
-      "currency": ""
+      "currency": "",
+      "mod_no": []
     }
   ],
   "essence": [
