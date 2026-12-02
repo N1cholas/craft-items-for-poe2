@@ -43,6 +43,14 @@ const handleClick = () => {
       removablePool = removablePool.filter((a) => !a.isPrefix)
     }
 
+    if (itemStore.item.omen.sinistralCrystallisation) {
+      removablePool = removablePool.filter((a) => a.isPrefix)
+    }
+
+    if (itemStore.item.omen.dextralCrystallisation) {
+      removablePool = removablePool.filter((a) => !a.isPrefix)
+    }
+
     const pickedRemoveAffix = randomByWeightAscending(removablePool, (a) => a.dropChance)
     if (!pickedRemoveAffix) return
 

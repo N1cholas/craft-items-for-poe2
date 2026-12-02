@@ -83,8 +83,8 @@
             </div>
             <div class="currency-item">
               <div>精华相关</div>
-              <OmenOf value="dextralCrystallisation" />
               <OmenOf value="sinistralCrystallisation" />
+              <OmenOf value="dextralCrystallisation" />
             </div>
           </div>
         </div>
@@ -100,7 +100,16 @@
           />
         </div>
       </t-collapse-panel>
-      <t-collapse-panel header="合金"> </t-collapse-panel>
+      <t-collapse-panel header="合金">
+        <div class="currency-wrapper">
+          <AlloyOf
+            v-for="alloy in itemStore.itemAffixesPools.alloy"
+            :key="alloy.id"
+            :name="alloy.currency"
+            :affix="alloy"
+          />
+        </div>
+      </t-collapse-panel>
     </t-collapse>
   </section>
 </template>
@@ -119,6 +128,7 @@ import { useItemStore } from '@/stores/item.ts'
 import { isRingAmuletsBelt } from '@/types'
 import OmenOf from '@/components/currency/OmenOf.vue'
 import EssenceOf from '@/components/currency/EssenceOf.vue'
+import AlloyOf from '@/components/currency/AlloyOf.vue'
 
 const expand = ref([0, 1, 2, 3])
 
