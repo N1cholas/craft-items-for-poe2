@@ -36,7 +36,11 @@ const affixes = ref<Affix[]>([])
 
 const placeholderAffix = computed(() =>
   itemStore.itemAffixes.find(
-    (a) => a.id === PLACEHOLDER_PREFIX_AFFIX.id || a.id === PLACEHOLDER_SUFFIX_AFFIX.id,
+    (a) =>
+      a.id === PLACEHOLDER_PREFIX_AFFIX.id ||
+      a.id === PLACEHOLDER_SUFFIX_AFFIX.id ||
+      a.id === 'essence-EssenceAbyss--1' ||
+      a.id === 'essence-EssenceAbyss--2',
   ),
 )
 

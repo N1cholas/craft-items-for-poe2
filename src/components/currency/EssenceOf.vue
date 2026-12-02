@@ -19,7 +19,11 @@ const { name, affix, removes } = defineProps<Props>()
 const itemStore = useItemStore()
 
 const disabled = computed(() => {
-  if (!itemStore.countsChecked.allowCrafted) return true
+  if (affix.currency === '深渊精华') {
+    if (!itemStore.countsChecked.allowDesecrated) return true
+  } else {
+    if (!itemStore.countsChecked.allowCrafted) return true
+  }
 
   if (removes) {
     return !(itemStore.item.rarity === 'rare')
@@ -45,11 +49,23 @@ const handleClick = () => {
     const ok = itemStore.removeAffix(pickedRemoveAffix)
     if (!ok) return
 
-    itemStore.addAffix(affix, {
-      desecrated: false,
-      crafted: true,
-      locked: false,
-    })
+    if (affix.currency === '深渊精华') {
+      const ok = itemStore.addAffix(affix, {
+        desecrated: true,
+        crafted: false,
+        locked: false,
+      })
+      if (!ok) return
+      itemStore.item.unrevealed.min = 0
+      itemStore.item.unrevealed.max = 100
+      itemStore.item.unrevealed.otherWorldly = false
+    } else {
+      itemStore.addAffix(affix, {
+        desecrated: false,
+        crafted: true,
+        locked: false,
+      })
+    }
   } else {
     const ok = itemStore.addAffix(affix, { desecrated: false, crafted: true, locked: false })
     if (ok) itemStore.item.rarity = 'rare'

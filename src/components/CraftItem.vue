@@ -1,5 +1,5 @@
 <template>
-  <section>
+  <section class="collapse-wrapper">
     <t-collapse v-model="expand">
       <t-collapse-panel header="通货">
         <section class="currency-wrapper">
@@ -126,6 +126,12 @@ const itemStore = useItemStore()
 </script>
 
 <style scoped>
+.collapse-wrapper {
+  height: calc(100vh - 350px);
+  min-height: 500px;
+  overflow: scroll;
+}
+
 .currency-wrapper {
   display: flex;
   gap: 10px;
