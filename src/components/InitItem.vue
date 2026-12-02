@@ -3,7 +3,9 @@
     <template #left>
       <EqualLayout>
         <template #left>
-          <t-typography-title level="h5"> 物品类型： </t-typography-title>
+          <t-typography-title level="h5">
+            物品类型：{{ findOptionLabel(ITEM_TYPE_OPTIONS, itemStore.item.type) }}
+          </t-typography-title>
           <t-cascader
             v-if="step === 0"
             v-model="itemStore.item.type"
@@ -33,7 +35,27 @@
         :min="minLevel"
         :max="82"
       />
-      <t-typography-title level="h5">
+      <t-typography-title
+        v-if="step === 0"
+        :style="{ display: 'flex', alignItems: 'center', gap: '10px' }"
+        level="h5"
+      >
+        词缀上限： 前缀
+        <t-input-number
+          v-model="itemStore.item.maxPrefix"
+          :min="0"
+          :max="10"
+          @change="(v: number) => (itemStore.item.maxPrefix = Math.floor(v ?? 0))"
+        />
+        后缀
+        <t-input-number
+          v-model="itemStore.item.maxSuffix"
+          :min="0"
+          :max="10"
+          @change="(v: number) => (itemStore.item.maxSuffix = Math.floor(v ?? 0))"
+        />
+      </t-typography-title>
+      <t-typography-title v-else level="h5">
         词缀上限：前缀{{ itemStore.item.maxPrefix }} 后缀{{ itemStore.item.maxSuffix }} 工艺
         {{ itemStore.item.maxCrafted }}
       </t-typography-title>
@@ -71,7 +93,7 @@ import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
 import CraftItem from '@/components/CraftItem.vue'
-import { ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
+import { findOptionLabel, ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
 
 interface Props {
   step: number

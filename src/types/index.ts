@@ -444,3 +444,23 @@ export const OMEN_MAP: Record<keyof Omen, string> = {
   theLiege: '领主预兆',
   theBlackBlooded: '黑血预兆',
 }
+
+type CascaderOption = NonNullable<CascaderProps['options']>[number]
+export const findOptionLabel = (
+  options: CascaderProps['options'],
+  value: string | number,
+): string | undefined => {
+  if (!options) return undefined
+
+  for (const option of options) {
+    if (option.value === value) return option.label as string
+
+    const child = option.children as CascaderOption[] | undefined
+    if (child?.length) {
+      const found = findOptionLabel(child, value)
+      if (found) return found
+    }
+  }
+
+  return undefined
+}
