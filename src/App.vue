@@ -10,8 +10,8 @@
             alt="logo"
           />
         </template>
-        <t-menu-item value="home">Home</t-menu-item>
-        <t-menu-item value="workbench">Workbench</t-menu-item>
+        <t-menu-item value="home">首页</t-menu-item>
+        <t-menu-item value="workbench">工作台</t-menu-item>
         <template #operations>
           <t-button variant="text" shape="square">
             <t-icon name="notification-filled" />

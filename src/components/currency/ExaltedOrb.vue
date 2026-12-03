@@ -6,6 +6,7 @@
 import { useItemStore } from '@/stores/item.ts'
 import { computed } from 'vue'
 import { randomByWeight } from '@/utils/randomByWeight.ts'
+import { CATALYST_TAG_MAP } from '@/types'
 
 interface Props {
   name: string
@@ -45,6 +46,24 @@ const handleClick = () => {
       pool = pool.filter((a) => !a.isPrefix)
     }
 
+    if (itemStore.item.omen.catalysingExaltation && itemStore.item.catalyst) {
+      const tags = CATALYST_TAG_MAP[itemStore.item.catalyst]
+      const weightMultiplier = itemStore.itemAffixes.find(
+        (a) => a.id === 'essence-LocalMaximumQuality--1',
+      )
+        ? 7.5
+        : 5
+      pool = pool.map((a) => {
+        if (a.tags.some((tag) => tags.includes(tag))) {
+          return {
+            ...a,
+            dropChance: a.dropChance * weightMultiplier,
+          }
+        }
+        return a
+      })
+    }
+
     const picked = randomByWeight(pool, (a) => a.dropChance)
     if (!picked) return
 
@@ -53,6 +72,9 @@ const handleClick = () => {
       crafted: false,
       locked: false,
     })
+  }
+  if (itemStore.item.catalyst) {
+    itemStore.item.catalyst = undefined
   }
 }
 </script>

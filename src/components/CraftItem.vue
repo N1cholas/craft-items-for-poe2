@@ -67,6 +67,7 @@
               <OmenOf value="sinistralExaltation" />
               <OmenOf value="dextralExaltation" />
               <OmenOf value="greaterExaltation" />
+              <OmenOf value="catalysingExaltation" />
             </div>
             <div class="currency-item">
               <div>混沌石相关</div>
@@ -110,6 +111,15 @@
           />
         </div>
       </t-collapse-panel>
+      <t-collapse-panel header="催化剂">
+        <div class="currency-wrapper">
+          <CatalystOf
+            v-for="catalyst in CATALYST_MAP"
+            :key="catalyst.value"
+            :value="catalyst.value"
+          />
+        </div>
+      </t-collapse-panel>
     </t-collapse>
   </section>
 </template>
@@ -125,12 +135,13 @@ import FracturingOrb from '@/components/currency/FracturingOrb.vue'
 import ThreeBones from '@/components/currency/ThreeBones.vue'
 import UnrevealedModal from '@/components/currency/UnrevealedModal.vue'
 import { useItemStore } from '@/stores/item.ts'
-import { isRingAmuletsBelt } from '@/types'
+import { CATALYST_MAP, isRingAmuletsBelt } from '@/types'
 import OmenOf from '@/components/currency/OmenOf.vue'
 import EssenceOf from '@/components/currency/EssenceOf.vue'
 import AlloyOf from '@/components/currency/AlloyOf.vue'
+import CatalystOf from '@/components/currency/CatalystOf.vue'
 
-const expand = ref([0, 1, 2, 3])
+const expand = ref([0, 1, 2, 3, 4])
 
 const itemStore = useItemStore()
 </script>

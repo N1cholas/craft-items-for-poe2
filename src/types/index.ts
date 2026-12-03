@@ -197,6 +197,7 @@ export type Item = {
   maxDesecrated: number
   socket: Socket
   omen: Omen
+  catalyst?: Catalyst
 }
 
 export type AffixStatus = {
@@ -400,6 +401,7 @@ export type Omen = Record<
   | 'greaterExaltation'
   | 'sinistralExaltation'
   | 'dextralExaltation'
+  | 'catalysingExaltation'
   | 'greaterAnnulment'
   | 'sinistralAnnulment'
   | 'dextralAnnulment'
@@ -428,6 +430,7 @@ export const OMEN_MAP: Record<keyof Omen, string> = {
   greaterExaltation: '强效崇高预兆',
   sinistralExaltation: '左旋崇高预兆',
   dextralExaltation: '右旋崇高预兆',
+  catalysingExaltation: '催化崇高预兆',
   // 剥离石相关
   greaterAnnulment: '强效剥离预兆',
   sinistralAnnulment: '左旋剥离预兆',
@@ -469,4 +472,51 @@ export type ProcessStep = {
   currency?: string
   omen?: keyof Omen
   affixes: Affix[]
+}
+
+export type Catalyst =
+  | 'flesh' // 生命 (Life)
+  | 'neural' // 魔力 (Mana)
+  | 'carapace' // 防御 (Armour/Evasion/Energy Shield)
+  | 'uulNetol' // 物理 (Physical)
+  | 'xoph' // 火焰 (Fire)
+  | 'tul' // 冰霜 (Cold)
+  | 'esh' // 闪电 (Lightning)
+  | 'chayula' // 混沌 (Chaos)
+  | 'reaver' // 攻击 (Attack)
+  | 'sibilant' // 施法/法术 (Caster/Spell)
+  | 'skittering' // 速度 (Speed)
+  | 'adaptive' // 属性 (Attribute)
+  | 'necrotic' // 召唤生物
+
+export const CATALYST_MAP: Record<Catalyst, { label: string; value: Catalyst }> = {
+  flesh: { label: '血肉催化剂 (生命)', value: 'flesh' },
+  neural: { label: '神经催化剂 (魔力)', value: 'neural' },
+  carapace: { label: '甲壳催化剂 (防御)', value: 'carapace' },
+  uulNetol: { label: '乌尔-奈托尔催化剂 (物理)', value: 'uulNetol' },
+  xoph: { label: '索伏催化剂 (火焰)', value: 'xoph' },
+  tul: { label: '图尔催化剂 (冰霜)', value: 'tul' },
+  esh: { label: '艾许催化剂 (闪电)', value: 'esh' },
+  chayula: { label: '夏乌拉催化剂 (混沌)', value: 'chayula' },
+  reaver: { label: '掠夺者催化剂 (攻击)', value: 'reaver' },
+  sibilant: { label: '嘶鸣催化剂 (施法)', value: 'sibilant' },
+  skittering: { label: '疾行催化剂 (速度)', value: 'skittering' },
+  adaptive: { label: '自适应催化剂 (属性)', value: 'adaptive' },
+  necrotic: { label: '死灵催化剂 (召唤生物)', value: 'necrotic' },
+}
+
+export const CATALYST_TAG_MAP: Record<Catalyst, string[]> = {
+  flesh: ['life'], // 生命
+  neural: ['mana'], // 魔力
+  carapace: ['defences'], // 防御（护甲/闪避/能量护盾）
+  uulNetol: ['physical'], // 物理
+  xoph: ['fire'], // 火焰
+  tul: ['cold'], // 冰霜
+  esh: ['lightning'], // 闪电
+  chayula: ['chaos'], // 混沌
+  reaver: ['attack'], // 攻击
+  sibilant: ['caster'], // 施法
+  skittering: ['speed'], // 速度
+  adaptive: ['attribute'], // 属性
+  necrotic: ['minion'], // 召唤生物
 }

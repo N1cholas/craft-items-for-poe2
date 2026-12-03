@@ -5,6 +5,9 @@
         <template #left>
           <t-typography-title level="h5">
             物品类型：{{ findOptionLabel(ITEM_TYPE_OPTIONS, itemStore.item.type) }}
+            <span v-if="itemStore.item.catalyst">
+              {{ CATALYST_MAP[itemStore.item.catalyst].label }}
+            </span>
           </t-typography-title>
           <t-cascader
             v-if="step === 0"
@@ -93,7 +96,7 @@ import AffixList from '@/components/AffixList.vue'
 import InitItemAffixes from '@/components/InitItemAffixes.vue'
 import { computed } from 'vue'
 import CraftItem from '@/components/CraftItem.vue'
-import { findOptionLabel, ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
+import { CATALYST_MAP, findOptionLabel, ITEM_RARITY_OPTIONS, ITEM_TYPE_OPTIONS } from '@/types'
 
 interface Props {
   step: number

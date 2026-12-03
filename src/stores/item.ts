@@ -48,6 +48,7 @@ const createInitItem = (type: ItemType = 'bow'): Item => {
       greaterExaltation: false,
       sinistralExaltation: false,
       dextralExaltation: false,
+      catalysingExaltation: false,
       greaterAnnulment: false,
       sinistralAnnulment: false,
       dextralAnnulment: false,
